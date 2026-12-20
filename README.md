@@ -12,13 +12,13 @@ All content is synchronized directly from official English Joyce Meyer Ministrie
 
 | Metric | Value |
 | :--- | ---: |
-| **Static HTML Pages Generated** | **629** |
+| **Static HTML Pages Generated** | **633** |
 | **Daily Devotionals** | **11** |
 | **Study Articles (`/Grow-Your-Faith/`)** | **80** |
-| **YouTube Videos & Shorts (`@joycemeyer`)** | **400** (367 Videos + 33 Shorts) |
+| **YouTube Videos & Shorts (`@joycemeyer`)** | **404** (369 Videos + 35 Shorts) |
 | **Unified Thematic Categories** | **9** |
 | **English Bible Books Indexed** | **66** (`NIV`, `AMPC`, `ESV`, `NLT` via Bible.com) |
-| **Client Search Index Entries** | **491** |
+| **Client Search Index Entries** | **495** |
 | **Public API Endpoints (`v1`)** | **11** (`/api/v1/*.json` + OpenAPI 3.1 + Live Tester at `/api/`) |
 | **Runtime npm Dependencies** | **0** (Node.js 22.5+/24/26 native `node:sqlite` & `node:test`) |
 <!-- AUTO-README-SNAPSHOT-END -->
