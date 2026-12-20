@@ -1,0 +1,16 @@
+# Public Static JSON API (`v1`) — `joycemeyer-en.github.io`
+
+All endpoints are static, read-only JSON files served under `/api/v1/` with an interactive Live API Explorer at `/api/`.
+
+## Endpoints
+- `/api/v1/meta.json` — API version, language (`en`), `readOnly: true`, generation timestamp, and content counts.
+- `/api/v1/daily.json` — 7-day rolling Daily Inspiration and Verse of the Day windows.
+- `/api/v1/devotionals.json` — English daily devotionals list.
+- `/api/v1/posts.json` — English articles and study notes list.
+- `/api/v1/videos.json` — `@joycemeyer` YouTube videos and Shorts.
+- `/api/v1/categories.json` — 9 thematic English categories.
+- `/api/v1/resources.json` — Official English study library, podcasts, books, and TV broadcasts.
+- `/api/v1/bible/translations.json` — English Bible translations and license status.
+- `/api/v1/bible/books.json` — 66 English Bible books with USFM codes.
+- `/api/v1/search-index.json` — Normalized client search index.
+- `/api/v1/openapi.json` — OpenAPI 3.1.0 specification.
