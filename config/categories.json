@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "faith-trust",
+    "nameLocal": "Faith & Trust",
+    "nameEn": "Faith & Trust",
+    "descriptionLocal": "Messages and devotionals on growing in faith, trusting God completely, and standing on His promises in every season.",
+    "icon": "sparkles",
+    "sortOrder": 1,
+    "keywords": ["faith", "trust", "believe", "hope", "promise", "promises", "confidence", "miracle", "faithful"]
+  },
+  {
+    "slug": "prayer-bible-spirit",
+    "nameLocal": "Prayer, Bible & Holy Spirit",
+    "nameEn": "Prayer, Bible & Holy Spirit",
+    "descriptionLocal": "Practical guidance for a deeper prayer life, studying God's Word, and hearing the leading of the Holy Spirit.",
+    "icon": "book-open",
+    "sortOrder": 2,
+    "keywords": ["prayer", "pray", "holy spirit", "bible", "word of god", "scripture", "worship", "thankful", "gratitude", "presence"]
+  },
+  {
+    "slug": "forgiveness-healing",
+    "nameLocal": "Forgiveness, Healing & Emotions",
+    "nameEn": "Forgiveness, Healing & Emotions",
+    "descriptionLocal": "Freedom from bitterness, shame, and past wounds, and receiving God's healing for spirit, soul, and body.",
+    "icon": "heart",
+    "sortOrder": 3,
+    "keywords": ["forgive", "forgiveness", "heal", "healing", "emotion", "emotions", "shame", "anger", "bitterness", "grief", "depression", "freedom", "grace", "mercy"]
+  },
+  {
+    "slug": "peace-anxiety",
+    "nameLocal": "Peace, Anxiety & Stress",
+    "nameEn": "Peace, Anxiety & Stress",
+    "descriptionLocal": "Overcoming worry, fear, and daily pressure through the peace of God that surpasses all understanding.",
+    "icon": "feather",
+    "sortOrder": 4,
+    "keywords": ["peace", "fear", "worry", "worries", "anxiety", "anxious", "stress", "pressure", "rest", "patience", "patient", "calm"]
+  },
+  {
+    "slug": "identity-character",
+    "nameLocal": "Identity, Self-Worth & Character",
+    "nameEn": "Identity, Self-Worth & Character",
+    "descriptionLocal": "Discovering your true identity in Christ, healthy self-worth, humility, integrity, and godly character.",
+    "icon": "shield",
+    "sortOrder": 5,
+    "keywords": ["identity", "worth", "self-worth", "humility", "integrity", "character", "self-control", "sin", "condemnation", "chosen", "righteousness"]
+  },
+  {
+    "slug": "relationships-family",
+    "nameLocal": "Relationships, Marriage & Family",
+    "nameEn": "Relationships, Marriage & Family",
+    "descriptionLocal": "Biblical principles for healthy relationships, unconditional love, strong marriages, and thriving families.",
+    "icon": "users",
+    "sortOrder": 6,
+    "keywords": ["marriage", "family", "relationship", "relationships", "love", "friend", "spouse", "children", "parents", "people", "kindness"]
+  },
+  {
+    "slug": "mind-words-attitude",
+    "nameLocal": "Mind, Words & Attitude",
+    "nameEn": "Mind, Words & Attitude",
+    "descriptionLocal": "Renewing your mind, harnessing the power of life-giving words, and choosing a godly attitude every day.",
+    "icon": "sun",
+    "sortOrder": 7,
+    "keywords": ["mind", "thoughts", "think", "attitude", "words", "mouth", "tongue", "speak", "habit", "decision", "choice", "dream"]
+  },
+  {
+    "slug": "spiritual-warfare",
+    "nameLocal": "Spiritual Warfare & Trials",
+    "nameEn": "Spiritual Warfare & Trials",
+    "descriptionLocal": "Standing firm against temptation and the enemy's lies, and walking in victory through life's trials.",
+    "icon": "flame",
+    "sortOrder": 8,
+    "keywords": ["warfare", "battlefield", "devil", "enemy", "temptation", "trial", "trials", "hardship", "challenge", "victory", "authority", "overcome"]
+  },
+  {
+    "slug": "daily-life-joy",
+    "nameLocal": "Daily Life, Joy & Purpose",
+    "nameEn": "Daily Life, Joy & Purpose",
+    "descriptionLocal": "Enjoying everyday life, discovering God's purpose for you, and walking in joy and blessing.",
+    "icon": "compass",
+    "sortOrder": 9,
+    "keywords": ["everyday", "life", "joy", "enjoy", "purpose", "goal", "success", "blessing", "work", "serve", "future", "beginnings"]
+  }
+]

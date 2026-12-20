@@ -1,0 +1,82 @@
+[
+  {
+    "code": "NIV",
+    "nameLocal": "New International Version",
+    "nameEn": "New International Version",
+    "publisher": "Biblica",
+    "rightsHolder": "Biblica, Inc.",
+    "youversionVersionId": "111",
+    "bibleComUrl": "https://www.bible.com/versions/111-niv-new-international-version",
+    "isDefault": true,
+    "isActive": true,
+    "permission": {
+      "licenseType": "Proprietary — Written Permission Required",
+      "status": "permission_required",
+      "allowFullTextDisplay": false,
+      "allowSqliteStorage": false,
+      "allowSearchIndexing": false,
+      "requiredCopyrightText": "Scripture quotations taken from The Holy Bible, New International Version® NIV®, Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.®",
+      "copyrightTextLocal": "New International Version (NIV), © Biblica, Inc. Full scripture text is not stored locally; only scripture references and direct links to Bible.com are displayed."
+    }
+  },
+  {
+    "code": "AMPC",
+    "nameLocal": "Amplified Bible, Classic Edition",
+    "nameEn": "Amplified Bible, Classic Edition",
+    "publisher": "The Lockman Foundation",
+    "rightsHolder": "The Lockman Foundation",
+    "youversionVersionId": "8",
+    "bibleComUrl": "https://www.bible.com/versions/8-ampc-amplified-bible-classic-edition",
+    "isDefault": false,
+    "isActive": true,
+    "permission": {
+      "licenseType": "Proprietary — Written Permission Required",
+      "status": "permission_required",
+      "allowFullTextDisplay": false,
+      "allowSqliteStorage": false,
+      "allowSearchIndexing": false,
+      "requiredCopyrightText": "Amplified® Bible (AMPC), Copyright © 1954, 1958, 1962, 1964, 1965, 1987 by The Lockman Foundation.",
+      "copyrightTextLocal": "Amplified Bible, Classic Edition (AMPC), © The Lockman Foundation. Scripture references link directly to Bible.com."
+    }
+  },
+  {
+    "code": "ESV",
+    "nameLocal": "English Standard Version",
+    "nameEn": "English Standard Version",
+    "publisher": "Crossway",
+    "rightsHolder": "Crossway Bibles",
+    "youversionVersionId": "59",
+    "bibleComUrl": "https://www.bible.com/versions/59-esv-english-standard-version",
+    "isDefault": false,
+    "isActive": true,
+    "permission": {
+      "licenseType": "Proprietary — Written Permission Required",
+      "status": "permission_required",
+      "allowFullTextDisplay": false,
+      "allowSqliteStorage": false,
+      "allowSearchIndexing": false,
+      "requiredCopyrightText": "The Holy Bible, English Standard Version (ESV), Copyright © 2001 by Crossway.",
+      "copyrightTextLocal": "English Standard Version (ESV), © Crossway. Scripture references link directly to Bible.com."
+    }
+  },
+  {
+    "code": "NLT",
+    "nameLocal": "New Living Translation",
+    "nameEn": "New Living Translation",
+    "publisher": "Tyndale House Publishers",
+    "rightsHolder": "Tyndale House Foundation",
+    "youversionVersionId": "116",
+    "bibleComUrl": "https://www.bible.com/versions/116-nlt-new-living-translation",
+    "isDefault": false,
+    "isActive": true,
+    "permission": {
+      "licenseType": "Proprietary — Written Permission Required",
+      "status": "permission_required",
+      "allowFullTextDisplay": false,
+      "allowSqliteStorage": false,
+      "allowSearchIndexing": false,
+      "requiredCopyrightText": "Holy Bible, New Living Translation, Copyright © 1996, 2004, 2015 by Tyndale House Foundation.",
+      "copyrightTextLocal": "New Living Translation (NLT), © Tyndale House Foundation. Scripture references link directly to Bible.com."
+    }
+  }
+]

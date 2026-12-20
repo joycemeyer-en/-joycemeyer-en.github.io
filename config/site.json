@@ -1,0 +1,26 @@
+{
+  "siteName": "Joyce Meyer English",
+  "siteTagline": "Independent English archive for daily devotionals, teachings, videos, and biblical encouragement",
+  "siteDescription": "An organized, regularly updated collection of English daily devotionals, YouTube teachings, study articles, and scripture references by Joyce Meyer Ministries with Light and Dark Mode.",
+  "language": "en",
+  "locale": "en_US",
+  "direction": "ltr",
+  "timezone": "America/Chicago",
+  "siteUrl": "https://joycemeyer-en.github.io",
+  "basePath": "",
+  "websiteRepo": "https://github.com/joycemeyer-en/joycemeyer-en.github.io",
+  "youtubeChannelUrl": "https://www.youtube.com/@joycemeyer",
+  "youtubeChannelId": "UCER2LBsm4hB_Kxte63RoftQ",
+  "facebookUrl": "https://www.facebook.com/JoyceMeyerMinistries",
+  "xUrl": "https://x.com/JoyceMeyer",
+  "instagramUrl": "https://www.instagram.com/joycemeyerministries",
+  "officialSiteUrl": "https://joycemeyer.org/",
+  "officialDevotionalsUrl": "https://joycemeyer.org/dailydevo",
+  "contactEmail": "info@joycemeyer-en.example",
+  "pagination": {
+    "devotionalsPerPage": 12,
+    "postsPerPage": 12,
+    "videosPerPage": 12,
+    "searchPerPage": 12
+  }
+}
