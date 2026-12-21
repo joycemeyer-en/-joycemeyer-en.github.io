@@ -654,15 +654,17 @@ export function buildStaticSite(options = {}) {
                   ${
                     isVideo
                       ? `
-                    <div style="margin-top:1.25rem;">
-                      <h2 style="font-size:0.95rem;margin:0 0 0.6rem;color:var(--text-secondary);">Official Joyce Meyer Channels:</h2>
-                      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+                    <section class="share-bar" aria-label="Official Joyce Meyer Channels">
+                      <div class="share-bar-header">
+                        <span class="share-bar-label">${renderIcon('globe', 16)} <span>Official Joyce Meyer Channels</span></span>
+                      </div>
+                      <div class="share-buttons">
                         <a class="share-btn" href="${escapeHtml(siteConfig.officialSiteUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Official Website (joycemeyer.org)" title="Official Website (joycemeyer.org)">${renderIcon('globe', 18)}</a>
                         <a class="share-btn" href="${escapeHtml(siteConfig.facebookUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">${renderIcon('facebook', 18)}</a>
                         <a class="share-btn" href="${escapeHtml(siteConfig.instagramUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">${renderIcon('instagram', 18)}</a>
                         <a class="share-btn" href="${escapeHtml(siteConfig.xUrl)}" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)">${renderIcon('x', 18)}</a>
                       </div>
-                    </div>
+                    </section>
                   `
                       : ''
                   }
