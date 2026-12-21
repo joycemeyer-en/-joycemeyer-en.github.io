@@ -7,7 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-21
 
-- `ee8e98b` – feat: add automatic ShortLinks (/s/<code>/), Open Graph/Twitter Cards, and social share bar
+- `ee8e98b` – feat: add automatic ShortLinks (/s/&lt;code&gt;/), Open Graph/Twitter Cards, and social share bar
 - `8735f91` – feat(i18n): add automatic orthography normalization in sync pipeline
 - `998e128` – feat(changelog): add English Auto-Sync entries to CHANGELOG.md
 - `bbe6bdc` – docs(agent): document 6h cron, rebase autostash, daily filter, and progress bar fix
