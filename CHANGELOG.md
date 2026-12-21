@@ -13,9 +13,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `2384ec3` – fix(build): exclude future-dated devotionals from Featured Devotional
 - `96c5853` – ci(sync): switch scheduled sync to every 6 hours and bypass daily JSON cache
 
-## [Commits] - 2026-12-20
+<!-- AUTO-SYNC-START -->
+## [Auto-Sync 2026-12-21] - 2026-12-21
 
-- `37bf06f` – chore(sync): update English content archives and README snapshot [skip ci]
+### Automatically Updated (`github-actions[bot]`)
+- Static site rebuilt (**629** HTML pages, **491** search index entries).
+- Content snapshot: **11** devotionals, **80** study articles, **400** videos & Shorts (**367** videos + **33** Shorts).
+- `README.md` snapshot metrics and cached archives updated to `2026-12-21`.
+<!-- AUTO-SYNC-END -->
 
 ## [1.0.0] - 2026-12-20
 
