@@ -71,7 +71,7 @@ This repository is deployed automatically to **`https://joycemeyer-en.github.io/
    - Hosted under the GitHub Organization [`joycemeyer-en`](https://github.com/joycemeyer-en) as `joycemeyer-en.github.io` so GitHub Pages serves the site directly at the root URL `https://joycemeyer-en.github.io/` (`BASE_PATH=""`).
 3. **Pages Build and Deployment (`Source: GitHub Actions`):**
    - Configured **Settings → Pages → Build and deployment → Source** to **GitHub Actions** with **Enforce HTTPS** enabled.
-   - `.github/workflows/sync-and-deploy.yml` runs automatically twice daily (`08:15` and `20:15 UTC`), on `workflow_dispatch`, and on every `push` to `main` — running SQLite migrations, official content sync, static generation, `npm test`, and automatic `README.md` / archive persistence before deploying the `dist/` artifact.
+   - `.github/workflows/sync-and-deploy.yml` runs automatically every 6 hours (`10 */6 * * *` — `00:10`, `06:10`, `12:10`, `18:10 UTC`), on `workflow_dispatch`, and on every `push` to `main` — running SQLite migrations, official content sync, static generation, `npm test`, and automatic `README.md` / archive persistence before deploying the `dist/` artifact.
 
 ---
 
