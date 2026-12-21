@@ -5,6 +5,14 @@ All notable changes to `joycemeyer-en.github.io` are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 <!-- AUTO-CHANGELOG-ABOVE -->
+## [Commits] - 2026-12-21
+
+- `96c5853` – ci(sync): switch scheduled sync to every 6 hours and bypass daily JSON cache
+
+## [Commits] - 2026-12-20
+
+- `37bf06f` – chore(sync): update English content archives and README snapshot [skip ci]
+
 ## [1.0.0] - 2026-12-20
 
 ### Added
