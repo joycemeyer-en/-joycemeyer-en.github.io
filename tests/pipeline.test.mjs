@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { openDatabase, runMigrations } from '../db/database.mjs';
 import {
+  autoCorrectEnglishText,
   normalizeEnglish,
   buildSearchableEnglish,
   formatEnglishDate,
@@ -183,4 +184,15 @@ test('SQLite sync, FTS5, license gate, daily engine, and static build work end-t
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
+});
+
+test('English auto-correction normalizes punctuation, spacing, and common typos', () => {
+  assert.equal(
+    autoCorrectEnglishText('We  recieve teh  grace untill  tomorrow .'),
+    'We receive the grace until tomorrow.'
+  );
+  assert.equal(
+    autoCorrectEnglishText('Joyce Meyer:\u00A0Faith\u200B & Trust'),
+    'Joyce Meyer: Faith & Trust'
+  );
 });

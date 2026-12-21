@@ -64,3 +64,38 @@ export function formatEnglishDate(isoDate) {
     iso: raw,
   };
 }
+
+const ENGLISH_SAFE_FIXES = [
+  [/\bteh\b/g, 'the'],
+  [/\bTeh\b/g, 'The'],
+  [/\brecieve\b/g, 'receive'],
+  [/\bRecieve\b/g, 'Receive'],
+  [/\brecieved\b/g, 'received'],
+  [/\bRecieved\b/g, 'Received'],
+  [/\bseperate\b/g, 'separate'],
+  [/\bSeperate\b/g, 'Separate'],
+  [/\boccured\b/g, 'occurred'],
+  [/\buntill\b/g, 'until'],
+  [/\bwich\b/g, 'which'],
+];
+
+/**
+ * Automatically normalizes English display text (Unicode NFC, invisible characters,
+ * stray spaces before punctuation, and unambiguous common typos).
+ * Preserves proper names, technical identifiers, and line breaks.
+ * @param {string} input
+ * @returns {string}
+ */
+export function autoCorrectEnglishText(input) {
+  if (!input) return '';
+  let out = String(input)
+    .normalize('NFC')
+    .replace(/[\u200B-\u200D\uFEFF]/g, '')
+    .replace(/\u00A0/g, ' ')
+    .replace(/[ \t]{2,}/g, ' ')
+    .replace(/ +([,.;:!?])/g, '$1');
+  for (const [pattern, replacement] of ENGLISH_SAFE_FIXES) {
+    out = out.replace(pattern, replacement);
+  }
+  return out.trim();
+}
