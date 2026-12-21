@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-21
 
+- `8735f91` – feat(i18n): add automatic orthography normalization in sync pipeline
 - `998e128` – feat(changelog): add English Auto-Sync entries to CHANGELOG.md
 - `bbe6bdc` – docs(agent): document 6h cron, rebase autostash, daily filter, and progress bar fix
 - `abf0483` – ci: use git pull --rebase --autostash and stage farsi_resources.json
