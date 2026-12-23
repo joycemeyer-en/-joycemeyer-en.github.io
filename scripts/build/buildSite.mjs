@@ -1028,7 +1028,7 @@ export function buildStaticSite(options = {}) {
                 </a>
                 <a class="card" href="${withBase(basePath, '/podcasts/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
-                    <span class="cat-icon-box">${renderIcon('headphones', 19)}</span>
+                    <span class="cat-icon-box">${renderIcon('mic', 19)}</span>
                     <span class="badge">${resourcesData.podcasts.length} items</span>
                   </div>
                   <h2 class="card-title">Podcasts &amp; Audio</h2>
@@ -1036,7 +1036,7 @@ export function buildStaticSite(options = {}) {
                 </a>
                 <a class="card" href="${withBase(basePath, '/ebooks/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
-                    <span class="cat-icon-box">${renderIcon('book-open', 19)}</span>
+                    <span class="cat-icon-box">${renderIcon('devotional', 19)}</span>
                     <span class="badge">${(resourcesData.ebooks || []).length} books</span>
                   </div>
                   <h2 class="card-title">Books</h2>
@@ -1084,7 +1084,7 @@ export function buildStaticSite(options = {}) {
                 </a>
                 <a class="card" href="${withBase(basePath, '/catalog/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
-                    <span class="cat-icon-box">${renderIcon('file-text', 19)}</span>
+                    <span class="cat-icon-box">${renderIcon('fileText', 19)}</span>
                     <span class="badge">${(resourcesData.catalog || []).length} items</span>
                   </div>
                   <h2 class="card-title">Catalog</h2>
@@ -1092,7 +1092,7 @@ export function buildStaticSite(options = {}) {
                 </a>
                 <a class="card" href="${withBase(basePath, '/gifts/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
-                    <span class="cat-icon-box">${renderIcon('heart', 19)}</span>
+                    <span class="cat-icon-box">${renderIcon('gift', 19)}</span>
                     <span class="badge">${(resourcesData.gifts || []).length} items</span>
                   </div>
                   <h2 class="card-title">Gifts</h2>
@@ -1139,7 +1139,7 @@ export function buildStaticSite(options = {}) {
       title: 'Podcasts & Audio',
       subtitle: 'Official English podcasts and Enjoying Everyday Life audio teachings',
       sourceUrl: 'https://joycemeyer.org/Shows/podcast',
-      icon: 'headphones',
+      icon: 'mic',
       items: resourcesData.podcasts || [],
     });
 
@@ -1148,7 +1148,7 @@ export function buildStaticSite(options = {}) {
       title: 'Books',
       subtitle: 'Official books by Joyce Meyer on joycemeyer.org/Shop',
       sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Books',
-      icon: 'book-open',
+      icon: 'devotional',
       items: resourcesData.ebooks || [],
     });
 
@@ -1202,7 +1202,7 @@ export function buildStaticSite(options = {}) {
       title: 'Catalog',
       subtitle: 'Official Joyce Meyer Ministries catalog on joycemeyer.org/Shop',
       sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Catalog',
-      icon: 'file-text',
+      icon: 'fileText',
       items: resourcesData.catalog || [],
     });
 
@@ -1211,7 +1211,7 @@ export function buildStaticSite(options = {}) {
       title: 'Gifts',
       subtitle: 'Official gift resources on joycemeyer.org/Shop',
       sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Gifts',
-      icon: 'heart',
+      icon: 'gift',
       items: resourcesData.gifts || [],
     });
 
