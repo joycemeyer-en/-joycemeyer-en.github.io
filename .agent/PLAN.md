@@ -13,6 +13,6 @@
 - Home page with KPI strip, Daily Inspiration, Verse of the Day, latest devotionals, latest videos, and 9 thematic categories.
 - Paginated sections for `/devotionals/`, `/videos/`, `/posts/`, plus canonical SEO detail pages.
 - `/bible/` with Translation Selector (`NIV`, `AMPC`, `ESV`, `NLT`) and all 66 English Bible books.
-- `/resources/` hub with `/study-library/`, `/podcasts/`, `/ebooks/`, and `/tv-schedule/`.
+- `/resources/` hub with `/study-library/` (from `joycemeyer.org/study`), `/podcasts/`, `/tv-schedule/`, and all 9 `joycemeyer.org/Shop` categories (`/ebooks/`, `/audiobooks/`, `/digital-resources/`, `/teachings/`, `/shop-bibles/`, `/featured-resources/`, `/catalog/`, `/gifts/`, `/sale/`).
 - `/search/` with normalized English matching and live header autocomplete dropdown.
 - `/api/` Live API Explorer + `/api/v1/*.json` + OpenAPI 3.1 specification.

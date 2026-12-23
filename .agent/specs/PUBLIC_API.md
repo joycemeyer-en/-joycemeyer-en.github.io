@@ -9,7 +9,7 @@ All endpoints are static, read-only JSON files served under `/api/v1/` with an i
 - `/api/v1/posts.json` — English articles and study notes list.
 - `/api/v1/videos.json` — `@joycemeyer` YouTube videos and Shorts.
 - `/api/v1/categories.json` — 9 thematic English categories.
-- `/api/v1/resources.json` — Official English study library, podcasts, books, and TV broadcasts.
+- `/api/v1/resources.json` — Official English Bible studies (`joycemeyer.org/study`), podcasts, TV broadcasts, and all 9 `joycemeyer.org/Shop` categories (`Books`, `Audiobooks`, `Digital Resources`, `Teachings`, `Bibles`, `Featured Resources`, `Catalog`, `Gifts`, `Sale`).
 - `/api/v1/bible/translations.json` — English Bible translations and license status.
 - `/api/v1/bible/books.json` — 66 English Bible books with USFM codes.
 - `/api/v1/shortlinks.json` — Deterministic Base62 short links (`/s/<code>/`) mapping to content, category, resource, and static routes.
