@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-23
 
+- `45f9b78` – fix(resources): use geo-safe curated book links so non-US visitors never hit /404
 - `c90d97d` – fix(resources): fix FA PDF URLs, DE podcast/ratgeber links, and EN 404 resource links
 - `6ba42f7` – docs(agent): document short_links table, Google verification, and 48x48 favicon in DATABASE.md & SEO_AND_PERFORMANCE.md
 - `bc7f3de` – docs(architecture): document playlist-aware categorizer, series chips, and chapter-only Bible parsing
