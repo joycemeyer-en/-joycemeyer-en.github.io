@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-23
 
+- `9590c59` – fix(resources,footer): separate Books and Study Guides from /Shop and update EN footer labels
 - `8410a3f` – feat(resources): separate Books, Study Guides/Alltagsratgeber, Podcasts, and Zeugnisse
 - `45f9b78` – fix(resources): use geo-safe curated book links so non-US visitors never hit /404
 - `c90d97d` – fix(resources): fix FA PDF URLs, DE podcast/ratgeber links, and EN 404 resource links
