@@ -275,7 +275,7 @@ export function buildStaticSite(options = {}) {
       categories: item.categories.map((c) => c.slug),
       categoryNames: item.categories.map((c) => c.name_local),
       tNorm: buildSearchableEnglish(item.title),
-      dNorm: buildSearchableEnglish(`${item.description} ${item.body_markdown}`),
+      dNorm: buildSearchableEnglish(`${item.description} ${item.playlist_title || ''} ${item.body_markdown}`),
       cNorm: buildSearchableEnglish(item.categories.map((c) => c.name_local).join(' ')),
       rNorm: buildSearchableEnglish(item.bibleRefs.map((r) => r.display_local).join(' ')),
     }));
@@ -641,6 +641,11 @@ export function buildStaticSite(options = {}) {
                           `<a class="badge badge-neutral" href="${withBase(basePath, `/categories/${c.slug}/`)}">${escapeHtml(c.name_local)}</a>`
                       )
                       .join('')}
+                    ${
+                      isVideo && item.playlist_title
+                        ? `<a class="badge badge-accent" href="${withBase(basePath, `/search/?q=${encodeURIComponent(item.playlist_title)}`)}" title="Series / Playlist">${renderIcon('video', 13)} ${escapeHtml(item.playlist_title)}</a>`
+                        : ''
+                    }
                   </div>
                   <h1 style="margin:0 0 1.2rem;font-size:clamp(1.45rem,2.5vw,1.95rem);line-height:1.4;">${escapeHtml(item.title)}</h1>
                   ${

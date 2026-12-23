@@ -28,6 +28,7 @@ export function categorizeContent(item) {
   }
 
   const titleNorm = normalizeEnglish(item.title || '');
+  const playlistNorm = normalizeEnglish(item.playlistTitle || '');
   const descNorm = normalizeEnglish(item.description || '');
   const bodyNorm = normalizeEnglish(item.body || '');
 
@@ -36,8 +37,9 @@ export function categorizeContent(item) {
     let score = 0;
     for (const kw of cat.normalizedKeywords) {
       if (titleNorm.includes(kw)) score += 3;
+      if (playlistNorm && playlistNorm.includes(kw)) score += 2;
       if (descNorm.includes(kw)) score += 2;
-      if (bodyNorm.includes(kw)) score += 1;
+      else if (bodyNorm.includes(kw)) score += 1;
     }
     if (score > 0) scored.push({ slug: cat.slug, score });
   }
@@ -52,8 +54,9 @@ export function categorizeContent(item) {
   }
 
   const topScore = scored[0].score;
+  const secondThreshold = Math.max(3, Math.min(6, topScore * 0.5));
   const selected = scored
-    .filter((entry, idx) => idx === 0 || (idx === 1 && entry.score >= Math.max(3, topScore * 0.6)))
+    .filter((entry, idx) => idx === 0 || (idx === 1 && entry.score >= secondThreshold))
     .map((entry) => ({
       slug: entry.slug,
       source: 'rule_based',
