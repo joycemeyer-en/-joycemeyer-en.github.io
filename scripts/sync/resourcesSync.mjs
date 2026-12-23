@@ -189,6 +189,38 @@ async function fetchShopCategory(categoryName, subtitle) {
   return items;
 }
 
+async function fetchStudyLibrary() {
+  const res = await fetch('https://joycemeyer.org/study', {
+    headers: { 'User-Agent': 'Mozilla/5.0' },
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!res.ok) return [];
+  const html = await res.text();
+  const seen = new Set();
+  const items = [];
+  const decodeHtml = (str) =>
+    str
+      .replace(/&amp;/g, '&')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&nbsp;/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+  for (const m of html.matchAll(/<a[^>]+href="(\/Study\?id=[^"]+)"[^>]*data-title="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+    const itemUrl = `https://joycemeyer.org${m[1]}`;
+    const title = decodeHtml(m[2]);
+    if (!title || seen.has(itemUrl)) continue;
+    seen.add(itemUrl);
+    const descMatch = m[3].match(/<p[^>]*class="[^"]*card-text[^"]*"[^>]*>([\s\S]*?)<\/p>/i);
+    const subtitle = descMatch
+      ? decodeHtml(descMatch[1].replace(/<[^>]+>/g, ''))
+      : 'Free online Bible study on joycemeyer.org/study';
+    items.push({ title, url: itemUrl, subtitle });
+  }
+  return items;
+}
+
 export async function syncEnResources(cachePath = CACHE_PATH) {
   const previous = loadCachedResources(cachePath);
   const next = {
@@ -197,6 +229,45 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
   };
 
   try {
+    // Fetch free online Bible Studies directly from joycemeyer.org/study (never Articles)
+    try {
+      const studies = await fetchStudyLibrary();
+      if (studies.length > 0) {
+        next.studyLibrary = studies;
+      }
+    } catch {
+      // Keep cached studyLibrary
+    }
+
+    // Fetch all 9 official Shop categories from joycemeyer.org/Shop (1 request per category, p=250)
+    const shopMappings = [
+      ['ebooks', 'Books', 'Official book by Joyce Meyer on joycemeyer.org/Shop'],
+      ['audiobooks', 'Audiobooks', 'Official audiobook by Joyce Meyer on joycemeyer.org/Shop'],
+      ['digitalResources', 'Digital Resources', 'Official digital teaching & resource on joycemeyer.org/Shop'],
+      ['teachings', 'Teachings', 'Official teaching series by Joyce Meyer on joycemeyer.org/Shop'],
+      ['shopBibles', 'Bibles', 'Official Bible edition on joycemeyer.org/Shop'],
+      ['featuredResources', 'Featured Resources', 'Featured resource on joycemeyer.org/Shop'],
+      ['catalog', 'Catalog', 'Official resource catalog on joycemeyer.org/Shop'],
+      ['gifts', 'Gifts', 'Official gift resource on joycemeyer.org/Shop'],
+      ['sale', 'Sale', 'Special offer on joycemeyer.org/Shop'],
+    ];
+
+    for (const [key, catName, subtitle] of shopMappings) {
+      try {
+        const items = await fetchShopCategory(catName, subtitle);
+        if (items.length > 0) {
+          next[key] = items;
+        }
+      } catch {
+        // Keep cached category items
+      }
+    }
+
+    if (!Array.isArray(next.ebooks) || next.ebooks.length === 0) {
+      next.ebooks = CURATED_BOOKS;
+    }
+
+    // Fetch official /Shows/ URLs from sitemap.xml for Podcasts & Audio
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 12000);
     const res = await fetch('https://joycemeyer.org/sitemap.xml', {
@@ -212,66 +283,6 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
           .replace(/[-_]+/g, ' ')
           .replace(/\b\w/g, (c) => c.toUpperCase())
           .trim();
-
-      const studyUrls = locs.filter((u) => /\/Grow-Your-Faith\/[a-z0-9_-]+\/[a-z0-9_-]+/i.test(u)).slice(0, 18);
-      if (studyUrls.length > 0) {
-        next.studyLibrary = studyUrls.map((url) => ({
-          title: toTitle(url),
-          url,
-          subtitle: 'Official biblical teaching & study guide on joycemeyer.org',
-        }));
-      }
-
-      // Fetch all 9 official Shop categories from joycemeyer.org/Shop (1 request per category, p=250)
-      const shopMappings = [
-        ['ebooks', 'Books', 'Official book by Joyce Meyer on joycemeyer.org/Shop'],
-        ['audiobooks', 'Audiobooks', 'Official audiobook by Joyce Meyer on joycemeyer.org/Shop'],
-        ['digitalResources', 'Digital Resources', 'Official digital teaching & resource on joycemeyer.org/Shop'],
-        ['teachings', 'Teachings', 'Official teaching series by Joyce Meyer on joycemeyer.org/Shop'],
-        ['shopBibles', 'Bibles', 'Official Bible edition on joycemeyer.org/Shop'],
-        ['featuredResources', 'Featured Resources', 'Featured resource on joycemeyer.org/Shop'],
-        ['catalog', 'Catalog', 'Official resource catalog on joycemeyer.org/Shop'],
-        ['gifts', 'Gifts', 'Official gift resource on joycemeyer.org/Shop'],
-        ['sale', 'Sale', 'Special offer on joycemeyer.org/Shop'],
-      ];
-
-      for (const [key, catName, subtitle] of shopMappings) {
-        try {
-          const items = await fetchShopCategory(catName, subtitle);
-          if (items.length > 0) {
-            next[key] = items;
-          }
-        } catch {
-          // Keep cached category items
-        }
-      }
-
-      if (!Array.isArray(next.ebooks) || next.ebooks.length === 0) {
-        next.ebooks = CURATED_BOOKS;
-      }
-
-      // Action Plans go strictly into Study Guides (studyLibrary), never Books
-      try {
-        const shopRes = await fetch('https://joycemeyer.org/Shop', {
-          headers: { 'User-Agent': 'Mozilla/5.0' },
-          signal: AbortSignal.timeout(10000),
-        });
-        if (shopRes.ok) {
-          const shopHtml = await shopRes.text();
-          const actionPaths = [...new Set(shopHtml.match(/\/shop\/ActionPlans\/[A-Za-z0-9_-]+/g) || [])];
-          for (const p of actionPaths) {
-            const url = `https://joycemeyer.org${p}`;
-            const title = await fetchPageTitle(url);
-            if (!title) continue;
-            next.studyLibrary = [
-              ...(next.studyLibrary || []).filter((s) => s.url !== url),
-              { title, url, subtitle: 'Official Study Guide & Action Plan on joycemeyer.org' },
-            ];
-          }
-        }
-      } catch {
-        // Keep cached studyLibrary
-      }
 
       const showUrls = locs
         .filter((u) => /\/Shows\//i.test(u) && !/Station-Finder/i.test(u))
