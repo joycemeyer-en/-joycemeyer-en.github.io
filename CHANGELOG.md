@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-23
 
+- `c0ccb39` – fix(bible): extract chapter-only Bible references across videos, devotionals, and posts
 - `e205b5e` – chore(assets): update editorial image (1152x864) and matching favicons
 - `4f41dcd` – feat(seo): add root /favicon.ico and 48x48 PNG icon for Google Search Console
 - `5d4982c` – chore(seo): add Google Search Console verification file
