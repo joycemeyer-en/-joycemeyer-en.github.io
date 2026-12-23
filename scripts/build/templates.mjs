@@ -192,6 +192,7 @@ export function renderLayout({
             <li><a href="${withBase(basePath, '/resources/')}">${renderIcon('folder', 15)} <span>Resources Hub</span></a></li>
             <li><a href="${withBase(basePath, '/podcasts/')}">${renderIcon('headphones', 15)} <span>Podcasts &amp; Audio</span></a></li>
             <li><a href="${withBase(basePath, '/ebooks/')}">${renderIcon('book-open', 15)} <span>Books</span></a></li>
+            <li><a href="${withBase(basePath, '/audiobooks/')}">${renderIcon('headphones', 15)} <span>Audiobooks</span></a></li>
             <li><a href="${withBase(basePath, '/study-library/')}">${renderIcon('calendar', 15)} <span>Study Guides</span></a></li>
             <li><a href="${withBase(basePath, '/tv-schedule/')}">${renderIcon('tv', 15)} <span>TV &amp; Broadcasts</span></a></li>
             <li><a href="${withBase(basePath, '/categories/')}">${renderIcon('categories', 15)} <span>Topics</span></a></li>

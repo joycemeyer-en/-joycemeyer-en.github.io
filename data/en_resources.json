@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T19:18:17.003Z",
+  "syncedAt": "2026-12-23T19:27:28.076Z",
   "studyLibrary": [
     {
       "title": "What Are You Talking About",
@@ -131,13 +131,88 @@
   ],
   "ebooks": [
     {
-      "title": "100 Ways to Simplify Your Life",
-      "url": "https://joycemeyer.org/shop/Books/009085",
+      "title": "My Battlefield: A Life Broken and Made Whole",
+      "url": "https://joycemeyer.org/shop/Books/A015452",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
-      "title": "20 Ways to Make Every Day Better - Paperback",
-      "url": "https://joycemeyer.org/shop/Books/014915",
+      "title": "Battlefield of the Mind Anniversary Edition",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/016204",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Wounds of Rejection",
+      "url": "https://joycemeyer.org/shop/Books/A015032",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman",
+      "url": "https://joycemeyer.org/shop/Books/011537",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Study Guide – Updated Edition",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/A015017",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Journal",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/015364",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Devotional",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/000159",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind for Kids",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/016205",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Change Your Words, Change Your Life",
+      "url": "https://joycemeyer.org/shop/Books/006168",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Authentically, Uniquely You",
+      "url": "https://joycemeyer.org/shop/Books/013906",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Age Without Getting Old",
+      "url": "https://joycemeyer.org/shop/Books/013695",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Beginning Your Day God’s Way Devotional",
+      "url": "https://joycemeyer.org/shop/Books/016228",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What About Me?",
+      "url": "https://joycemeyer.org/shop/Books/015726",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do It Afraid",
+      "url": "https://joycemeyer.org/shop/Books/013239",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Answer to Anxiety",
+      "url": "https://joycemeyer.org/shop/Books/015077",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Answer to Anxiety – Large Print",
+      "url": "https://joycemeyer.org/shop/Books/015078",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Life You Love Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/011015",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
@@ -146,18 +221,313 @@
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
-      "title": "21 Ways to Finding Peace And Happiness",
-      "url": "https://joycemeyer.org/shop/Books/000168",
+      "title": "Do It Afraid Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/013241",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
-      "title": "40 Things the Word of God Does for You - eBook",
-      "url": "https://joycemeyer.org/shop/Books/011467",
+      "title": "Overcoming Every Problem – Large Print",
+      "url": "https://joycemeyer.org/shop/Books/015134",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
-      "title": "5-Year Journal",
-      "url": "https://joycemeyer.org/shop/Books/015723",
+      "title": "Blessed In the Mess – Large Print",
+      "url": "https://joycemeyer.org/shop/Books/015137",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Loving People Who Are Hard to Love Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/014530",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/011538",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Psalm 23 Journal",
+      "url": "https://joycemeyer.org/shop/Books/014844",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Approval Fix",
+      "url": "https://joycemeyer.org/shop/Books/007376",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "No Time for Worry – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012768",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Are You Going to Believe? – eBook",
+      "url": "https://joycemeyer.org/shop/Books/008647",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Total Reset: Battle Strategies to Renew Your Mind",
+      "url": "https://joycemeyer.org/shop/Books/016318",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unshakeable Trust Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/010081",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Hope",
+      "url": "https://joycemeyer.org/shop/Books/015833",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Keys to a Happy and Healthy Marriage",
+      "url": "https://joycemeyer.org/shop/Books/016223",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Step by Step – How to Study God’s Word - eBook",
+      "url": "https://joycemeyer.org/shop/Books/015056",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Prayer Journal",
+      "url": "https://joycemeyer.org/shop/Books/014072",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Enjoying Successful Relationships – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012755",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Joy of the Lord Is My Strength Journal",
+      "url": "https://joycemeyer.org/shop/Books/014864",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Battles Belong to the Lord Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/012721",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Every Problem",
+      "url": "https://joycemeyer.org/shop/Books/015133",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Blessed in the Mess Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/015138",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "When Worry Whispers",
+      "url": "https://joycemeyer.org/shop/Books/015263",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What About Me? Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/015728",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Loving People Who Are Hard to Love",
+      "url": "https://joycemeyer.org/shop/Books/014528",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Be Joyful",
+      "url": "https://joycemeyer.org/shop/Books/014430",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Never Give Up! - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/005430",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Seize the Day Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/009883",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Start Your New Life Today - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/006805",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Journal",
+      "url": "https://joycemeyer.org/shop/Books/013511",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Battles Belong to the Lord – Large Print",
+      "url": "https://joycemeyer.org/shop/Books/013108",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Authentically, Uniquely You Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/013908",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Confident Woman",
+      "url": "https://joycemeyer.org/shop/Books/007789",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Thoughts – Paperback",
+      "url": "https://joycemeyer.org/shop/Books/014871",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Life I Love Journal",
+      "url": "https://joycemeyer.org/shop/Books/013468",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Good Thoughts, Great Life",
+      "url": "https://joycemeyer.org/shop/Books/015092",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Perfect Love",
+      "url": "https://joycemeyer.org/shop/Books/007238",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Pathway to Success",
+      "url": "https://joycemeyer.org/shop/Books/015545",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living Confidently - Bible Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/A015646",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Seize the Day",
+      "url": "https://joycemeyer.org/shop/Books/009652",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Mind Connection - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/012699",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Total Reset: A Guided Journal by Joyce Meyer",
+      "url": "https://joycemeyer.org/shop/Books/015445",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ephesians: The Biblical Commentary",
+      "url": "https://joycemeyer.org/shop/Books/012356",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Galatians: A Biblical Study",
+      "url": "https://joycemeyer.org/shop/Books/013063",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Joy of an Uncluttered Life",
+      "url": "https://joycemeyer.org/shop/Books/015906",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "You Can Begin Again - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/012564",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Get Your Hopes Up! - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/013460",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "100 Ways to Simplify Your Life",
+      "url": "https://joycemeyer.org/shop/Books/009085",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Words to Live By",
+      "url": "https://joycemeyer.org/shop/Books/014727",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Philippians: A Biblical Study",
+      "url": "https://joycemeyer.org/shop/Books/013694",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "James: The Biblical Commentary",
+      "url": "https://joycemeyer.org/shop/Books/012357",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Colossians: A Biblical Study",
+      "url": "https://joycemeyer.org/shop/Books/013064",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Prayer",
+      "url": "https://joycemeyer.org/shop/Books/013932",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Prayer Journal",
+      "url": "https://joycemeyer.org/shop/Books/015256",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Uniquely You",
+      "url": "https://joycemeyer.org/shop/Books/014718",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Best Day Ever Kids Devotional",
+      "url": "https://joycemeyer.org/shop/Books/012719",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finding Hope: When Life Takes a Painful Detour",
+      "url": "https://joycemeyer.org/shop/Books/016192",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Dressed for Battle",
+      "url": "https://joycemeyer.org/shop/Books/A015204",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Hold On: 10 Ways to Stay Determined for Better Days!",
+      "url": "https://joycemeyer.org/shop/Books/015242",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Words of Wisdom: A Proverbs Scripture Journal",
+      "url": "https://joycemeyer.org/shop/Books/A016159",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Confident Woman Journal",
+      "url": "https://joycemeyer.org/shop/Books/013904",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Feelings: Journal Beyond Your Emotions",
+      "url": "https://joycemeyer.org/shop/Books/013910",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Wake Up to the Word Devotional",
+      "url": "https://joycemeyer.org/shop/Books/009506",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God's Greatest Gifts",
+      "url": "https://joycemeyer.org/shop/Books/009007",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
@@ -166,74 +536,519 @@
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
+      "title": "Faith, Hope & Love Scriptures",
+      "url": "https://joycemeyer.org/shop/Books/015868",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Getting Unstuck",
+      "url": "https://joycemeyer.org/shop/Books/A016262",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Battlefield Journal",
+      "url": "https://joycemeyer.org/shop/Catalog/A015873",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Loved, Chosen, & Free",
+      "url": "https://joycemeyer.org/shop/Books/015823",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Thoughts Devotional",
+      "url": "https://joycemeyer.org/shop/Books/007076",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Pray - Audio Book",
+      "url": "https://joycemeyer.org/shop/Books/012753",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Dream Big. Pray Bold. Live Brave.",
+      "url": "https://joycemeyer.org/shop/Books/016362",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "5-Year Journal",
+      "url": "https://joycemeyer.org/shop/Books/015723",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "20 Ways to Make Every Day Better - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/014915",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Hear from God - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/000175",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Building Healthy Relationships – Bible Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/A015994",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Hearing from God – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012749",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Graceful Living Journal",
+      "url": "https://joycemeyer.org/shop/Books/015711",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overload",
+      "url": "https://joycemeyer.org/shop/Books/009066",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unshakeable Hope",
+      "url": "https://joycemeyer.org/shop/Books/A015310",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finding God’s Will for Your Life",
+      "url": "https://joycemeyer.org/shop/Books/015724",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living with Joy",
+      "url": "https://joycemeyer.org/shop/Books/014536",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Anxiety - Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012761",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Time with God Devotional",
+      "url": "https://joycemeyer.org/shop/Books/010082",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "In Search of Wisdom",
+      "url": "https://joycemeyer.org/shop/Books/013693",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Thoughts for Your Health",
+      "url": "https://joycemeyer.org/shop/Books/016077",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "21 Ways to Finding Peace and Happiness",
+      "url": "https://joycemeyer.org/shop/Books/000168",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Be Ready for Anything",
+      "url": "https://joycemeyer.org/shop/Books/015634",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Confident Mom",
+      "url": "https://joycemeyer.org/shop/Books/007373",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "With God – Experience the Power that Makes All Things Possible",
+      "url": "https://joycemeyer.org/shop/Books/013962",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Prayer - eBook",
+      "url": "https://joycemeyer.org/shop/Books/013933",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unshakeable Trust",
+      "url": "https://joycemeyer.org/shop/Books/010079",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming: A Soul-Healing Journal",
+      "url": "https://joycemeyer.org/shop/Books/012947",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Quiet Times with God Devotional",
+      "url": "https://joycemeyer.org/shop/Books/011594",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman Devotional",
+      "url": "https://joycemeyer.org/shop/Books/012723",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Mornings with God Devotional",
+      "url": "https://joycemeyer.org/shop/Books/015729",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Me and My Big Mouth!",
+      "url": "https://joycemeyer.org/shop/Books/000120",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unburdened",
+      "url": "https://joycemeyer.org/shop/Books/A015993",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Managing Your Emotions Devotional",
+      "url": "https://joycemeyer.org/shop/Books/015150",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Thank You",
+      "url": "https://joycemeyer.org/shop/Books/014418",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Habits of a Godly Woman",
+      "url": "https://joycemeyer.org/shop/Books/013664",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Enjoy Your Journey",
+      "url": "https://joycemeyer.org/shop/Books/010243",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Beauty for Ashes",
+      "url": "https://joycemeyer.org/shop/Books/000113",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Simple Prayer",
+      "url": "https://joycemeyer.org/shop/Books/000158",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Making Marriage Work",
+      "url": "https://joycemeyer.org/shop/Books/000160",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Root of Rejection",
+      "url": "https://joycemeyer.org/shop/Books/000114",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Being Thankful Devotional",
+      "url": "https://joycemeyer.org/shop/Books/007720",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Closer to God Each Day Devotional",
+      "url": "https://joycemeyer.org/shop/Books/008145",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Yourself a Favor...Forgive",
+      "url": "https://joycemeyer.org/shop/Books/006032",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living Beyond Your Feelings",
+      "url": "https://joycemeyer.org/shop/Books/005793",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Words Matter",
+      "url": "https://joycemeyer.org/shop/Books/A014917",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Making Good Habits, Breaking Bad Habits - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/014138",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Journey with God Journal",
+      "url": "https://joycemeyer.org/shop/Books/015995",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Daily Devotions from Psalms: 365 Devotions – Leather",
+      "url": "https://joycemeyer.org/shop/Books/014688",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living Beyond Your Feelings",
+      "url": "https://joycemeyer.org/shop/Books/012876",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Talk with God",
+      "url": "https://joycemeyer.org/shop/Books/015363",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Facing Fear and Moving Forward – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012750",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Why, God, Why?",
+      "url": "https://joycemeyer.org/shop/Books/000111",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "You Are Loved - eBook",
+      "url": "https://joycemeyer.org/shop/Books/A015436",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Worry-Free Living",
+      "url": "https://joycemeyer.org/shop/Books/009554",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ending Your Day Right Devotional - Blue",
+      "url": "https://joycemeyer.org/shop/Books/009896",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Incredible Power of God’s Word",
+      "url": "https://joycemeyer.org/shop/Books/013905",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "When, God, When?",
+      "url": "https://joycemeyer.org/shop/Books/000112",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I Am With You",
+      "url": "https://joycemeyer.org/shop/Books/A015509",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Growing in Spiritual Maturity - Bible Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/A015647",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Secret Power of God’s Word for Teens",
+      "url": "https://joycemeyer.org/shop/Books/014498",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman Devotional - Leather",
+      "url": "https://joycemeyer.org/shop/Books/013119",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Thoughts – Overcoming Fear",
+      "url": "https://joycemeyer.org/shop/Books/A015015",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Knowing God",
+      "url": "https://joycemeyer.org/shop/Books/A015006",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Battles Belong to the Lord",
+      "url": "https://joycemeyer.org/shop/Books/012720",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Learning How to Rest",
+      "url": "https://joycemeyer.org/shop/Books/A015840",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Confident Woman Devotional Revised and Expanded",
+      "url": "https://joycemeyer.org/shop/Books/011605",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Life You Love",
+      "url": "https://joycemeyer.org/shop/Books/011014",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Tell Them I Love Them - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/000108",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Words",
+      "url": "https://joycemeyer.org/shop/Books/008735",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit Scriptures",
+      "url": "https://joycemeyer.org/shop/Books/A015060",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "When Worry Whispers",
+      "url": "https://joycemeyer.org/shop/Books/016222",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Uniquely You",
+      "url": "https://joycemeyer.org/shop/Books/015993",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Dear Heavenly Father - 100 Simple Prayer Starters",
+      "url": "https://joycemeyer.org/shop/Books/A015141",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Blessed in the Mess",
+      "url": "https://joycemeyer.org/shop/Books/015136",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ending Your Day Right Devotional - Updated",
+      "url": "https://joycemeyer.org/shop/Catalog/A016379",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind for Teens - Revised Edition",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/011011",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God's Good Plan for Your Life",
+      "url": "https://joycemeyer.org/shop/Books/016146",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Courage to Change",
+      "url": "https://joycemeyer.org/shop/Books/016220",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Good Health, Good Life",
+      "url": "https://joycemeyer.org/shop/Books/007974",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finally Free",
+      "url": "https://joycemeyer.org/shop/Books/A016191",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Starting Your Day Right Devotional - Updated",
+      "url": "https://joycemeyer.org/shop/Catalog/A016378",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Learning to Hear God's Voice",
+      "url": "https://joycemeyer.org/shop/Books/015346",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Knowing God Intimately - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/008011",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Be Still",
+      "url": "https://joycemeyer.org/shop/Books/014843",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Confidently You",
+      "url": "https://joycemeyer.org/shop/Books/014895",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Prayer Journal",
+      "url": "https://joycemeyer.org/shop/Books/010718",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Strength for Each Day Devotional",
+      "url": "https://joycemeyer.org/shop/Books/013909",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Powerful Thinking",
+      "url": "https://joycemeyer.org/shop/Books/014124",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Promises for Your Everyday Life Devotional",
+      "url": "https://joycemeyer.org/shop/Books/012235",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Trusting God Day by Day Devotional",
+      "url": "https://joycemeyer.org/shop/Books/006170",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Brokenhearted",
+      "url": "https://joycemeyer.org/shop/Books/000123",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
       "title": "A New Way of Living - eBook",
       "url": "https://joycemeyer.org/shop/Books/008651",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Hearing from God Each Morning Devotional",
+      "url": "https://joycemeyer.org/shop/Books/004749",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Daily Devotions from Psalms: 365 Devotions",
+      "url": "https://joycemeyer.org/shop/Books/014532",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Does the Bible Say about the Holy Spirit - eBook",
+      "url": "https://joycemeyer.org/shop/Books/016000",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Secret Power of Speaking God’s Word Gift Edition",
+      "url": "https://joycemeyer.org/shop/Books/011013",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Come & Behold Him",
+      "url": "https://joycemeyer.org/shop/Books/a015454",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "40 Things the Word of God Does for You - eBook",
+      "url": "https://joycemeyer.org/shop/Books/011467",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Depression - eBook",
+      "url": "https://joycemeyer.org/shop/Books/012471",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Step by Step – How to Study God’s Word",
+      "url": "https://joycemeyer.org/shop/Books/015055",
+      "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Starting Your Day Right Devotional - Purple",
+      "url": "https://joycemeyer.org/shop/Books/009895",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
     },
     {
       "title": "Amazing Grace",
       "url": "https://joycemeyer.org/shop/Books/015710",
       "subtitle": "Official book by Joyce Meyer on joycemeyer.org/Shop"
-    },
-    {
-      "title": "Battlefield of the Mind",
-      "url": "https://joycemeyer.org/shop/Books/012768",
-      "subtitle": "Winning the battle in your mind through practical biblical truth and renewed thinking."
-    },
-    {
-      "title": "Healing the Soul of a Woman",
-      "url": "https://joycemeyer.org/Shop",
-      "subtitle": "How to overcome your emotional wounds and experience deep inner healing in Christ."
-    },
-    {
-      "title": "Quiet Times with God Devotional",
-      "url": "https://joycemeyer.org/dailydevo",
-      "subtitle": "365 daily devotions to deepen your fellowship with God every day."
-    },
-    {
-      "title": "Mornings with God",
-      "url": "https://joycemeyer.org/dailydevo",
-      "subtitle": "Daily encouragement and scripture-based reflections to start each morning in peace."
-    },
-    {
-      "title": "Trusting God Day by Day",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "365 daily devotions on learning to trust God through every season of life."
-    },
-    {
-      "title": "Do It Afraid: Embracing Courage in the Face of Fear",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "Practical biblical steps to recognize, confront, and overcome fear with faith."
-    },
-    {
-      "title": "Power Thoughts: 12 Strategies to Win the Battle of the Mind",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "Twelve life-changing habits for aligning your thoughts with God’s Word."
-    },
-    {
-      "title": "Managing Your Emotions",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "Biblical wisdom for living with emotional stability instead of being ruled by feelings."
-    },
-    {
-      "title": "Starting Your Day Right",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "Devotions for each morning of the year to build a joyful, faith-filled mindset."
-    },
-    {
-      "title": "Ending Your Day Right",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "Evening devotions to release worry, practice gratitude, and rest in God’s peace."
-    },
-    {
-      "title": "The Everyday Life Bible",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "The Amplified Bible with practical commentary, book introductions, and daily life notes by Joyce Meyer."
-    },
-    {
-      "title": "In Search of Wisdom",
-      "url": "https://joycemeyer.org/store",
-      "subtitle": "Life-changing truths in the Book of Proverbs for everyday decisions and relationships."
     }
   ],
   "tvSchedule": {
@@ -251,5 +1066,2501 @@
         "details": "Official English channel at @joycemeyer"
       }
     ]
-  }
+  },
+  "audiobooks": [
+    {
+      "title": "Authentically, Uniquely You – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016017",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Wounds of Rejection - Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A015837",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Loving People Who Are Hard to Love – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016060",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do It Afraid – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016029",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Battlefield: A Life Broken and Made Whole - Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016343",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Mind Connection – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016084",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind - Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A015838",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Seven Things That Steal Your Joy – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016075",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Hear from God – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016050",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Knowing God Intimately – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016054",
+      "subtitle": "Official audiobook by Joyce Meyer on joycemeyer.org/Shop"
+    }
+  ],
+  "digitalResources": [
+    {
+      "title": "Why Do I Feel the Way I Feel? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010678",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "No Time for Worry – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012768",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living with Excellence and Integrity - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008658",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Grace, Grace and More Grace - Signature Series - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/A014996",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Hear from God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009594",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Don't Settle for Less Than the Best - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008734",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unleashing the Power of Faith - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008730",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Guard Your Heart - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008973",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Simplify Your Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008975",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Gift of Everyday Joy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009046",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Survive Change - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009222",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fight Like a Christian&#160;- Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009191",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Wrong Mindsets - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009188",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "It's Never Too Late - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009192",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keeping It Simple - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009323",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "You Are Never Alone - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009400",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Marriage: A Triumph or a Tragedy? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009475",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Trust God and Do Good – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009482",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I'm Okay and I'm on My Way - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009484",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Simple Prayer...Simple Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009596",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle Temptation - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009591",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Moving Forward - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009662",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle Your Finances - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009761",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Embracing a Life of Leadership - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009760",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Breaking the Cycle of Addiction - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009757",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Eat and Stay Thin - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009758",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Path to God's Purpose – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009950",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Succeed at Being Yourself - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010002",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keys to Loving Your Journey - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010328",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Life of Total Freedom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010246",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcome the Enemy with God's Truth - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011832",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Celebrate Life! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011210",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Burnt But Not Bitter&#160;- Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012136",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Right and Wrong Mindsets - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012665",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Invisible Kingdom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013097",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battle Strategies for a Victorious Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013503",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Wisdom for an Amazing Life",
+      "url": "https://joycemeyer.org/shop/Audio/013989",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God’s Plan for Your Restoration - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014349",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Pathway to Greatness – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014449",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Just Say It - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014604",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Tests, Trials, Temptations and Triumph - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015603",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Never Give Up! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015443",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Letting Go & Living Free - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014813",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living on Purpose, for a Purpose - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009972",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Words Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/008660",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Have a Dream for Your Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008655",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Marriage That Works - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010025",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Filled with Hope - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009195",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Are You Going to Believe? – eBook",
+      "url": "https://joycemeyer.org/shop/Books/008647",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Self-Help - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008656",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Walking in Love – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008222",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Using Your Time Wisely - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008742",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Step by Step: Overcoming Discouragement - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014810",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Don't Panic, This Is Just a Test - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012839",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Have Emotional Strength and Health - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011447",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unshakeable Trust Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012223",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Simple, Practical Changes with Real Results - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010399",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Shaping the Lives of Your Children - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009763",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Cure for Stress - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009600",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Freedom from Worry and Anxiety - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008714",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Are You Resisting or Assisting Devil - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008729",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Learning to Be Led by the Holy Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008984",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Character of God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008711",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Fear with Faith - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008972",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Mastering Your Emotions - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008982",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Managing Your Emotions - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008710",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "An Out-of-Control Soul - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010024",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Simple Prayer – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008715",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Attack Anxiety",
+      "url": "https://joycemeyer.org/shop/Audio/011417",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Recognizing and Dealing with Strife – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014765",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "When, God, When? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013140",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Pursuing What Matters Most - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008657",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Yielding to the Spirit – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009471",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Does Love Look Like? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009584",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Thoughts and Words – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014761",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Battle Belongs to the Lord - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009480",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "More Than Conquerers - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008654",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Calm, Cool and Collected - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010027",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Yourself a Favor...Forgive - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008979",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Mouth and God's Power - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008215",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Making Good Habits, Breaking Bad Habits Action Plan&#160;- Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/009590",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012177",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Understanding and Overcoming Depression - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008713",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Leaving the City of Regret - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008192",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Let God Fight Your Battles - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008659",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God Is Not Mad At You - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008976",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Thinking Transformed – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008811",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Facing Fear and Moving Forward – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012750",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Mind Connection Action Plan – Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/008921",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Codependent, Independent, or Dependent? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009472",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "We Can Get Along - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008653",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Confident in Christ - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008179",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Authentically, Uniquely You – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016017",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Word in You - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011488",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What’s Been on Your Mind Lately - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008180",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Something Good Is Going to Happen to You! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009589",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Moving Beyond Worry and Anxiety - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008193",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fear and Tormenting Spirits - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009601",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Holy Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009088",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Prayers That Get Answered - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008959",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Parables of Jesus – Part 2 - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/Audio/013376",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A Bible Study of Galatians Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012458",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A Bible Study of Philippians Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/013706",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Establishing Boundaries in Relationships - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010023",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Emotional Healing - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009479",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Total Restoration - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009597",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "It Is Finished - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010628",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Love People That Are Hard to Love - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010747",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Words – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008709",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keys to Breakthrough - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013998",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Wounds of Rejection - Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A015837",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Words - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009185",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Cure for the Insecure - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008194",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Secrets for a Healthy Heart - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013354",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Fearsome Four - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008980",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Anxiety - Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012761",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Pray - Audio Book",
+      "url": "https://joycemeyer.org/shop/Books/012753",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Jehovah Rapha (The Lord Our Healer) - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008712",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unleashing God’s Wisdom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014007",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living with Hope - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008759",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Anger Management - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009575",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unplug, Unwind and De-Stress! – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009461",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "With God All Things Are Possible - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013724",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Life Changing Attitudes - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014776",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ways to Increase Your Happiness - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014178",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Hearing from God – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012749",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Cause and Cure for Worry - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008978",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Bold, Confident and Courageous - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008758",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Root of Rejection and It's Results - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009473",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Now Is Your Time – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014588",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Step by Step – How to Study God’s Word - eBook",
+      "url": "https://joycemeyer.org/shop/Books/015056",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Winning the Waiting Game – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009959",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Heaven Is My Home - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012950",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Live 2 Love - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009189",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Yourself a Favor...Forgive - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008186",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Enjoying Successful Relationships – Audiobook",
+      "url": "https://joycemeyer.org/shop/Books/012755",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Busy Going Nowhere - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012191",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Enjoying Successful Relationships - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014242",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Facing Fear and Finding Freedom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009911",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Receiving and Giving Grace - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010022",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Understanding and Overcoming Depression – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009599",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Discerning the Voice of God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009474",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Unto Others - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009762",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Joy of Trusting God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010805",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Instantly Increase Your Joy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008216",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Change Your Words, Change Your Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009194",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God's Word for Your Life Audio Scripture - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/Audio/009024",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finding Hope in Troubled Times - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009553",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finding Freedom Through Facing Truth.- Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008641",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Getting Past Your Past - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008238",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Knowing Who You Are in Christ - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012972",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Trusting God When You Don't Understand - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010499",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Favorite Scriptures - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/Audio/010426",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Faith vs. Fear - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008983",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Be Led By the Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008233",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I Dare You - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008190",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Marriage",
+      "url": "https://joycemeyer.org/shop/Audio/010320",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Facing Life Head On - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009399",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Winning Life’s Battles – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009487",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What the Devil Doesn't Want You to Know – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009483",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Holy Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009586",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Grief and Loneliness - Audio Download",
+      "url": "https://joycemeyer.org/shop/Audio/009598",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How the Enemy Attacks Through People - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009476",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Hope of Seeing Change - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009186",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Life You Have Always Wanted - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009184",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Mind, Mouth, Moods and Attitudes - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009193",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Made for More - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009190",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Growing in Wisdom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008724",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Say Goodbye to Guilt - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008639",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Release God's Power - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008661",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "8 Ways to Live Conflict Free - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010026",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Do You Want Out of Life? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009740",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Loving People Who Are Hard to Love – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016060",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do It Afraid – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016029",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Psalm 23: The Lord Is My Shepherd - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008727",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/008664",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Battlefield: A Life Broken and Made Whole - Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016343",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Amazing Grace - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008974",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Life is What You Make It - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015923",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Mind Connection – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016084",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healthy Living: Spirit, Soul, and Body - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010139",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Nine Attitudes That Keep You Happy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008451",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Discover Your Adventure! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012566",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Calm Down and Cheer Up - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014193",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Joy and Enjoyment - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013537",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Developing Discipline and Self-Control - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012631",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind - Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A015838",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Root of Rejection – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009764",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "No Weapon Formed Against You Shall Prosper - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009557",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Seven Things That Steal Your Joy – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016075",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Set Your Mind for Success - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009477",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "7 Ways to Increase Your Happiness - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009398",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Up! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009441",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I Am Determined - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009595",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Is Faith and How Does It Work? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011106",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Baptism of the Holy Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010021",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit – Signature Series – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/016181",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Let Go and Learn to Enjoy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009587",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Lord's Prayer - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009393",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Steps to Health and Happiness - Audio Download",
+      "url": "https://joycemeyer.org/shop/Audio/010677",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Pray Effectively - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009588",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Be You. Be Free. - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014380",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Worship Wins the War – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009585",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Sit, Stand, Walk, Run - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013671",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "12 Reasons Why People Overeat - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009759",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Hear from God – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016050",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind – Signature Series - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008707",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Healing Word of God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009706",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Developing Power Thoughts - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014117",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Prayer - eBook",
+      "url": "https://joycemeyer.org/shop/Books/013933",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Be Godly in An Ungodly World - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009485",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Understanding Your Triggers and Avoiding the Trap of Offense – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009738",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "2027 Love Life Online Registration - Early Bird",
+      "url": "https://joycemeyer.org/shop/EventRegistration/A016285",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Live 2 Love - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008221",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Breaking Free of People-Pleasing Habit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008981",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Contentment and Satisfaction - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009593",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Spiritual Maturity - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010871",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle and Deal with Anger - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010028",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "You Are Loved - eBook",
+      "url": "https://joycemeyer.org/shop/Books/A015436",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Who Is God? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008726",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Candid Conversations on Suicide - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012561",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Heart, Christ's Home - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008206",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Jehovah Jireh (The Lord Our Provider) - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009478",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Pressing In and Pressing On (Updated) - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012961",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keeping God First - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010676",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Obedience - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009486",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Developing the Character of God – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015292",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Knowing God Intimately – Audiobook",
+      "url": "https://joycemeyer.org/shop/Audiobooks/A016054",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Does the Bible Say about the Holy Spirit - eBook",
+      "url": "https://joycemeyer.org/shop/Books/016000",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Becoming Debt Free - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009187",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "40 Things the Word of God Does for You - eBook",
+      "url": "https://joycemeyer.org/shop/Books/011467",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Depression - eBook",
+      "url": "https://joycemeyer.org/shop/Books/012471",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A New Way of Living - eBook",
+      "url": "https://joycemeyer.org/shop/Books/008651",
+      "subtitle": "Official digital teaching & resource on joycemeyer.org/Shop"
+    }
+  ],
+  "teachings": [
+    {
+      "title": "Why Do I Feel the Way I Feel? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010678",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living with Excellence and Integrity - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008658",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Grace, Grace and More Grace - Signature Series - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/A014996",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Hear from God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009594",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Don't Settle for Less Than the Best - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008734",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unleashing the Power of Faith - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008730",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Guard Your Heart - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008973",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Simplify Your Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008975",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Gift of Everyday Joy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009046",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Survive Change - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009222",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fight Like a Christian&#160;- Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009191",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Wrong Mindsets - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009188",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "It's Never Too Late - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009192",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keeping It Simple - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009323",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "You Are Never Alone - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009400",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Marriage: A Triumph or a Tragedy? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009475",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Trust God and Do Good – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009482",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I'm Okay and I'm on My Way - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009484",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Simple Prayer...Simple Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009596",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle Temptation - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009591",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Moving Forward - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009662",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle Your Finances - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009761",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Embracing a Life of Leadership - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009760",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Breaking the Cycle of Addiction - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009757",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Eat and Stay Thin - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009758",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Path to God's Purpose – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009950",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Succeed at Being Yourself - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010002",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keys to Loving Your Journey - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010328",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Life of Total Freedom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010246",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcome the Enemy with God's Truth - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011832",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Celebrate Life! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011210",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Burnt But Not Bitter&#160;- Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012136",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Right and Wrong Mindsets - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012665",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Invisible Kingdom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013097",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battle Strategies for a Victorious Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013503",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Wisdom for an Amazing Life",
+      "url": "https://joycemeyer.org/shop/Audio/013989",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God’s Plan for Your Restoration - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014349",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Pathway to Greatness – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014449",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Just Say It - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014604",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Tests, Trials, Temptations and Triumph - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015603",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Never Give Up! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015443",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Letting Go & Living Free - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014813",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living on Purpose, for a Purpose - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009972",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman Action Plan",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012114",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Words Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/008660",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Have a Dream for Your Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008655",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Marriage That Works - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010025",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Filled with Hope - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009195",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Self-Help - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008656",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Walking in Love – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008222",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Using Your Time Wisely - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008742",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Step by Step: Overcoming Discouragement - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014810",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Don't Panic, This Is Just a Test - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012839",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Have Emotional Strength and Health - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011447",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unshakeable Trust Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012223",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Simple, Practical Changes with Real Results - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010399",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Shaping the Lives of Your Children - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009763",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Cure for Stress - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009600",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Freedom from Worry and Anxiety - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008714",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Are You Resisting or Assisting Devil - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008729",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Learning to Be Led by the Holy Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008984",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Character of God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008711",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Fear with Faith - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008972",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Mastering Your Emotions - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008982",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Managing Your Emotions - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008710",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "An Out-of-Control Soul - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010024",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Simple Prayer – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008715",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Attack Anxiety",
+      "url": "https://joycemeyer.org/shop/Audio/011417",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Recognizing and Dealing with Strife – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014765",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "When, God, When? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013140",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Pursuing What Matters Most - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008657",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Yielding to the Spirit – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009471",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Does Love Look Like? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009584",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Is Faith and How Does It Work? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011106",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Baptism of the Holy Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010021",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit – Signature Series – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/016181",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Let Go and Learn to Enjoy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009587",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Lord's Prayer - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009393",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Steps to Health and Happiness - Audio Download",
+      "url": "https://joycemeyer.org/shop/Audio/010677",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Pray Effectively - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009588",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Be You. Be Free. - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014380",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Winning the Waiting Game – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009959",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Root of Rejection – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009764",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "No Weapon Formed Against You Shall Prosper - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009557",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Cause and Cure for Worry - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008978",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Bold, Confident and Courageous - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008758",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Root of Rejection and It's Results - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009473",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Now Is Your Time – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014588",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Heaven Is My Home - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012950",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Live 2 Love - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009189",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Yourself a Favor...Forgive - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008186",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Busy Going Nowhere - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012191",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Enjoying Successful Relationships - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014242",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Facing Fear and Finding Freedom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009911",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Receiving and Giving Grace - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010022",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Understanding and Overcoming Depression – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009599",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Discerning the Voice of God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009474",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Unto Others - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009762",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Joy of Trusting God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010805",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Instantly Increase Your Joy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008216",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Change Your Words, Change Your Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009194",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God's Word for Your Life Audio Scripture - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/Audio/009024",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finding Hope in Troubled Times - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009553",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Finding Freedom Through Facing Truth.- Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008641",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Getting Past Your Past - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008238",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Knowing Who You Are in Christ - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012972",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Trusting God When You Don't Understand - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010499",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Favorite Scriptures - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/Audio/010426",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Faith vs. Fear - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008983",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Be Led By the Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008233",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I Dare You - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008190",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Marriage",
+      "url": "https://joycemeyer.org/shop/Audio/010320",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Facing Life Head On - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009399",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Winning Life’s Battles – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009487",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What the Devil Doesn't Want You to Know – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009483",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living a Holy Life - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009586",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Overcoming Grief and Loneliness - Audio Download",
+      "url": "https://joycemeyer.org/shop/Audio/009598",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How the Enemy Attacks Through People - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009476",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Hope of Seeing Change - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009186",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Life You Have Always Wanted - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009184",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Mind, Mouth, Moods and Attitudes - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009193",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Made for More - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009190",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Growing in Wisdom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008724",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Say Goodbye to Guilt - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008639",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Release God's Power - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008661",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "8 Ways to Live Conflict Free - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010026",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What Do You Want Out of Life? – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009740",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Set Your Mind for Success - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009477",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "7 Ways to Increase Your Happiness - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009398",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Power Up! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009441",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "I Am Determined - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009595",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Codependent, Independent, or Dependent? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009472",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "We Can Get Along - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008653",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Confident in Christ - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008179",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Word in You - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/011488",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "What’s Been on Your Mind Lately - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008180",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Something Good Is Going to Happen to You! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009589",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Moving Beyond Worry and Anxiety - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008193",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fear and Tormenting Spirits - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009601",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Holy Spirit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009088",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Prayers That Get Answered - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008959",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Parables of Jesus – Part 2 - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/Audio/013376",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A Bible Study of Galatians Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012458",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A Bible Study of Philippians Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/013706",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Establishing Boundaries in Relationships - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010023",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Emotional Healing - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009479",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Total Restoration - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009597",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "It Is Finished - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010628",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Love People That Are Hard to Love - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010747",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Words – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008709",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keys to Breakthrough - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013998",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Words - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009185",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Cure for the Insecure - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008194",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Psalm 23: The Lord Is My Shepherd - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008727",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/008664",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Amazing Grace - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008974",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Life is What You Make It - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015923",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healthy Living: Spirit, Soul, and Body - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010139",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Nine Attitudes That Keep You Happy - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008451",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Discover Your Adventure! - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012566",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Joy and Enjoyment - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013537",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Developing Discipline and Self-Control - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012631",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Calm Down and Cheer Up - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014193",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Worship Wins the War – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009585",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Sit, Stand, Walk, Run - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013671",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Jehovah Rapha (The Lord Our Healer) - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008712",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unleashing God’s Wisdom - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014007",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Living with Hope - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008759",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "With God All Things Are Possible - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013724",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Life Changing Attitudes - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014776",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ways to Increase Your Happiness - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014178",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Anger Management - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009575",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unplug, Unwind and De-Stress! – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009461",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Secrets for a Healthy Heart - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/013354",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Fearsome Four - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008980",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "12 Reasons Why People Overeat - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009759",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Developing Power Thoughts - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014117",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind – Signature Series - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008707",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Healing Word of God - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009706",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Be Godly in An Ungodly World - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009485",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Understanding Your Triggers and Avoiding the Trap of Offense – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009738",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Power of Thoughts and Words – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/014761",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Battle Belongs to the Lord - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009480",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "More Than Conquerers - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008654",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Calm, Cool and Collected - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010027",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Do Yourself a Favor...Forgive - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008979",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unshakeable Trust Action Plan",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012192",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Your Mouth and God's Power - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008215",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Making Good Habits, Breaking Bad Habits Action Plan&#160;- Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/009590",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Healing the Soul of a Woman Action Plan - Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/012177",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Understanding and Overcoming Depression - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008713",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Leaving the City of Regret - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008192",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Let God Fight Your Battles - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008659",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God Is Not Mad At You - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008976",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Thinking Transformed – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008811",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Mind Connection Action Plan – Digital Bundle",
+      "url": "https://joycemeyer.org/shop/ActionPlans/008921",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Who Is God? - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008726",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Breaking Free of People-Pleasing Habit - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008981",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Live 2 Love - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008221",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Contentment and Satisfaction - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009593",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Spiritual Maturity - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010871",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle and Deal with Anger - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010028",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Candid Conversations on Suicide - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012561",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Heart, Christ's Home - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/008206",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Jehovah Jireh (The Lord Our Provider) - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009478",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Pressing In and Pressing On (Updated) - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/012961",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Obedience - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009486",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Keeping God First - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010676",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Developing the Character of God – Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/015292",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Becoming Debt Free - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/009187",
+      "subtitle": "Official teaching series by Joyce Meyer on joycemeyer.org/Shop"
+    }
+  ],
+  "shopBibles": [
+    {
+      "title": "Battlefield of the Mind Bible (AMP) - Brown",
+      "url": "https://joycemeyer.org/shop/Bibles/010659",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind New Testament",
+      "url": "https://joycemeyer.org/shop/Bibles/013094",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Bible - Slate",
+      "url": "https://joycemeyer.org/shop/Bibles/A015082",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Bible - Paperback",
+      "url": "https://joycemeyer.org/shop/Bibles/010019",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Bible",
+      "url": "https://joycemeyer.org/shop/Bibles/009696",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Bible Special Edition (AMP) – Navy",
+      "url": "https://joycemeyer.org/shop/Bibles/014783",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Bible - Light Orchid",
+      "url": "https://joycemeyer.org/shop/Bibles/A015083",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Bible",
+      "url": "https://joycemeyer.org/shop/Bibles/009604",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Bible - Blush",
+      "url": "https://joycemeyer.org/shop/Bibles/013298",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Bible - Teal",
+      "url": "https://joycemeyer.org/shop/Bibles/013297",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Bible (AMP) – Black, Large Print",
+      "url": "https://joycemeyer.org/shop/Bibles/014477",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Psalms and Proverbs",
+      "url": "https://joycemeyer.org/shop/Bibles/013467",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Psalms and Proverbs",
+      "url": "https://joycemeyer.org/shop/Bibles/010275",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind New Testament - Coral",
+      "url": "https://joycemeyer.org/shop/Bibles/012724",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Bible",
+      "url": "https://joycemeyer.org/shop/Bibles/011017",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Bible - Paperback",
+      "url": "https://joycemeyer.org/shop/Bibles/011018",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Everyday Life Bible (AMP) – Black",
+      "url": "https://joycemeyer.org/shop/Bibles/014880",
+      "subtitle": "Official Bible edition on joycemeyer.org/Shop"
+    }
+  ],
+  "featuredResources": [
+    {
+      "title": "My Battlefield: A Life Broken and Made Whole",
+      "url": "https://joycemeyer.org/shop/Books/A015452",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Battlefield of the Mind Anniversary Edition",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/016204",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Battlefield Journal",
+      "url": "https://joycemeyer.org/shop/Catalog/A015873",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Building Healthy Relationships – Bible Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/A015994",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "2027 Love Life Online Registration - Early Bird",
+      "url": "https://joycemeyer.org/shop/EventRegistration/A016285",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "How to Handle and Deal with Anger - Digital Audio Teaching",
+      "url": "https://joycemeyer.org/shop/Audio/010028",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit Scriptures",
+      "url": "https://joycemeyer.org/shop/Books/A015060",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Dear Heavenly Father - 100 Simple Prayer Starters",
+      "url": "https://joycemeyer.org/shop/Books/A015141",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ending Your Day Right Devotional - Updated",
+      "url": "https://joycemeyer.org/shop/Catalog/A016379",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Starting Your Day Right Devotional - Updated",
+      "url": "https://joycemeyer.org/shop/Catalog/A016378",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A New Way of Living",
+      "url": "https://joycemeyer.org/shop/FUR/000167",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "A New Way of Living - eBook",
+      "url": "https://joycemeyer.org/shop/Books/008651",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "The Secret Power of Speaking God’s Word Gift Edition",
+      "url": "https://joycemeyer.org/shop/Books/011013",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Come & Behold Him",
+      "url": "https://joycemeyer.org/shop/Books/a015454",
+      "subtitle": "Featured resource on joycemeyer.org/Shop"
+    }
+  ],
+  "catalog": [
+    {
+      "title": "My Battlefield: A Life Broken and Made Whole",
+      "url": "https://joycemeyer.org/shop/Books/A015452",
+      "subtitle": "Official resource catalog on joycemeyer.org/Shop"
+    },
+    {
+      "title": "My Battlefield Journal",
+      "url": "https://joycemeyer.org/shop/Catalog/A015873",
+      "subtitle": "Official resource catalog on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Unburdened",
+      "url": "https://joycemeyer.org/shop/Books/A015993",
+      "subtitle": "Official resource catalog on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Ending Your Day Right Devotional - Updated",
+      "url": "https://joycemeyer.org/shop/Catalog/A016379",
+      "subtitle": "Official resource catalog on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Starting Your Day Right Devotional - Updated",
+      "url": "https://joycemeyer.org/shop/Catalog/A016378",
+      "subtitle": "Official resource catalog on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Come & Behold Him",
+      "url": "https://joycemeyer.org/shop/Books/a015454",
+      "subtitle": "Official resource catalog on joycemeyer.org/Shop"
+    }
+  ],
+  "gifts": [
+    {
+      "title": "Project GRL Tote Bag",
+      "url": "https://joycemeyer.org/shop/Bags/014257",
+      "subtitle": "Official gift resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Speaking the Truth",
+      "url": "https://joycemeyer.org/shop/Gifts/013793",
+      "subtitle": "Official gift resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "God Will Never Stop Fighting for Me Necklace",
+      "url": "https://joycemeyer.org/shop/Gifts/015268",
+      "subtitle": "Official gift resource on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Dream Big Mug",
+      "url": "https://joycemeyer.org/shop/Mugs/A014916",
+      "subtitle": "Official gift resource on joycemeyer.org/Shop"
+    }
+  ],
+  "sale": [
+    {
+      "title": "Battlefield of the Mind Anniversary Edition",
+      "url": "https://joycemeyer.org/shop/BattlefieldoftheMind/016204",
+      "subtitle": "Special offer on joycemeyer.org/Shop"
+    },
+    {
+      "title": "Fruit of the Spirit Scriptures",
+      "url": "https://joycemeyer.org/shop/Books/A015060",
+      "subtitle": "Special offer on joycemeyer.org/Shop"
+    }
+  ]
 }

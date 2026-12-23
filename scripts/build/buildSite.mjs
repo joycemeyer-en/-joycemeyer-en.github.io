@@ -291,6 +291,14 @@ export function buildStaticSite(options = {}) {
         { key: 'study-library', route: '/study-library/', title: 'Study Guides', description: 'English Bible study guides and teaching resources' },
         { key: 'podcasts', route: '/podcasts/', title: 'Podcasts & Audio', description: 'Enjoying Everyday Life audio teachings and podcasts' },
         { key: 'ebooks', route: '/ebooks/', title: 'Books', description: 'Official English books by Joyce Meyer' },
+        { key: 'audiobooks', route: '/audiobooks/', title: 'Audiobooks', description: 'Official English audiobooks by Joyce Meyer' },
+        { key: 'digital-resources', route: '/digital-resources/', title: 'Digital Resources', description: 'Official English digital resources by Joyce Meyer' },
+        { key: 'teachings', route: '/teachings/', title: 'Teachings', description: 'Official English teaching series by Joyce Meyer' },
+        { key: 'shop-bibles', route: '/shop-bibles/', title: 'Bibles (Shop)', description: 'Official Bible editions on joycemeyer.org/Shop' },
+        { key: 'featured-resources', route: '/featured-resources/', title: 'Featured Resources', description: 'Featured English resources on joycemeyer.org/Shop' },
+        { key: 'catalog', route: '/catalog/', title: 'Catalog', description: 'Official English resource catalog on joycemeyer.org/Shop' },
+        { key: 'gifts', route: '/gifts/', title: 'Gifts', description: 'Official English gift resources on joycemeyer.org/Shop' },
+        { key: 'sale', route: '/sale/', title: 'Sale', description: 'Special resource offers on joycemeyer.org/Shop' },
         { key: 'tv-schedule', route: '/tv-schedule/', title: 'TV & Broadcasts', description: 'Official Joyce Meyer Ministries English broadcast schedule' },
       ],
       staticPages: [
@@ -1029,10 +1037,74 @@ export function buildStaticSite(options = {}) {
                 <a class="card" href="${withBase(basePath, '/ebooks/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
                     <span class="cat-icon-box">${renderIcon('book-open', 19)}</span>
-                    <span class="badge">${resourcesData.ebooks.length} books</span>
+                    <span class="badge">${(resourcesData.ebooks || []).length} books</span>
                   </div>
                   <h2 class="card-title">Books</h2>
                   <p class="card-excerpt" style="font-size:0.86rem;">Official books by Joyce Meyer on joycemeyer.org/Shop.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/audiobooks/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('headphones', 19)}</span>
+                    <span class="badge">${(resourcesData.audiobooks || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Audiobooks</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Official English audiobooks on joycemeyer.org/Shop.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/digital-resources/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('folder', 19)}</span>
+                    <span class="badge">${(resourcesData.digitalResources || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Digital Resources</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Downloadable digital teachings and guides.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/teachings/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('video', 19)}</span>
+                    <span class="badge">${(resourcesData.teachings || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Teachings</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Audio &amp; video teaching series from Joyce Meyer.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/shop-bibles/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('bible', 19)}</span>
+                    <span class="badge">${(resourcesData.shopBibles || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Bibles</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Everyday Life Bible editions on joycemeyer.org/Shop.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/featured-resources/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('sparkles', 19)}</span>
+                    <span class="badge">${(resourcesData.featuredResources || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Featured Resources</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Featured books and study resources.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/catalog/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('file-text', 19)}</span>
+                    <span class="badge">${(resourcesData.catalog || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Catalog</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Official Joyce Meyer Ministries resource catalog.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/gifts/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('heart', 19)}</span>
+                    <span class="badge">${(resourcesData.gifts || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Gifts</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Encouraging Christian gifts and keepsakes.</p>
+                </a>
+                <a class="card" href="${withBase(basePath, '/sale/')}" style="text-decoration:none;">
+                  <div class="card-meta" style="justify-content:space-between;">
+                    <span class="cat-icon-box">${renderIcon('tag', 19)}</span>
+                    <span class="badge">${(resourcesData.sale || []).length} items</span>
+                  </div>
+                  <h2 class="card-title">Sale</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Special resource offers on joycemeyer.org/Shop.</p>
                 </a>
                 <a class="card" href="${withBase(basePath, '/tv-schedule/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
@@ -1075,9 +1147,81 @@ export function buildStaticSite(options = {}) {
       route: '/ebooks/',
       title: 'Books',
       subtitle: 'Official books by Joyce Meyer on joycemeyer.org/Shop',
-      sourceUrl: 'https://joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Books',
       icon: 'book-open',
       items: resourcesData.ebooks || [],
+    });
+
+    renderResourceSubpage({
+      route: '/audiobooks/',
+      title: 'Audiobooks',
+      subtitle: 'Official English audiobooks by Joyce Meyer on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Audiobooks',
+      icon: 'headphones',
+      items: resourcesData.audiobooks || [],
+    });
+
+    renderResourceSubpage({
+      route: '/digital-resources/',
+      title: 'Digital Resources',
+      subtitle: 'Official digital resources on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Digital%20Resources',
+      icon: 'folder',
+      items: resourcesData.digitalResources || [],
+    });
+
+    renderResourceSubpage({
+      route: '/teachings/',
+      title: 'Teachings',
+      subtitle: 'Official English teaching series on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Teachings',
+      icon: 'video',
+      items: resourcesData.teachings || [],
+    });
+
+    renderResourceSubpage({
+      route: '/shop-bibles/',
+      title: 'Bibles',
+      subtitle: 'Official Bible editions on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Bibles',
+      icon: 'bible',
+      items: resourcesData.shopBibles || [],
+    });
+
+    renderResourceSubpage({
+      route: '/featured-resources/',
+      title: 'Featured Resources',
+      subtitle: 'Featured English resources on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Featured%20Resources',
+      icon: 'sparkles',
+      items: resourcesData.featuredResources || [],
+    });
+
+    renderResourceSubpage({
+      route: '/catalog/',
+      title: 'Catalog',
+      subtitle: 'Official Joyce Meyer Ministries catalog on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Catalog',
+      icon: 'file-text',
+      items: resourcesData.catalog || [],
+    });
+
+    renderResourceSubpage({
+      route: '/gifts/',
+      title: 'Gifts',
+      subtitle: 'Official gift resources on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Gifts',
+      icon: 'heart',
+      items: resourcesData.gifts || [],
+    });
+
+    renderResourceSubpage({
+      route: '/sale/',
+      title: 'Sale',
+      subtitle: 'Special resource offers on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=20&o=title,Relevance&RootParentCategories=Sale',
+      icon: 'tag',
+      items: resourcesData.sale || [],
     });
 
     const tvScheduleChannels = resourcesData.tvSchedule?.channels || [];
@@ -1148,15 +1292,6 @@ export function buildStaticSite(options = {}) {
         bodyHtml: tvScheduleBody,
       })
     );
-
-    renderResourceSubpage({
-      route: '/audiobooks/',
-      title: 'Audiobooks & Audio',
-      subtitle: 'Official English audiobooks and audio teachings from Joyce Meyer Ministries',
-      sourceUrl: 'https://joycemeyer.org/Shows/podcast',
-      icon: 'headphones',
-      items: resourcesData.podcasts || [],
-    });
 
     renderResourceSubpage({
       route: '/audio/',

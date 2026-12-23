@@ -134,6 +134,14 @@ export function loadCachedResources(cachePath = CACHE_PATH) {
       },
     ],
     ebooks: CURATED_BOOKS,
+    audiobooks: [],
+    digitalResources: [],
+    teachings: [],
+    shopBibles: [],
+    featuredResources: [],
+    catalog: [],
+    gifts: [],
+    sale: [],
     tvSchedule: {
       url: 'https://joycemeyer.org/watch',
       intro: 'Watch Enjoying Everyday Life with Joyce Meyer on official broadcast & streaming channels:',
@@ -151,6 +159,34 @@ export function loadCachedResources(cachePath = CACHE_PATH) {
       ],
     },
   };
+}
+
+const SHOP_QUERY_BASE =
+  'https://joycemeyer.org/Shop?l=en-GB&s=%7B57EB6FE7-17E9-4BB7-AFB6-AA448E1411CE%7D&e=0&p=250&o=title,Relevance&RootParentCategories=';
+
+async function fetchShopCategory(categoryName, subtitle) {
+  const url = `${SHOP_QUERY_BASE}${encodeURIComponent(categoryName)}`;
+  const res = await fetch(url, {
+    headers: { 'User-Agent': 'Mozilla/5.0' },
+    signal: AbortSignal.timeout(15000),
+  });
+  if (!res.ok) return [];
+  const html = await res.text();
+  const seen = new Set();
+  const items = [];
+  for (const m of html.matchAll(/href="(\/shop\/[^"]+)"[^>]*data-title="([^"]+)"/gi)) {
+    const itemUrl = `https://joycemeyer.org${m[1]}`;
+    const title = m[2]
+      .replace(/&amp;/g, '&')
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (!title || seen.has(itemUrl)) continue;
+    seen.add(itemUrl);
+    items.push({ title, url: itemUrl, subtitle });
+  }
+  return items;
 }
 
 export async function syncEnResources(cachePath = CACHE_PATH) {
@@ -186,9 +222,35 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
         }));
       }
 
-      // Books strictly from live /Shop (/shop/Books/...) + curated global books (zero /404 links)
-      const resolvedBooks = [];
-      const seenBookTitles = new Set();
+      // Fetch all 9 official Shop categories from joycemeyer.org/Shop (1 request per category, p=250)
+      const shopMappings = [
+        ['ebooks', 'Books', 'Official book by Joyce Meyer on joycemeyer.org/Shop'],
+        ['audiobooks', 'Audiobooks', 'Official audiobook by Joyce Meyer on joycemeyer.org/Shop'],
+        ['digitalResources', 'Digital Resources', 'Official digital teaching & resource on joycemeyer.org/Shop'],
+        ['teachings', 'Teachings', 'Official teaching series by Joyce Meyer on joycemeyer.org/Shop'],
+        ['shopBibles', 'Bibles', 'Official Bible edition on joycemeyer.org/Shop'],
+        ['featuredResources', 'Featured Resources', 'Featured resource on joycemeyer.org/Shop'],
+        ['catalog', 'Catalog', 'Official resource catalog on joycemeyer.org/Shop'],
+        ['gifts', 'Gifts', 'Official gift resource on joycemeyer.org/Shop'],
+        ['sale', 'Sale', 'Special offer on joycemeyer.org/Shop'],
+      ];
+
+      for (const [key, catName, subtitle] of shopMappings) {
+        try {
+          const items = await fetchShopCategory(catName, subtitle);
+          if (items.length > 0) {
+            next[key] = items;
+          }
+        } catch {
+          // Keep cached category items
+        }
+      }
+
+      if (!Array.isArray(next.ebooks) || next.ebooks.length === 0) {
+        next.ebooks = CURATED_BOOKS;
+      }
+
+      // Action Plans go strictly into Study Guides (studyLibrary), never Books
       try {
         const shopRes = await fetch('https://joycemeyer.org/Shop', {
           headers: { 'User-Agent': 'Mozilla/5.0' },
@@ -196,22 +258,6 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
         });
         if (shopRes.ok) {
           const shopHtml = await shopRes.text();
-          const shopBookPaths = [...new Set(shopHtml.match(/\/shop\/Books\/[A-Za-z0-9_-]+/g) || [])];
-          for (const p of shopBookPaths) {
-            const url = `https://joycemeyer.org${p}`;
-            const title = await fetchPageTitle(url);
-            if (!title) continue;
-            const key = title.toLowerCase();
-            if (seenBookTitles.has(key)) continue;
-            seenBookTitles.add(key);
-            resolvedBooks.push({
-              title,
-              url,
-              subtitle: 'Official book by Joyce Meyer on joycemeyer.org/Shop',
-            });
-          }
-
-          // Action Plans go strictly into Study Guides (studyLibrary), never Books
           const actionPaths = [...new Set(shopHtml.match(/\/shop\/ActionPlans\/[A-Za-z0-9_-]+/g) || [])];
           for (const p of actionPaths) {
             const url = `https://joycemeyer.org${p}`;
@@ -224,16 +270,8 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
           }
         }
       } catch {
-        // Fallback to CURATED_BOOKS below
+        // Keep cached studyLibrary
       }
-
-      for (const curated of CURATED_BOOKS) {
-        if (!seenBookTitles.has(curated.title.toLowerCase())) {
-          seenBookTitles.add(curated.title.toLowerCase());
-          resolvedBooks.push(curated);
-        }
-      }
-      next.ebooks = resolvedBooks;
 
       const showUrls = locs
         .filter((u) => /\/Shows\//i.test(u) && !/Station-Finder/i.test(u))
