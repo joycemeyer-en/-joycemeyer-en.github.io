@@ -186,8 +186,54 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
         }));
       }
 
-      // Always use curated global book links (many /shop/Books/<SKU> URLs geo-redirect to /404 outside the US)
-      next.ebooks = CURATED_BOOKS;
+      // Books strictly from live /Shop (/shop/Books/...) + curated global books (zero /404 links)
+      const resolvedBooks = [];
+      const seenBookTitles = new Set();
+      try {
+        const shopRes = await fetch('https://joycemeyer.org/Shop', {
+          headers: { 'User-Agent': 'Mozilla/5.0' },
+          signal: AbortSignal.timeout(10000),
+        });
+        if (shopRes.ok) {
+          const shopHtml = await shopRes.text();
+          const shopBookPaths = [...new Set(shopHtml.match(/\/shop\/Books\/[A-Za-z0-9_-]+/g) || [])];
+          for (const p of shopBookPaths) {
+            const url = `https://joycemeyer.org${p}`;
+            const title = await fetchPageTitle(url);
+            if (!title) continue;
+            const key = title.toLowerCase();
+            if (seenBookTitles.has(key)) continue;
+            seenBookTitles.add(key);
+            resolvedBooks.push({
+              title,
+              url,
+              subtitle: 'Official book by Joyce Meyer on joycemeyer.org/Shop',
+            });
+          }
+
+          // Action Plans go strictly into Study Guides (studyLibrary), never Books
+          const actionPaths = [...new Set(shopHtml.match(/\/shop\/ActionPlans\/[A-Za-z0-9_-]+/g) || [])];
+          for (const p of actionPaths) {
+            const url = `https://joycemeyer.org${p}`;
+            const title = await fetchPageTitle(url);
+            if (!title) continue;
+            next.studyLibrary = [
+              ...(next.studyLibrary || []).filter((s) => s.url !== url),
+              { title, url, subtitle: 'Official Study Guide & Action Plan on joycemeyer.org' },
+            ];
+          }
+        }
+      } catch {
+        // Fallback to CURATED_BOOKS below
+      }
+
+      for (const curated of CURATED_BOOKS) {
+        if (!seenBookTitles.has(curated.title.toLowerCase())) {
+          seenBookTitles.add(curated.title.toLowerCase());
+          resolvedBooks.push(curated);
+        }
+      }
+      next.ebooks = resolvedBooks;
 
       const showUrls = locs
         .filter((u) => /\/Shows\//i.test(u) && !/Station-Finder/i.test(u))

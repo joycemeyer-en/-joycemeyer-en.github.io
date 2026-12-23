@@ -288,9 +288,9 @@ export function buildStaticSite(options = {}) {
       categories,
       resourcePages: [
         { key: 'resources', route: '/resources/', title: 'Official English Resources', description: 'Study library, podcasts, books, study guides, and TV schedule' },
-        { key: 'study-library', route: '/study-library/', title: 'Study Library', description: 'English Bible study articles and teaching resources' },
+        { key: 'study-library', route: '/study-library/', title: 'Study Guides', description: 'English Bible study guides and teaching resources' },
         { key: 'podcasts', route: '/podcasts/', title: 'Podcasts & Audio', description: 'Enjoying Everyday Life audio teachings and podcasts' },
-        { key: 'ebooks', route: '/ebooks/', title: 'Books & Study Guides', description: 'Curated English books and study guides by Joyce Meyer' },
+        { key: 'ebooks', route: '/ebooks/', title: 'Books', description: 'Official English books by Joyce Meyer' },
         { key: 'tv-schedule', route: '/tv-schedule/', title: 'TV & Broadcasts', description: 'Official Joyce Meyer Ministries English broadcast schedule' },
       ],
       staticPages: [
