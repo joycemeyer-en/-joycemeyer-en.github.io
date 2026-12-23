@@ -19,7 +19,7 @@ function escapeRegex(str) {
 
 const BOOK_PATTERN = ALIAS_ENTRIES.map((e) => escapeRegex(e.alias)).join('|');
 const REFERENCE_REGEX = new RegExp(
-  `\\b(${BOOK_PATTERN})\\.?\\s+(\\d{1,3})\\s*:\\s*(\\d{1,3})(?:\\s*[-–—]\\s*(\\d{1,3}))?`,
+  `\\b(${BOOK_PATTERN})\\.?\\s+(\\d{1,3})(?:\\s*:\\s*(\\d{1,3})(?:\\s*[-–—]\\s*(\\d{1,3}))?)?(?![\\d:/])(?!,\\d)`,
   'gi'
 );
 
@@ -49,23 +49,32 @@ export function extractBibleReferences(text) {
     if (!book) continue;
 
     const chapter = Number(rawChapter);
-    const verseStart = Number(rawVerseStart);
+    const verseStart = rawVerseStart ? Number(rawVerseStart) : null;
     let verseEnd = rawVerseEnd ? Number(rawVerseEnd) : null;
 
-    if (chapter < 1 || chapter > book.chapters || verseStart < 1 || verseStart > 176) {
+    if (chapter < 1 || chapter > book.chapters) {
       continue;
     }
-    if (verseEnd !== null && (verseEnd <= verseStart || verseEnd > 176)) {
+    if (verseStart !== null && (verseStart < 1 || verseStart > 176)) {
+      continue;
+    }
+    if (verseEnd !== null && (verseStart === null || verseEnd <= verseStart || verseEnd > 176)) {
       verseEnd = null;
     }
 
-    const passagePath = verseEnd
-      ? `${book.usfm}.${chapter}.${verseStart}-${verseEnd}`
-      : `${book.usfm}.${chapter}.${verseStart}`;
+    const passagePath =
+      verseStart === null
+        ? `${book.usfm}.${chapter}`
+        : verseEnd
+          ? `${book.usfm}.${chapter}.${verseStart}-${verseEnd}`
+          : `${book.usfm}.${chapter}.${verseStart}`;
     const refKey = passagePath;
 
     if (!results.has(refKey)) {
-      const versePart = verseEnd ? `${verseStart}-${verseEnd}` : `${verseStart}`;
+      const displayLocal =
+        verseStart === null
+          ? `${book.nameLocal} ${chapter}`
+          : `${book.nameLocal} ${chapter}:${verseEnd ? `${verseStart}-${verseEnd}` : verseStart}`;
       results.set(refKey, {
         refKey,
         bookCode: book.usfm,
@@ -73,7 +82,7 @@ export function extractBibleReferences(text) {
         chapter,
         verseStart,
         verseEnd,
-        displayLocal: `${book.nameLocal} ${chapter}:${versePart}`,
+        displayLocal,
         bibleComPath: passagePath,
       });
     }
