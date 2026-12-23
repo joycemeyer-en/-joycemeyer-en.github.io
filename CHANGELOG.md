@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-23
 
+- `3505491` – fix(resources): sync studyLibrary from joycemeyer.org/study instead of articles
 - `63de1c2` – feat(resources): sync all 9 joycemeyer.org/Shop categories into separate pages
 - `9590c59` – fix(resources,footer): separate Books and Study Guides from /Shop and update EN footer labels
 - `8410a3f` – feat(resources): separate Books, Study Guides/Alltagsratgeber, Podcasts, and Zeugnisse
