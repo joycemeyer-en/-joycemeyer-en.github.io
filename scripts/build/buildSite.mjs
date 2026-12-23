@@ -1015,8 +1015,8 @@ export function buildStaticSite(options = {}) {
                     <span class="cat-icon-box">${renderIcon('calendar', 19)}</span>
                     <span class="badge">${resourcesData.studyLibrary.length} items</span>
                   </div>
-                  <h2 class="card-title">Study Library</h2>
-                  <p class="card-excerpt" style="font-size:0.86rem;">Topical Bible studies and daily devotional archives on joycemeyer.org.</p>
+                  <h2 class="card-title">Study Guides</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Topical Bible studies and study guides on joycemeyer.org.</p>
                 </a>
                 <a class="card" href="${withBase(basePath, '/podcasts/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
@@ -1029,10 +1029,10 @@ export function buildStaticSite(options = {}) {
                 <a class="card" href="${withBase(basePath, '/ebooks/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
                     <span class="cat-icon-box">${renderIcon('book-open', 19)}</span>
-                    <span class="badge">${resourcesData.ebooks.length} items</span>
+                    <span class="badge">${resourcesData.ebooks.length} books</span>
                   </div>
-                  <h2 class="card-title">Books &amp; Study Guides</h2>
-                  <p class="card-excerpt" style="font-size:0.86rem;">Official books and digital study resources from Joyce Meyer Ministries.</p>
+                  <h2 class="card-title">Books</h2>
+                  <p class="card-excerpt" style="font-size:0.86rem;">Official books by Joyce Meyer on joycemeyer.org/Shop.</p>
                 </a>
                 <a class="card" href="${withBase(basePath, '/tv-schedule/')}" style="text-decoration:none;">
                   <div class="card-meta" style="justify-content:space-between;">
@@ -1055,8 +1055,8 @@ export function buildStaticSite(options = {}) {
 
     renderResourceSubpage({
       route: '/study-library/',
-      title: 'Study Library',
-      subtitle: 'Official English study library and topical teachings from joycemeyer.org',
+      title: 'Study Guides',
+      subtitle: 'Official English study library and topical study guides from joycemeyer.org',
       sourceUrl: 'https://joycemeyer.org/study',
       icon: 'calendar',
       items: resourcesData.studyLibrary || [],
@@ -1073,9 +1073,9 @@ export function buildStaticSite(options = {}) {
 
     renderResourceSubpage({
       route: '/ebooks/',
-      title: 'Books & Study Guides',
-      subtitle: 'Official books and digital study resources from Joyce Meyer Ministries',
-      sourceUrl: 'https://joycemeyer.org/store',
+      title: 'Books',
+      subtitle: 'Official books by Joyce Meyer on joycemeyer.org/Shop',
+      sourceUrl: 'https://joycemeyer.org/Shop',
       icon: 'book-open',
       items: resourcesData.ebooks || [],
     });
