@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T07:11:40.687Z",
+  "syncedAt": "2026-12-23T18:32:15.989Z",
   "studyLibrary": [
     {
       "title": "What Are You Talking About",
@@ -94,33 +94,28 @@
   ],
   "podcasts": [
     {
-      "title": "Healing The Soul",
+      "title": "Healing the Soul Devotional Podcast",
       "url": "https://joycemeyer.org/Shows/healing-the-soul",
       "subtitle": "Official Enjoying Everyday Life audio & video teaching on joycemeyer.org"
     },
     {
-      "title": "TV Audio",
+      "title": "Joyce Meyer Enjoying Everyday Life® TV Audio Podcast",
       "url": "https://joycemeyer.org/Shows/TV-Audio",
       "subtitle": "Official Enjoying Everyday Life audio & video teaching on joycemeyer.org"
     },
     {
-      "title": "Podcast",
+      "title": "Joyce Meyer Ministries | Podcast",
       "url": "https://joycemeyer.org/Shows/podcast",
       "subtitle": "Official Enjoying Everyday Life audio & video teaching on joycemeyer.org"
     },
     {
-      "title": "Radio",
+      "title": "Find Hope in 15 Minutes in the Word with Joyce Meyer Radio Podcast!",
       "url": "https://joycemeyer.org/Shows/Radio",
       "subtitle": "Official Enjoying Everyday Life audio & video teaching on joycemeyer.org"
     },
     {
-      "title": "Talk It Out",
+      "title": "Listen to the latest episode of Joyce Meyer’s Talk It Out Podcast!",
       "url": "https://joycemeyer.org/Shows/Talk-it-Out",
-      "subtitle": "Official Enjoying Everyday Life audio & video teaching on joycemeyer.org"
-    },
-    {
-      "title": "Station Finder",
-      "url": "https://joycemeyer.org/Shows/Station-Finder",
       "subtitle": "Official Enjoying Everyday Life audio & video teaching on joycemeyer.org"
     }
   ],
@@ -128,11 +123,6 @@
     {
       "title": "No Time for Worry – Audiobook",
       "url": "https://joycemeyer.org/shop/Books/012768",
-      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
-    },
-    {
-      "title": "God",
-      "url": "https://joycemeyer.org/shop/Books/016358",
       "subtitle": "Official book & study resource from Joyce Meyer Ministries"
     },
     {
@@ -146,11 +136,6 @@
       "subtitle": "Official book & study resource from Joyce Meyer Ministries"
     },
     {
-      "title": "Healing the Wounds of Rejection: A Guided Journal",
-      "url": "https://joycemeyer.org/shop/Books/A015125",
-      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
-    },
-    {
       "title": "Unshakeable Trust Study Guide",
       "url": "https://joycemeyer.org/shop/Books/010081",
       "subtitle": "Official book & study resource from Joyce Meyer Ministries"
@@ -158,11 +143,6 @@
     {
       "title": "The Power of Hope: Daring to Believe God for the Impossible",
       "url": "https://joycemeyer.org/shop/Books/015833",
-      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
-    },
-    {
-      "title": "Overload - Paperback",
-      "url": "https://joycemeyer.org/shop/Books/014249",
       "subtitle": "Official book & study resource from Joyce Meyer Ministries"
     },
     {
@@ -183,6 +163,51 @@
     {
       "title": "Enjoying Successful Relationships – Audiobook",
       "url": "https://joycemeyer.org/shop/Books/012755",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "The Joy of the Lord Is My Strength Journal",
+      "url": "https://joycemeyer.org/shop/Books/014864",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "Your Battles Belong to the Lord Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/012721",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "Overcoming Every Problem",
+      "url": "https://joycemeyer.org/shop/Books/015133",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "Blessed in the Mess Study Guide",
+      "url": "https://joycemeyer.org/shop/Books/015138",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "When Worry Whispers by Joyce Meyer",
+      "url": "https://joycemeyer.org/shop/Books/015263",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "What About Me? Study Guide by Joyce Meyer",
+      "url": "https://joycemeyer.org/shop/Books/015728",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "Loving People Who Are Hard to Love",
+      "url": "https://joycemeyer.org/shop/Books/014528",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "Be Joyful",
+      "url": "https://joycemeyer.org/shop/Books/014430",
+      "subtitle": "Official book & study resource from Joyce Meyer Ministries"
+    },
+    {
+      "title": "Never Give Up! - Paperback",
+      "url": "https://joycemeyer.org/shop/Books/005430",
       "subtitle": "Official book & study resource from Joyce Meyer Ministries"
     }
   ],

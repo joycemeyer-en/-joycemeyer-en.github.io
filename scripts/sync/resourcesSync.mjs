@@ -14,7 +14,7 @@ const CURATED_BOOKS = [
   },
   {
     title: 'Healing the Soul of a Woman',
-    url: 'https://joycemeyer.org/shop/Books/016358',
+    url: 'https://joycemeyer.org/Shop',
     subtitle: 'How to overcome your emotional wounds and experience deep inner healing in Christ.',
   },
   {
@@ -79,10 +79,12 @@ async function fetchPageTitle(url) {
   try {
     const res = await fetch(url, {
       signal: controller.signal,
+      redirect: 'follow',
       headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.9' },
     });
-    if (!res.ok) return '';
+    if (!res.ok || res.url.includes('/404')) return null;
     const html = await res.text();
+    if (/wandered off the path|<title>\s*404\b/i.test(html)) return null;
     const og = html.match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i)?.[1];
     const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1]?.replace(/<[^>]+>/g, '');
     const titleTag = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
@@ -93,9 +95,10 @@ async function fetchPageTitle(url) {
       .replace(/&#39;/g, "'")
       .replace(/\s+/g, ' ')
       .trim();
-    return isSkuLike(raw) ? '' : raw;
+    if (!raw || isSkuLike(raw) || /^(404|not found|page not found)$/i.test(raw)) return null;
+    return raw;
   } catch {
-    return '';
+    return null;
   } finally {
     clearTimeout(timer);
   }
@@ -126,7 +129,7 @@ export function loadCachedResources(cachePath = CACHE_PATH) {
     podcasts: [
       {
         title: 'Enjoying Everyday Life Audio & Podcasts',
-        url: 'https://joycemeyer.org/podcast',
+        url: 'https://joycemeyer.org/Shows/podcast',
         subtitle: 'Official audio teachings and daily encouragement podcasts on joycemeyer.org',
       },
     ],
@@ -183,18 +186,27 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
         }));
       }
 
-      const bookUrls = locs.filter((u) => /\/shop\/Books\/[a-z0-9_-]+/i.test(u)).slice(0, 12);
+      const bookUrls = locs.filter((u) => /\/shop\/Books\/[a-z0-9_-]+/i.test(u)).slice(0, 24);
       if (bookUrls.length > 0) {
         const resolved = [];
+        const seenTitles = new Set();
         for (const url of bookUrls) {
-          const slugTitle = toTitle(url);
-          const title = isSkuLike(slugTitle) ? await fetchPageTitle(url) : slugTitle;
-          if (title && !isSkuLike(title)) {
-            resolved.push({
-              title,
-              url,
-              subtitle: 'Official book & study resource from Joyce Meyer Ministries',
-            });
+          const title = await fetchPageTitle(url);
+          if (!title) continue;
+          const key = title.toLowerCase();
+          if (seenTitles.has(key)) continue;
+          seenTitles.add(key);
+          resolved.push({
+            title,
+            url,
+            subtitle: 'Official book & study resource from Joyce Meyer Ministries',
+          });
+        }
+        for (const curated of CURATED_BOOKS) {
+          if (resolved.length >= 16) break;
+          if (!seenTitles.has(curated.title.toLowerCase())) {
+            seenTitles.add(curated.title.toLowerCase());
+            resolved.push(curated);
           }
         }
         next.ebooks = resolved.length >= 4 ? resolved : CURATED_BOOKS;
@@ -202,13 +214,23 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
         next.ebooks = CURATED_BOOKS;
       }
 
-      const showUrls = locs.filter((u) => /\/Shows\//i.test(u)).slice(0, 10);
+      const showUrls = locs
+        .filter((u) => /\/Shows\//i.test(u) && !/Station-Finder/i.test(u))
+        .slice(0, 12);
       if (showUrls.length > 0) {
-        next.podcasts = showUrls.map((url) => ({
-          title: toTitle(url) || 'Enjoying Everyday Life Broadcast',
-          url,
-          subtitle: 'Official Enjoying Everyday Life audio & video teaching on joycemeyer.org',
-        }));
+        const resolvedShows = [];
+        for (const url of showUrls) {
+          const pageTitle = await fetchPageTitle(url);
+          if (!pageTitle) continue;
+          resolvedShows.push({
+            title: pageTitle || toTitle(url) || 'Enjoying Everyday Life Broadcast',
+            url,
+            subtitle: 'Official Enjoying Everyday Life audio & video teaching on joycemeyer.org',
+          });
+        }
+        if (resolvedShows.length > 0) {
+          next.podcasts = resolvedShows;
+        }
       }
     }
   } catch {

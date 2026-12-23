@@ -1066,7 +1066,7 @@ export function buildStaticSite(options = {}) {
       route: '/podcasts/',
       title: 'Podcasts & Audio',
       subtitle: 'Official English podcasts and Enjoying Everyday Life audio teachings',
-      sourceUrl: 'https://joycemeyer.org/podcast',
+      sourceUrl: 'https://joycemeyer.org/Shows/podcast',
       icon: 'headphones',
       items: resourcesData.podcasts || [],
     });
@@ -1153,7 +1153,7 @@ export function buildStaticSite(options = {}) {
       route: '/audiobooks/',
       title: 'Audiobooks & Audio',
       subtitle: 'Official English audiobooks and audio teachings from Joyce Meyer Ministries',
-      sourceUrl: 'https://joycemeyer.org/podcast',
+      sourceUrl: 'https://joycemeyer.org/Shows/podcast',
       icon: 'headphones',
       items: resourcesData.podcasts || [],
     });
@@ -1162,7 +1162,7 @@ export function buildStaticSite(options = {}) {
       route: '/audio/',
       title: 'Audio Archive',
       subtitle: 'Official English audio teachings and podcasts from joycemeyer.org',
-      sourceUrl: 'https://joycemeyer.org/podcast',
+      sourceUrl: 'https://joycemeyer.org/Shows/podcast',
       icon: 'headphones',
       items: resourcesData.podcasts || [],
     });
