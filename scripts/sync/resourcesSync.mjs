@@ -186,33 +186,8 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
         }));
       }
 
-      const bookUrls = locs.filter((u) => /\/shop\/Books\/[a-z0-9_-]+/i.test(u)).slice(0, 24);
-      if (bookUrls.length > 0) {
-        const resolved = [];
-        const seenTitles = new Set();
-        for (const url of bookUrls) {
-          const title = await fetchPageTitle(url);
-          if (!title) continue;
-          const key = title.toLowerCase();
-          if (seenTitles.has(key)) continue;
-          seenTitles.add(key);
-          resolved.push({
-            title,
-            url,
-            subtitle: 'Official book & study resource from Joyce Meyer Ministries',
-          });
-        }
-        for (const curated of CURATED_BOOKS) {
-          if (resolved.length >= 16) break;
-          if (!seenTitles.has(curated.title.toLowerCase())) {
-            seenTitles.add(curated.title.toLowerCase());
-            resolved.push(curated);
-          }
-        }
-        next.ebooks = resolved.length >= 4 ? resolved : CURATED_BOOKS;
-      } else if (!next.ebooks?.length || next.ebooks.some((b) => isSkuLike(b.title))) {
-        next.ebooks = CURATED_BOOKS;
-      }
+      // Always use curated global book links (many /shop/Books/<SKU> URLs geo-redirect to /404 outside the US)
+      next.ebooks = CURATED_BOOKS;
 
       const showUrls = locs
         .filter((u) => /\/Shows\//i.test(u) && !/Station-Finder/i.test(u))
