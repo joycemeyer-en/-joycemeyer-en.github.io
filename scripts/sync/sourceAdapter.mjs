@@ -101,8 +101,9 @@ export function cleanVideoTitle(rawTitle) {
   );
 }
 
-export function cleanVideoDescription(rawDesc, fallbackTitle = '') {
+export function cleanVideoDescription(rawDesc, fallbackTitle = '', meta = {}) {
   let text = decodeBasicEntities(rawDesc)
+    .replace(/\u00A0/g, ' ')
     .replace(/\r\n/g, '\n')
     // Strip accidental YouTube upload placeholder
     .replace(/\bINSERT\s+DESCRIPTION\s+HERE\b[:\s-]*/gi, '')
@@ -123,7 +124,37 @@ export function cleanVideoDescription(rawDesc, fallbackTitle = '') {
     .replace(/\n{3,}/g, '\n\n')
     .trim();
 
+  const norm = (s) =>
+    String(s || '')
+      .replace(/\u00A0/g, ' ')
+      .replace(/\.{3,}/g, '…')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+  const normText = norm(text);
+  for (const candidate of [fallbackTitle, meta.rawTitle]) {
+    const normCand = norm(candidate);
+    if (normCand && normText.startsWith(normCand)) {
+      text = text.replace(/\u00A0/g, ' ').replace(/\s+/g, ' ').trim();
+      const idx = normText === normCand ? text.length : Math.min(text.length, String(candidate).trim().length);
+      text = text.slice(idx).replace(/^[\s–—\-:|.…]+/, '').trim();
+      break;
+    }
+  }
+
   if (!text || text.length < 15) {
+    const { isShort = false, playlistTitle = '', categoryName = '', durationText = '' } = meta;
+    const categoryPart = categoryName ? ` on ${categoryName}` : '';
+    const durationPart = durationText ? ` (${durationText})` : '';
+    if (playlistTitle) {
+      return `Episode from "${playlistTitle}" by Joyce Meyer Ministries${categoryPart}${durationPart}.`;
+    }
+    if (isShort) {
+      return `YouTube Short from Joyce Meyer Ministries${categoryPart}${durationPart}.`;
+    }
+    if (categoryPart || durationPart) {
+      return `Video teaching from Joyce Meyer Ministries${categoryPart}${durationPart}.`;
+    }
     return fallbackTitle
       ? `Watch "${fallbackTitle}" on the official Joyce Meyer Ministries YouTube channel.`
       : '';
@@ -662,9 +693,6 @@ export function syncFromEnArchive(db, sourceDir, options = {}) {
       const isShort = video.kind === 'Short';
       const contentType = isShort ? 'short' : 'video';
       const title = cleanVideoTitle(video.title);
-      const bodyText = autoCorrectEnglishText(cleanVideoDescription(video.shortDescription || '', title));
-      const description = buildExcerpt(bodyText || title, 190);
-      const bodyHtml = sanitizeTextToHtml(bodyText);
       const publishedAt = String(video.publishDate || '2026-01-01').trim();
       const slug = buildSafeSlug(isShort ? 's' : 'v', publishedAt, video.videoId);
       const playlistTitle = Array.isArray(video.playlists) && video.playlists.length > 0 ? video.playlists[0] : '';
@@ -674,6 +702,26 @@ export function syncFromEnArchive(db, sourceDir, options = {}) {
         (durationSeconds > 0
           ? `${Math.floor(durationSeconds / 60)}:${String(durationSeconds % 60).padStart(2, '0')}`
           : '');
+      const preCat = categorizeContent({
+        title,
+        description: '',
+        body: video.shortDescription || '',
+        playlistTitle,
+      });
+      const primaryCategoryName = preCat.categories[0]
+        ? catBySlug.get(preCat.categories[0].slug)?.name_local || ''
+        : '';
+      const bodyText = autoCorrectEnglishText(
+        cleanVideoDescription(video.shortDescription || '', title, {
+          rawTitle: video.title,
+          isShort,
+          playlistTitle,
+          categoryName: primaryCategoryName,
+          durationText,
+        })
+      );
+      const description = buildExcerpt(bodyText || title, 190);
+      const bodyHtml = sanitizeTextToHtml(bodyText);
       const viewCount = Number(video.viewCount || 0);
       const isFeatured = !isShort && idx < 4 ? 1 : 0;
 
