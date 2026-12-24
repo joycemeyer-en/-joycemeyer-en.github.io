@@ -5,62 +5,14 @@ All notable changes to `joycemeyer-en.github.io` are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 <!-- AUTO-CHANGELOG-ABOVE -->
-## [Commits] - 2026-12-24
-
-- `c882c14` – fix(qr): render PNG directly on canvas to avoid CSP blob block
-- `11de6e6` – fix(share): move icon-only QR button next to email and cache-bust app.js
-- `ccaedde` – feat(share): add offline SVG QR code button, modal, and PNG download to share bar
-- `456ec67` – fix(videos): replace repeated/short YouTube descriptions with contextual summaries
-- `bcf7363` – docs(agent): update test counts, page counts, and resource routes
-- `a9ba523` – docs(automation): document full r.jina.ai Bible.com VOTD fallback URL
-- `2f05926` – docs: update cron schedule (15 0,6,12,18 * * *) and Bible.com VOTD fallback
-- `624aa4d` – fix(votd): add Jina reader fallback for Bible.com 403 and shift cron to 00:15/06:15 UTC
-
-## [Commits] - 2026-12-23
-
-- `19a89b2` – docs(agent): update PLAN, PUBLIC_API, and TASKS for 9 Shop categories, /study, and icons
-- `e258212` – fix(ui): give every /resources/ category card a distinct icon
-- `3505491` – fix(resources): sync studyLibrary from joycemeyer.org/study instead of articles
-- `63de1c2` – feat(resources): sync all 9 joycemeyer.org/Shop categories into separate pages
-- `9590c59` – fix(resources,footer): separate Books and Study Guides from /Shop and update EN footer labels
-- `8410a3f` – feat(resources): separate Books, Study Guides/Alltagsratgeber, Podcasts, and Zeugnisse
-- `45f9b78` – fix(resources): use geo-safe curated book links so non-US visitors never hit /404
-- `c90d97d` – fix(resources): fix FA PDF URLs, DE podcast/ratgeber links, and EN 404 resource links
-- `6ba42f7` – docs(agent): document short_links table, Google verification, and 48x48 favicon in DATABASE.md & SEO_AND_PERFORMANCE.md
-- `bc7f3de` – docs(architecture): document playlist-aware categorizer, series chips, and chapter-only Bible parsing
-- `e1cf7fd` – docs(agent): record SEO favicon, chapter-only Bible parser, and playlist tagging updates
-- `6e00297` – feat(tags): improve multi-tag consistency via playlistTitle, deduplicated scoring, and series chips
-- `c0ccb39` – fix(bible): extract chapter-only Bible references across videos, devotionals, and posts
-- `e205b5e` – chore(assets): update editorial image (1152x864) and matching favicons
-- `4f41dcd` – feat(seo): add root /favicon.ico and 48x48 PNG icon for Google Search Console
-- `5d4982c` – chore(seo): add Google Search Console verification file
-- `0dcc53b` – docs: update scheduled sync cron to 30 1,7,13,19 * * *
-- `0aa56d7` – fix(sync,ui): shift cron to :30 UTC after Bible.com rollover and prevent horizontal overflow
-
-## [Commits] - 2026-12-22
-
-- `b8b78ad` – fix(sync): bypass Bible.com CDN cache on VOTD fetch and shift cron to 01:10/07:10/13:10/19:10 UTC
-
-## [Commits] - 2026-12-21
-
-- `9c76166` – style(ui): wrap official channels in share-bar card matching share bar design
-- `885fb05` – style(ui): render official channel and inline source links as icon-only circular buttons
-- `a1d5df6` – chore(share): remove Instagram button from share bar
-- `50ebd86` – fix(og): move meta refresh inside noscript so WhatsApp/social crawlers render preview
-- `e16865d` – fix(og): optimize preview image under 300KB and add image dimensions/refresh delay for WhatsApp
-- `3cb0bd9` – feat(share): add Instagram icon button to social share bar
-- `848990d` – style(share): switch social share buttons to icon-only circles
-- `dde3645` – fix(changelog): escape HTML angle brackets in commit subjects
-- `ee8e98b` – feat: add automatic ShortLinks (/s/&lt;code&gt;/), Open Graph/Twitter Cards, and social share bar
-- `8735f91` – feat(i18n): add automatic orthography normalization in sync pipeline
-- `998e128` – feat(changelog): add English Auto-Sync entries to CHANGELOG.md
-- `bbe6bdc` – docs(agent): document 6h cron, rebase autostash, daily filter, and progress bar fix
-- `abf0483` – ci: use git pull --rebase --autostash and stage farsi_resources.json
-- `b9d5a4d` – fix(ui): snap reading progress bar to 100% at bottom across all viewports
-- `2384ec3` – fix(build): exclude future-dated devotionals from Featured Devotional
-- `96c5853` – ci(sync): switch scheduled sync to every 6 hours and bypass daily JSON cache
-
 <!-- AUTO-SYNC-START -->
+## [Auto-Sync 2026-12-24] - 2026-12-24
+
+### Automatically Updated (`github-actions[bot]`)
+- Static site rebuilt (**1207** HTML pages, **517** search index entries).
+- Content snapshot: **15** devotionals, **80** study articles, **422** videos & Shorts (**380** videos + **42** Shorts).
+- `README.md` snapshot metrics and cached archives updated to `2026-12-24`.
+
 ## [Auto-Sync 2026-12-23] - 2026-12-23
 
 ### Automatically Updated (`github-actions[bot]`)
