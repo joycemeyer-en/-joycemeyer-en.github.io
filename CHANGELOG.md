@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `2a9c985` – feat(ui): use official T3 Code SVG icon from pingdotgg/t3code
 - `9dd66e4` – feat(ui): use official OpenCode SVG icon
 - `aa4b092` – feat(ui): use Windows icon for Windows PowerShell block on /mcp/
 - `79d0359` – feat(mcp,docs): add OpenCode and T3 Code icons and MCP configurations
