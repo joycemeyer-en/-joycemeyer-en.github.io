@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `a853487` – style(docs,api): make card grids full-width and wrap AI sample prompt in notice-box
 - `a450b81` – fix(docs): strip bash comments on copy
 - `9f3d668` – fix(syntax): highlight unquoted URLs cleanly and add client Best Practices cards
 - `0a59f5b` – docs: add ready-to-copy MCP client setup configs on /docs/
