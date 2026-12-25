@@ -57,7 +57,7 @@ export function formatEnglishDate(isoDate) {
   const dt = new Date(Date.UTC(year, month - 1, day, 12, 0, 0));
   const weekday = ENGLISH_WEEKDAYS[dt.getUTCDay()];
   const monthName = ENGLISH_MONTHS[month - 1] || String(month);
-  const shortDate = `${monthName.slice(0, 3)} ${day}, ${year}`;
+  const shortDate = `${weekday}, ${monthName.slice(0, 3)} ${day}, ${year}`;
   return {
     formatted: `${weekday}, ${monthName} ${day}, ${year}`,
     shortDate,

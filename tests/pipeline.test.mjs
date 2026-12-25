@@ -29,7 +29,7 @@ test('textNormalizer normalizes English text and formats English dates', () => {
   assert.ok(searchable.includes("god's grace"));
   assert.ok(searchable.includes('god s grace'));
   const dt = formatEnglishDate('2026-12-20');
-  assert.equal(dt.shortDate, 'Dec 20, 2026');
+  assert.equal(dt.shortDate, 'Sunday, Dec 20, 2026');
   assert.ok(dt.formatted.includes('December 20, 2026'));
 });
 
