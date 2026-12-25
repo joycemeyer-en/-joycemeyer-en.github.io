@@ -1521,7 +1521,7 @@ export function buildStaticSite(options = {}) {
                         <td><span class="api-method-pill">GET</span></td>
                         <td><code>${escapeHtml(e.path)}</code></td>
                         <td>${escapeHtml(e.label)}</td>
-                        <td><button type="button" class="btn btn-secondary btn-sm" data-api-quick-endpoint="${escapeHtml(e.path)}">${renderIcon('play', 13)} Live Test</button></td>
+                        <td><button type="button" class="btn btn-secondary btn-sm" data-api-quick-endpoint="${escapeHtml(e.path)}" aria-label="Live Test">${renderIcon('play', 13)} <span class="api-quick-label">Live Test</span></button></td>
                       </tr>
                     `
                       )
