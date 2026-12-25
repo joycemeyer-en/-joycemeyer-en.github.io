@@ -35,7 +35,6 @@
       updatePreview();
 
       runBtn.disabled = true;
-      outputEl.textContent = 'Sending request...';
       if (statusBadge) {
         statusBadge.textContent = 'Loading...';
         statusBadge.className = 'badge badge-neutral';
@@ -86,6 +85,7 @@
             ? `${formatted.slice(0, 28000)}\n\n... [Preview truncated — use "Copy JSON" or the direct URL for the full payload]`
             : formatted;
         outputEl.innerHTML = highlightJson(preview);
+        outputEl.scrollTop = 0;
       } catch (err) {
         if (statusBadge) {
           statusBadge.textContent = 'Connection error';
@@ -123,7 +123,7 @@
         endpointSelect.value = btn.dataset.apiQuickEndpoint;
         updatePreview();
         executeRequest();
-        outputEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        endpointSelect.closest('.api-console')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       });
     });
 
