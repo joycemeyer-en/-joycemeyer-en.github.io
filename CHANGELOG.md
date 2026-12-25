@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `692c07e` – fix(ui): equalize paired button widths in cards, verse box, and share bar
 - `001a43d` – ui(docs): simplify Swift, Kotlin, Dart, and C# language labels
 - `1a90c6f` – fix(ui,mobile): pin YouTube iframe to full 16:9 .yt-embed-box on mobile/tablet
 - `23e916b` – fix(mobile): bust CSS/JS cache, prevent li/code overflow, polish badge wrapping
