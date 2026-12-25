@@ -452,7 +452,7 @@ export function buildStaticSite(options = {}) {
               </div>
               <a class="btn btn-ghost btn-sm" href="${withBase(basePath, '/devotionals/')}">View All (${devotionals.length}) ${renderIcon('arrowRight', 15)}</a>
             </div>
-            <div class="cards-grid">
+            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
               ${featuredDevotionals.map((d) => renderContentCard(basePath, d)).join('')}
             </div>
           </div>
@@ -467,7 +467,7 @@ export function buildStaticSite(options = {}) {
               </div>
               <a class="btn btn-ghost btn-sm" href="${withBase(basePath, '/videos/')}">View All (${videos.length}) ${renderIcon('arrowRight', 15)}</a>
             </div>
-            <div class="cards-grid">
+            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
               ${latestVideos.map((v) => renderContentCard(basePath, v)).join('')}
             </div>
           </div>
@@ -510,7 +510,7 @@ export function buildStaticSite(options = {}) {
               </div>
               <a class="btn btn-ghost btn-sm" href="${withBase(basePath, '/posts/')}">View All (${posts.length}) ${renderIcon('arrowRight', 15)}</a>
             </div>
-            <div class="cards-grid">
+            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
               ${posts.slice(0, 3).map((p) => renderContentCard(basePath, p)).join('')}
             </div>
           </div>
@@ -544,7 +544,7 @@ export function buildStaticSite(options = {}) {
                   </div>
                   ${
                     slice.length > 0
-                      ? `<div class="cards-grid">${slice.map((item) => renderContentCard(basePath, item)).join('')}</div>`
+                      ? `<div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">${slice.map((item) => renderContentCard(basePath, item)).join('')}</div>`
                       : `<div class="empty-state">No entries available yet.</div>`
                   }
                   ${renderPagination(basePath, sectionRoot, page, totalPages)}
@@ -704,7 +704,7 @@ export function buildStaticSite(options = {}) {
                   <div class="section-header">
                     <h2 class="section-title" style="font-size:1.22rem;">Related Articles &amp; Videos</h2>
                   </div>
-                  <div class="cards-grid">
+                  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
                     ${relatedItems.map((rel) => renderContentCard(basePath, rel)).join('')}
                   </div>
                 </div>
@@ -856,7 +856,7 @@ export function buildStaticSite(options = {}) {
                   matchingItems.length > 0
                     ? `
                   <h2 style="font-size:1.15rem;margin:0 0 1rem;">Devotionals &amp; Videos Referencing ${escapeHtml(book.nameLocal)}</h2>
-                  <div class="cards-grid">
+                  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
                     ${matchingItems.slice(0, 12).map((m) => renderContentCard(basePath, m)).join('')}
                   </div>
                 `
@@ -935,7 +935,7 @@ export function buildStaticSite(options = {}) {
                 ${renderShareBar({ title: cat.name_local, shortUrl: catShort.shortUrl })}
                 ${
                   catItems.length > 0
-                    ? `<div class="cards-grid">${catItems.slice(0, 36).map((item) => renderContentCard(basePath, item)).join('')}</div>`
+                    ? `<div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">${catItems.slice(0, 36).map((item) => renderContentCard(basePath, item)).join('')}</div>`
                     : '<div class="empty-state">No entries are currently in this category.</div>'
                 }
               </div>
@@ -976,7 +976,7 @@ export function buildStaticSite(options = {}) {
 
                 ${
                   items.length > 0
-                    ? `<div class="cards-grid">${items
+                    ? `<div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">${items
                         .map(
                           (r) => `
                       <article class="card">
@@ -1543,7 +1543,7 @@ export function buildStaticSite(options = {}) {
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
-                <div class="cards-grid" style="margin-bottom:1rem;">
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:1rem;">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">Slice &amp; Filter</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple items from one endpoint</h3>
@@ -1584,7 +1584,7 @@ export function buildStaticSite(options = {}) {
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Client Best Practices (Search, Daily Verse &amp; Caching)</h2>
-                <div class="cards-grid">
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">search-index.json</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Client-side Search &amp; Filtering</h3>
@@ -2094,7 +2094,7 @@ export function buildStaticSite(options = {}) {
 
               <div id="batch-parallel" class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
-                <div class="cards-grid" style="margin-bottom:1rem;">
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:1rem;">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">Slice &amp; Filter</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple items from one endpoint</h3>
@@ -2135,7 +2135,7 @@ export function buildStaticSite(options = {}) {
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Client Best Practices (Search, Daily Verse &amp; Caching)</h2>
-                <div class="cards-grid">
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">search-index.json</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Client-side Search &amp; Filtering</h3>
@@ -2151,7 +2151,7 @@ export function buildStaticSite(options = {}) {
 
               <div id="mcp-usage" class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">2. Using the MCP Server (<code>joycemeyer-en-mcp</code>)</h2>
-                <div class="cards-grid" style="margin-bottom:1rem;">
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-bottom:1rem;">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">Local · stdio</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Local IDE &amp; CLI Mode</h3>
@@ -2163,7 +2163,7 @@ export function buildStaticSite(options = {}) {
                     <p class="card-excerpt" style="font-size:0.86rem;margin:0;">For servers/containers with <code>MCP_BEARER_TOKEN</code> and the <code>/mcp</code> endpoint behind HTTPS.</p>
                   </div>
                 </div>
-                <p style="margin:0;color:var(--text-secondary);"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</p>
+                <div class="notice-box" style="margin:0;"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</div>
               </div>
 
               ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], 'git clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
@@ -2223,7 +2223,7 @@ export function buildStaticSite(options = {}) {
 
               <div id="dev-notes" class="prose-card" style="margin-bottom:1.25rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Developer Notes</h2>
-                <div class="cards-grid">
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
                   <div class="card" style="padding:1rem;">
                     <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;">Node.js &gt;= 22 &amp; Setup</h3>
                     <p class="card-excerpt" style="font-size:0.85rem;margin:0;">Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the MCP server.</p>
