@@ -452,7 +452,7 @@ export function buildStaticSite(options = {}) {
               </div>
               <a class="btn btn-ghost btn-sm" href="${withBase(basePath, '/devotionals/')}">View All (${devotionals.length}) ${renderIcon('arrowRight', 15)}</a>
             </div>
-            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+            <div class="cards-grid">
               ${featuredDevotionals.map((d) => renderContentCard(basePath, d)).join('')}
             </div>
           </div>
@@ -467,7 +467,7 @@ export function buildStaticSite(options = {}) {
               </div>
               <a class="btn btn-ghost btn-sm" href="${withBase(basePath, '/videos/')}">View All (${videos.length}) ${renderIcon('arrowRight', 15)}</a>
             </div>
-            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+            <div class="cards-grid">
               ${latestVideos.map((v) => renderContentCard(basePath, v)).join('')}
             </div>
           </div>
@@ -510,7 +510,7 @@ export function buildStaticSite(options = {}) {
               </div>
               <a class="btn btn-ghost btn-sm" href="${withBase(basePath, '/posts/')}">View All (${posts.length}) ${renderIcon('arrowRight', 15)}</a>
             </div>
-            <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+            <div class="cards-grid">
               ${posts.slice(0, 3).map((p) => renderContentCard(basePath, p)).join('')}
             </div>
           </div>
@@ -544,7 +544,7 @@ export function buildStaticSite(options = {}) {
                   </div>
                   ${
                     slice.length > 0
-                      ? `<div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">${slice.map((item) => renderContentCard(basePath, item)).join('')}</div>`
+                      ? `<div class="cards-grid">${slice.map((item) => renderContentCard(basePath, item)).join('')}</div>`
                       : `<div class="empty-state">No entries available yet.</div>`
                   }
                   ${renderPagination(basePath, sectionRoot, page, totalPages)}
@@ -704,7 +704,7 @@ export function buildStaticSite(options = {}) {
                   <div class="section-header">
                     <h2 class="section-title" style="font-size:1.22rem;">Related Articles &amp; Videos</h2>
                   </div>
-                  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+                  <div class="cards-grid">
                     ${relatedItems.map((rel) => renderContentCard(basePath, rel)).join('')}
                   </div>
                 </div>
@@ -856,7 +856,7 @@ export function buildStaticSite(options = {}) {
                   matchingItems.length > 0
                     ? `
                   <h2 style="font-size:1.15rem;margin:0 0 1rem;">Devotionals &amp; Videos Referencing ${escapeHtml(book.nameLocal)}</h2>
-                  <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+                  <div class="cards-grid">
                     ${matchingItems.slice(0, 12).map((m) => renderContentCard(basePath, m)).join('')}
                   </div>
                 `
@@ -935,7 +935,7 @@ export function buildStaticSite(options = {}) {
                 ${renderShareBar({ title: cat.name_local, shortUrl: catShort.shortUrl })}
                 ${
                   catItems.length > 0
-                    ? `<div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">${catItems.slice(0, 36).map((item) => renderContentCard(basePath, item)).join('')}</div>`
+                    ? `<div class="cards-grid">${catItems.slice(0, 36).map((item) => renderContentCard(basePath, item)).join('')}</div>`
                     : '<div class="empty-state">No entries are currently in this category.</div>'
                 }
               </div>
@@ -976,7 +976,7 @@ export function buildStaticSite(options = {}) {
 
                 ${
                   items.length > 0
-                    ? `<div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">${items
+                    ? `<div class="cards-grid">${items
                         .map(
                           (r) => `
                       <article class="card">
