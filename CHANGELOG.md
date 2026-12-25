@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `a39580a` – docs/api: match case dropdown to .filter-bar select and bust app.js cache
 - `c3653d7` – docs/api: add ShortLinks, Resources, and QR scenarios across all 14 languages
 - `ba97367` – docs/api: add 4 selectable API scenarios across all 14 languages
 - `b2b67e5` – api/docs: align meta.json with FA and fix EN jq/Python examples
