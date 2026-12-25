@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `9335c82` – feat(docs): add English comment header to multi-endpoint cURL examples
 - `d80038a` – fix(docs): actually return mapped cases with English comment headers
 - `8e16ed1` – feat(docs,mcp): add English comments to 14-language examples and upgrade /mcp/ page
 - `a853487` – style(docs,api): make card grids full-width and wrap AI sample prompt in notice-box
