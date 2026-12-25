@@ -1580,7 +1580,7 @@ export function buildStaticSite(options = {}) {
                 </div>
               </div>
 
-              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', 'curl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
+              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', '# Fetch multiple endpoints and slice items in parallel\ncurl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Client Best Practices (Search, Daily Verse &amp; Caching)</h2>
@@ -2012,7 +2012,7 @@ export function buildStaticSite(options = {}) {
               ${renderMcpBlock('Antigravity · Claude Code · Cursor · Gemini CLI', 'mcp_config.json / .mcp.json / .cursor/mcp.json / .gemini/settings.json', ['antigravity', 'claude', 'cursor', 'gemini'], mcpStdioConfig)}
               ${renderMcpBlock('VS Code & GitHub Copilot', '.vscode/mcp.json', 'vscode', mcpVsCodeConfig)}
               ${renderMcpBlock('OpenAI Codex CLI', '.codex/config.toml', 'openai', mcpCodexConfig, 'toml')}
-              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], 'git clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
+              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], '# Clone repository, install MCP dependencies, run tests, and start server\ngit clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
               ${renderMcpBlock('Streamable HTTP — Remote Host for ChatGPT / Claude Web', 'mcp/src/transports/http.mjs', 'openai', 'PORT=8787 MCP_BEARER_TOKEN="your-secret-token" npm --prefix mcp run start:http\n\n# Endpoint: http://127.0.0.1:8787/mcp\n# Header:   Authorization: Bearer your-secret-token', 'bash')}
 
               <div class="notice-box" style="margin-bottom:1.25rem;">
@@ -2137,7 +2137,7 @@ export function buildStaticSite(options = {}) {
                 </div>
               </div>
 
-              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', 'curl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
+              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', '# Fetch multiple endpoints and slice items in parallel\ncurl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Client Best Practices (Search, Daily Verse &amp; Caching)</h2>
@@ -2172,7 +2172,7 @@ export function buildStaticSite(options = {}) {
                 <div class="notice-box" style="margin:0;"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</div>
               </div>
 
-              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], 'git clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
+              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], '# Clone repository, install MCP dependencies, run tests, and start server\ngit clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
               ${renderMcpBlock('Client Setup · Antigravity · Claude Code · Cursor · Gemini CLI', 'mcp_config.json / .mcp.json / .cursor/mcp.json / .gemini/settings.json', ['antigravity', 'claude', 'cursor', 'gemini'], mcpStdioConfig)}
               ${renderMcpBlock('Client Setup · VS Code & GitHub Copilot', '.vscode/mcp.json', 'vscode', mcpVsCodeConfig)}
               ${renderMcpBlock('MCP Tool Call — Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample, 'json')}
