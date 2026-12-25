@@ -691,6 +691,31 @@
         return;
       }
 
+      const devBtn = e.target.closest('[data-open-dev-modal]');
+      if (devBtn) {
+        e.preventDefault();
+        openModal({
+          title: 'Developer & AI Integration (API & MCP)',
+          bodyHtml: `
+            <p style="margin:0 0 1rem;color:var(--text-secondary);">Choose the interface you want to open:</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.85rem;">
+              <a href="${escapeHtml(BASE_PATH)}/api/" class="card" style="text-decoration:none;color:inherit;">
+                <div class="card-meta"><span class="badge">REST JSON · v1.0</span></div>
+                <h3 class="card-title" style="font-size:1.05rem;margin-bottom:0.35rem;">Public JSON API</h3>
+                <p class="card-excerpt" style="font-size:0.85rem;">Interactive Live Tester, OpenAPI 3.1 spec, and free read-only endpoints with no API key.</p>
+              </a>
+              <a href="${escapeHtml(BASE_PATH)}/mcp/" class="card" style="text-decoration:none;color:inherit;">
+                <div class="card-meta"><span class="badge">stdio / Streamable HTTP</span></div>
+                <h3 class="card-title" style="font-size:1.05rem;margin-bottom:0.35rem;">MCP Integration</h3>
+                <p class="card-excerpt" style="font-size:0.85rem;">Ready-to-use configs for Antigravity, Claude Code, VS Code, Cursor, Gemini CLI &amp; Codex.</p>
+              </a>
+            </div>
+          `,
+          footerHtml: `<a class="btn btn-secondary btn-sm" href="${escapeHtml(BASE_PATH)}/api/">Open API v1</a><a class="btn btn-primary btn-sm" href="${escapeHtml(BASE_PATH)}/mcp/">Open MCP</a>`,
+        });
+        return;
+      }
+
       const contentBtn = e.target.closest('[data-open-content-modal]');
       if (contentBtn) {
         e.preventDefault();
