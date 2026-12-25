@@ -1441,7 +1441,10 @@ export function buildStaticSite(options = {}) {
                   <h1 class="section-title" style="margin-top:0.5rem;">Public JSON API (v1) &amp; Live Tester</h1>
                   <p class="section-subtitle">Free, read-only static JSON endpoints requiring no API key via GitHub Pages CDN</p>
                 </div>
-                <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/api/v1/openapi.json')}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} OpenAPI 3.1 JSON</a>
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/api/v1/openapi.json')}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} OpenAPI 3.1 JSON</a>
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/mcp/')}">${renderIcon('code', 14)} MCP</a>
+                </div>
               </div>
 
               <div class="api-console" style="margin-bottom:2rem;">
@@ -1801,7 +1804,7 @@ export function buildStaticSite(options = {}) {
       apiBaseUrl: `${baseRoot}/api/v1`,
       transports: ['stdio', 'streamable-http'],
       tools: [
-        { name: 'search_content', description: 'Search devotionals, articles, and videos across FA/DE/EN' },
+        { name: 'search_content', description: 'Search devotionals, articles, and videos across EN' },
         { name: 'get_daily_verse_and_inspiration', description: 'Get Verse of the Day & Daily Inspiration' },
         { name: 'get_latest_items', description: 'List latest devotionals, articles, or videos' },
         { name: 'get_resources', description: 'List official books, audiobooks, study guides, and Shop categories' },
