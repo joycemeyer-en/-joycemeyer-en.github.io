@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `7a09a7e` – docs: keep Developer Notes exclusively on /docs/
 - `2faa1c9` – docs/test: add Share scenario, fix QR cURL, and add docsExamples unit tests
 - `a39580a` – docs/api: match case dropdown to .filter-bar select and bust app.js cache
 - `c3653d7` – docs/api: add ShortLinks, Resources, and QR scenarios across all 14 languages
