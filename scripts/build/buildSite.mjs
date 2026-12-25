@@ -1551,7 +1551,7 @@ export function buildStaticSite(options = {}) {
             <div class="pillar-card">
               <h3>${renderIcon('devotional', 18)} Books &amp; Daily Devotionals</h3>
               <p style="margin:0;font-size:0.88rem;color:var(--text-secondary);">
-                Over 130 books — including the bestseller <em>Battlefield of the Mind</em> — translated into dozens of languages worldwide.
+                <span data-live-stat="en-books">${(resourcesData.ebooks || []).length}</span> books in the official <bdi dir="ltr">joycemeyer.org/Shop</bdi> catalog — including the bestseller <em>Battlefield of the Mind</em> — translated into dozens of languages worldwide.
               </p>
             </div>
           </div>
