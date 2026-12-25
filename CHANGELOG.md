@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `4262934` – docs(mcp): add MCP_INTEGRATION.md plan and Phase 14 tasks
 - `cc55b55` – docs(tasks): document parenthesis and punctuation normalization
 - `67f13ea` – fix(text): normalize parentheses, guillemets, and punctuation spacing
 - `ff4e137` – docs: document QR code, VOTD history, staggered cron, and content cleanup
