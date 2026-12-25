@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `9f3d668` – fix(syntax): highlight unquoted URLs cleanly and add client Best Practices cards
 - `0a59f5b` – docs: add ready-to-copy MCP client setup configs on /docs/
 - `c6671db` – feat(docs,api): add 14-language Batch & Parallel reference table to /api/ and /docs/
 - `2706d2d` – feat(api): upgrade Batch & Parallel section on /api/ to match /docs/ cards and code block
