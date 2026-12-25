@@ -1117,16 +1117,6 @@ export function buildStaticSite(options = {}) {
                   <p class="card-excerpt" style="font-size:0.86rem;">Watch Enjoying Everyday Life episodes online and on YouTube.</p>
                 </a>
               </div>
-              <div class="prose-card" style="margin-bottom:1.25rem;">
-                <h2 style="margin:0 0 0.75rem;font-size:1.1rem;">Developer Notes</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Node.js &gt;= 22 &amp; Setup:</strong> Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the server.</li>
-                  <li><strong>Local-first Data Source:</strong> Reads local <code>dist/api/v1/*.json</code> first if built, otherwise fetches <code>https://joycemeyer-en.github.io/api/v1/</code> with a 5-minute in-memory cache.</li>
-                  <li><strong><code>stdio</code> &amp; HTTP Security:</strong> Never write logs to <code>stdout</code> in <code>stdio</code> mode (use <code>console.error</code>). For remote hosting (<code>npm run start:http</code>), always set <code>MCP_BEARER_TOKEN</code> behind HTTPS.</li>
-                  <li><strong>Read-Only &amp; Rights:</strong> No unlicensed Bible full text is served (references link to Bible.com); Joyce Meyer Ministries retains original content rights.</li>
-                </ul>
-              </div>
-
               <div class="notice-box notice-box-warning">
                 <strong>Respecting Copyright:</strong>
                 No audio files or books are re-hosted on this website; all links connect directly to official pages on <bdi dir="ltr">joycemeyer.org</bdi>.
@@ -1538,16 +1528,6 @@ export function buildStaticSite(options = {}) {
                       .join('')}
                   </tbody>
                 </table>
-              </div>
-
-              <div class="prose-card" style="margin-bottom:1.25rem;">
-                <h2 style="margin:0 0 0.75rem;font-size:1.1rem;">Developer Notes</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Node.js &gt;= 22 &amp; Setup:</strong> Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the server.</li>
-                  <li><strong>Local-first Data Source:</strong> Reads local <code>dist/api/v1/*.json</code> first if built, otherwise fetches <code>https://joycemeyer-en.github.io/api/v1/</code> with a 5-minute in-memory cache.</li>
-                  <li><strong><code>stdio</code> &amp; HTTP Security:</strong> Never write logs to <code>stdout</code> in <code>stdio</code> mode (use <code>console.error</code>). For remote hosting (<code>npm run start:http</code>), always set <code>MCP_BEARER_TOKEN</code> behind HTTPS.</li>
-                  <li><strong>Read-Only &amp; Rights:</strong> No unlicensed Bible full text is served (references link to Bible.com); Joyce Meyer Ministries retains original content rights.</li>
-                </ul>
               </div>
 
               ${renderMultiLangExplorer({
@@ -1967,16 +1947,6 @@ export function buildStaticSite(options = {}) {
               ${renderMcpBlock('VS Code & GitHub Copilot', '.vscode/mcp.json', 'vscode', mcpVsCodeConfig)}
               ${renderMcpBlock('OpenAI Codex CLI', '.codex/config.toml', 'openai', mcpCodexConfig, 'toml')}
 
-              <div class="prose-card" style="margin-bottom:1.25rem;">
-                <h2 style="margin:0 0 0.75rem;font-size:1.1rem;">Developer Notes</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Node.js &gt;= 22 &amp; Setup:</strong> Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the server.</li>
-                  <li><strong>Local-first Data Source:</strong> Reads local <code>dist/api/v1/*.json</code> first if built, otherwise fetches <code>https://joycemeyer-en.github.io/api/v1/</code> with a 5-minute in-memory cache.</li>
-                  <li><strong><code>stdio</code> &amp; HTTP Security:</strong> Never write logs to <code>stdout</code> in <code>stdio</code> mode (use <code>console.error</code>). For remote hosting (<code>npm run start:http</code>), always set <code>MCP_BEARER_TOKEN</code> behind HTTPS.</li>
-                  <li><strong>Read-Only &amp; Rights:</strong> No unlicensed Bible full text is served (references link to Bible.com); Joyce Meyer Ministries retains original content rights.</li>
-                </ul>
-              </div>
-
               <div class="notice-box notice-box-warning">
                 <strong>GitHub Pages Note:</strong>
                 <code>*.github.io</code> statically hosts <code>/api/v1/*.json</code> and <code>/mcp/manifest.json</code>; the executable <code>joycemeyer-en-mcp</code> server runs locally via <code>stdio</code> or on a cloud host via <code>Streamable HTTP</code> (for ChatGPT / Claude Web).
@@ -2052,6 +2022,16 @@ export function buildStaticSite(options = {}) {
 
               ${renderMcpBlock('MCP Tool Call — Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample, 'json')}
               ${renderMcpBlock('Streamable HTTP — Remote Host with Bearer Token', 'mcp/src/transports/http.mjs', 'openai', docMcpHttpExample, 'bash')}
+
+              <div class="prose-card" style="margin-bottom:1.25rem;">
+                <h2 style="margin:0 0 0.75rem;font-size:1.1rem;">Developer Notes</h2>
+                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
+                  <li><strong>Node.js &gt;= 22 &amp; Setup:</strong> Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the server.</li>
+                  <li><strong>Local-first Data Source:</strong> Reads local <code>dist/api/v1/*.json</code> first if built, otherwise fetches <code>https://joycemeyer-en.github.io/api/v1/</code> with a 5-minute in-memory cache.</li>
+                  <li><strong><code>stdio</code> &amp; HTTP Security:</strong> Never write logs to <code>stdout</code> in <code>stdio</code> mode (use <code>console.error</code>). For remote hosting (<code>npm run start:http</code>), always set <code>MCP_BEARER_TOKEN</code> behind HTTPS.</li>
+                  <li><strong>Read-Only &amp; Rights:</strong> No unlicensed Bible full text is served (references link to Bible.com); Joyce Meyer Ministries retains original content rights.</li>
+                </ul>
+              </div>
 
               <div class="notice-box">
                 <strong>Rights &amp; Notes:</strong>
