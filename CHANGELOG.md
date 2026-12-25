@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `81218b8` – feat(ui): add dedicated MCP plug icon across footer, /api/, and /docs/
 - `0bc4967` – docs(api,docs,mcp): use clean bullet lists in all feature cards
 - `5265a92` – docs(mcp): improve OS compatibility cards and add PowerShell code block
 - `de2e939` – feat(mcp,docs): add get_archive_stats, list_categories_and_filter, and get_share_and_qr_links tools
