@@ -233,7 +233,7 @@ export function renderLayout({
       <div class="footer-bottom">
         <span>Independent English Archive Project — joycemeyer-en.github.io</span>
         <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
-          <button type="button" class="badge" data-open-dev-modal style="cursor:pointer;border:1px solid var(--border-subtle);">${renderIcon('code', 14)} API &amp; MCP &amp; DOC</button>
+          <button type="button" class="badge" data-open-dev-modal style="cursor:pointer;border:1px solid var(--border-subtle);">${renderIcon('layers', 14)} API &amp; MCP &amp; DOC</button>
           <button type="button" class="btn btn-ghost btn-sm" data-cookie-action="open-settings">${renderIcon('sliders', 15)} Cookie Settings</button>
         </div>
       </div>
