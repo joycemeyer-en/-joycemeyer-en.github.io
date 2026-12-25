@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `7de4f47` – docs: format REST JSON API quickstart with URL bar and endpoint cards
 - `81218b8` – feat(ui): add dedicated MCP plug icon across footer, /api/, and /docs/
 - `0bc4967` – docs(api,docs,mcp): use clean bullet lists in all feature cards
 - `5265a92` – docs(mcp): improve OS compatibility cards and add PowerShell code block
