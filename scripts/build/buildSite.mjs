@@ -2000,7 +2000,17 @@ export function buildStaticSite(options = {}) {
                 </div>
               </div>
 
-              <div class="prose-card" style="margin-bottom:1.75rem;">
+              <div class="filter-bar" style="margin-bottom:1.5rem;padding:0.65rem 0.85rem;gap:0.45rem;flex-wrap:wrap;">
+                <a class="btn btn-secondary btn-sm" href="#api-quickstart">1. API Quick Start</a>
+                <a class="btn btn-secondary btn-sm" href="#code-examples">2. 14 Languages</a>
+                <a class="btn btn-secondary btn-sm" href="#batch-parallel">3. Batch &amp; Parallel</a>
+                <a class="btn btn-secondary btn-sm" href="#mcp-usage">4. MCP Server</a>
+                <a class="btn btn-secondary btn-sm" href="#schemas-caching">5. Schemas &amp; Caching</a>
+                <a class="btn btn-secondary btn-sm" href="#mcp-tools-tests">6. MCP Tools &amp; Tests</a>
+                <a class="btn btn-secondary btn-sm" href="#dev-notes">7. Developer Notes</a>
+              </div>
+
+              <div id="api-quickstart" class="prose-card" style="margin-bottom:1.75rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">1. Quick Start with REST JSON API v1</h2>
                 <p style="margin:0 0 0.75rem;color:var(--text-secondary);">All endpoints under <code>https://joycemeyer-en.github.io/api/v1/</code> are read-only, free, require no API key, and return <code>CORS: *</code>.</p>
                 <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.35rem;color:var(--text-secondary);">
@@ -2011,6 +2021,7 @@ export function buildStaticSite(options = {}) {
                 </ul>
               </div>
 
+              <div id="code-examples">
               ${renderMultiLangExplorer({
                 title: 'Code Examples in 14 Top Languages (Web, Mobile iOS/Android & Desktop)',
                 subtitle: 'Select a language to view VS Code-style highlighted code and copy with one click',
@@ -2019,54 +2030,118 @@ export function buildStaticSite(options = {}) {
                 copyErr: 'Could not copy code.',
                 examples: docExamples,
               })}
+              </div>
 
               ${renderMcpBlock('cURL — Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
 
-              <div class="prose-card" style="margin-bottom:1.5rem;">
-                <h2 style="margin:0 0 0.65rem;font-size:1.1rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Multiple items from one endpoint:</strong> Replace <code>.items[0]</code> with a slice such as <code>.items[:5]</code>, <code>.[:10]</code> (or <code>.items[]</code> for all) in <code>jq</code>, or <code>slice(0, 5)</code> in JavaScript/Python.</li>
-                  <li><strong>Multiple endpoints at once:</strong> Pass multiple URLs in <code>cURL</code> into <code>jq -s</code>, use <code>Promise.all(...)</code> in JavaScript/TypeScript, or <code>ThreadPoolExecutor</code> in Python (see Scenario 9 above).</li>
-                </ul>
+              <div id="batch-parallel" class="prose-card" style="margin-bottom:1.5rem;">
+                <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
+                <div class="cards-grid">
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">Slice &amp; Filter</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple items from one endpoint</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Replace <code>.items[0]</code> with <code>.items[:5]</code> or <code>.items[]</code> in <code>jq</code>, or <code>items.slice(0, 5)</code> in JS/Python.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">jq -s · Promise.all</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple endpoints in parallel</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Fetch and combine multiple URLs at once via <code>curl ... | jq -s</code> or <code>Promise.all()</code> (see Scenario 9 above).</p>
+                  </div>
+                </div>
               </div>
 
-              <div class="prose-card" style="margin-bottom:1.75rem;">
+              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', 'curl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
+
+              <div id="mcp-usage" class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">2. Using the MCP Server (<code>joycemeyer-en-mcp</code>)</h2>
-                <p style="margin:0 0 0.75rem;color:var(--text-secondary);">The server lives in <code>mcp/</code>. Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> once, then connect locally via <code>stdio</code> or remotely via <code>Streamable HTTP</code>.</p>
+                <div class="cards-grid" style="margin-bottom:1rem;">
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">Local · stdio</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Local IDE &amp; CLI Mode</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Ideal for Antigravity, Claude Code, Cursor &amp; VS Code via <code>node mcp/src/transports/stdio.mjs</code>.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">Remote · Streamable HTTP</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Remote Host with Bearer Token</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">For servers/containers with <code>MCP_BEARER_TOKEN</code> and the <code>/mcp</code> endpoint behind HTTPS.</p>
+                  </div>
+                </div>
                 <p style="margin:0;color:var(--text-secondary);"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</p>
               </div>
 
+              ${renderMcpBlock('MCP Quickstart — Install & Local Verification', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], 'cd mcp\nnpm install\nnpm test\nnpm start', 'bash')}
               ${renderMcpBlock('MCP Tool Call — Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample, 'json')}
               ${renderMcpBlock('Streamable HTTP — Remote Host with Bearer Token', 'mcp/src/transports/http.mjs', 'openai', docMcpHttpExample, 'bash')}
 
-              <div class="prose-card" style="margin-bottom:1.5rem;">
+              <div id="schemas-caching" class="prose-card" style="margin-bottom:1.5rem;overflow-x:auto;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">3. Data Schemas, Caching &amp; Error Handling</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong><code>daily.json</code>:</strong> Provides <code>verses[YYYY-MM-DD]</code> (and <code>verses._fallback</code>) with <code>refKey</code>, <code>displayLocal</code>, and official <code>bibleUrl</code>.</li>
-                  <li><strong><code>devotionals.json</code> / <code>posts.json</code> / <code>videos.json</code>:</strong> Arrays of items containing <code>id</code>, <code>title</code>, <code>date</code>, <code>category</code>, <code>url</code>, and <code>shortUrl</code>.</li>
-                  <li><strong><code>shortlinks.json</code>:</strong> Exposes <code>items[]</code> with <code>code</code>, <code>shortUrl</code>, and <code>targetUrl</code>.</li>
-                  <li><strong>Updates &amp; Caching:</strong> Static JSON files are rebuilt daily via GitHub Actions and served from GitHub Pages CDN (recommended client cache TTL: 5–15 minutes or <code>ETag</code>).</li>
-                  <li><strong>Status Codes:</strong> <code>200 OK</code> for valid endpoints, <code>404 Not Found</code> for unknown paths, and <code>401 Unauthorized</code> when <code>MCP_BEARER_TOKEN</code> is missing/invalid in HTTP mode.</li>
-                </ul>
+                <table class="api-endpoint-table" style="margin-bottom:1rem;">
+                  <thead>
+                    <tr>
+                      <th>Endpoint</th>
+                      <th>Root / Key</th>
+                      <th>Main Fields</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><code>/api/v1/daily.json</code></td><td><code>verses[YYYY-MM-DD]</code>, <code>_fallback</code></td><td><code>refKey</code>, <code>displayLocal</code>, <code>bibleUrl</code></td></tr>
+                    <tr><td><code>/api/v1/devotionals.json</code></td><td>Array of items</td><td><code>id</code>, <code>title</code>, <code>date</code>, <code>category</code>, <code>url</code>, <code>shortUrl</code></td></tr>
+                    <tr><td><code>/api/v1/shortlinks.json</code></td><td><code>items[]</code></td><td><code>code</code>, <code>shortUrl</code>, <code>targetUrl</code></td></tr>
+                    <tr><td><code>/api/v1/meta.json</code></td><td>Metadata Object</td><td><code>version</code>, <code>generatedAt</code>, <code>counts</code></td></tr>
+                  </tbody>
+                </table>
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+                  <span class="badge">200 OK · Valid response</span>
+                  <span class="badge badge-neutral">304 / ETag · 5–15 min cache</span>
+                  <span class="badge badge-neutral">404 Not Found · Unknown path</span>
+                  <span class="badge badge-accent">401 Unauthorized · Invalid MCP_BEARER_TOKEN</span>
+                </div>
               </div>
 
-              <div class="prose-card" style="margin-bottom:1.5rem;">
+              ${renderMcpBlock('Response Schema — Sample daily.json Payload', '/api/v1/daily.json', 'code', '{\n  "verses": {\n    "_fallback": {\n      "refKey": "JHN.3.16",\n      "displayLocal": "John 3:16",\n      "bibleUrl": "https://www.bible.com/bible/..."\n    }\n  }\n}', 'json')}
+
+              <div id="mcp-tools-tests" class="prose-card" style="margin-bottom:1.5rem;overflow-x:auto;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">4. MCP Tools &amp; Automated Tests</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Core MCP Tools:</strong> <code>get_daily_verse_and_inspiration</code>, <code>search_content</code>, <code>get_item_details</code>, <code>list_resources</code>, and <code>resolve_shortlink</code>.</li>
-                  <li><strong>14-Language Unit Tests:</strong> In the repo root, <code>npm test</code> (or <code>node --test tests/docsExamples.test.mjs</code>) validates all 126 code examples across 9 scenarios.</li>
-                  <li><strong>MCP Server Tests:</strong> Run <code>npm test</code> inside <code>mcp/</code>.</li>
-                </ul>
+                <table class="api-endpoint-table">
+                  <thead>
+                    <tr>
+                      <th>Tool Name</th>
+                      <th>Description</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><code>search_content</code></td><td>Searches English devotionals, articles, and videos</td></tr>
+                    <tr><td><code>get_daily_verse_and_inspiration</code></td><td>Returns today’s Verse of the Day (Bible.com) &amp; inspiration</td></tr>
+                    <tr><td><code>get_latest_items</code></td><td>Lists the latest devotionals, articles, or videos</td></tr>
+                    <tr><td><code>get_resources</code></td><td>Lists books, audiobooks, study guides &amp; TV schedules</td></tr>
+                    <tr><td><code>lookup_shortlink</code></td><td>Resolves a <code>/s/&lt;code&gt;/</code> ShortLink target</td></tr>
+                    <tr><td><code>list_bible_books</code></td><td>Lists all 66 Bible books with official Bible.com links</td></tr>
+                  </tbody>
+                </table>
               </div>
 
-              <div class="prose-card" style="margin-bottom:1.25rem;">
-                <h2 style="margin:0 0 0.75rem;font-size:1.1rem;">Developer Notes</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Node.js &gt;= 22 &amp; Setup:</strong> Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the server.</li>
-                  <li><strong>Local-first Data Source:</strong> Reads local <code>dist/api/v1/*.json</code> first if built, otherwise fetches <code>https://joycemeyer-en.github.io/api/v1/</code> with a 5-minute in-memory cache.</li>
-                  <li><strong><code>stdio</code> &amp; HTTP Security:</strong> Never write logs to <code>stdout</code> in <code>stdio</code> mode (use <code>console.error</code>). For remote hosting (<code>npm run start:http</code>), always set <code>MCP_BEARER_TOKEN</code> behind HTTPS.</li>
-                  <li><strong>Read-Only &amp; Rights:</strong> No unlicensed Bible full text is served (references link to Bible.com); Joyce Meyer Ministries retains original content rights.</li>
-                </ul>
+              ${renderMcpBlock('Tests & Build — Verify 14-Language Examples & MCP Server', 'npm test', 'code', '# Full suite including 126 code examples (14 languages × 9 scenarios)\nnpm test\n\n# Run only the docs examples test\nnode --test tests/docsExamples.test.mjs\n\n# Test MCP server & rebuild static site\ncd mcp && npm test && cd .. && npm run build', 'bash')}
+
+              <div id="dev-notes" class="prose-card" style="margin-bottom:1.25rem;">
+                <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Developer Notes</h2>
+                <div class="cards-grid">
+                  <div class="card" style="padding:1rem;">
+                    <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;">Node.js &gt;= 22 &amp; Setup</h3>
+                    <p class="card-excerpt" style="font-size:0.85rem;margin:0;">Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> before starting the MCP server.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;">Local-first Data Source</h3>
+                    <p class="card-excerpt" style="font-size:0.85rem;margin:0;">Reads <code>dist/api/v1/*.json</code> locally first and falls back to the CDN with a 5-minute cache.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;"><code>stdio</code> &amp; HTTP Security</h3>
+                    <p class="card-excerpt" style="font-size:0.85rem;margin:0;">Never write logs to <code>stdout</code> in <code>stdio</code> mode (<code>console.error</code>). Always set <code>MCP_BEARER_TOKEN</code> for HTTP.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;">Read-Only &amp; Rights</h3>
+                    <p class="card-excerpt" style="font-size:0.85rem;margin:0;">No unlicensed Bible full text is served (links go to Bible.com); Joyce Meyer Ministries retains original content rights.</p>
+                  </div>
+                </div>
               </div>
 
               <div class="notice-box">
