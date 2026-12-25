@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `f971b44` – fix(ui): keep Docs modal badge on a single line
 - `455f3ff` – feat(footer): add /docs/ link under Information & Legal
 - `5e8103c` – docs: add data schemas, caching, status codes, MCP tools, and test commands to /docs/
 - `88065f9` – feat(ui,docs): update footer pill to API & MCP & DOC and improve Docs tags for 14 languages
