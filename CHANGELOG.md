@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `b2c40bd` – feat(i18n): include weekday name in English shortDate everywhere
 - `ab7f608` – fix(ui): enforce 2-col grid and equal button widths across cards, verse, and share bar
 - `eba83f7` – fix(ui,mobile): polish .badge-accent and .card-meta .badge wrapping
 - `692c07e` – fix(ui): equalize paired button widths in cards, verse box, and share bar
