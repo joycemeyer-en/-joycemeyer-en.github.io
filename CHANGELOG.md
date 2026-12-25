@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `8ba022a` – docs: add /docs/ page for API v1 & MCP usage and examples
 - `175dc4e` – docs: update .agent/ docs for standalone mcp/ folder
 - `c2d7600` – docs: remove sibling repo badges from README and fix CSS icon
 - `52fc65b` – docs: expand tech/language badges and remove status badge
