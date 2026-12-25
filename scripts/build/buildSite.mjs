@@ -1935,6 +1935,15 @@ export function buildStaticSite(options = {}) {
     ];
     function renderMcpBlock(title, fileLabel, icons, codeText, lang = 'json') {
       const iconList = Array.isArray(icons) ? icons : [icons];
+      const copyText =
+        lang === 'bash'
+          ? String(codeText)
+              .split('\n')
+              .filter((line) => !line.trimStart().startsWith('#'))
+              .join('\n')
+              .replace(/\n{3,}/g, '\n\n')
+              .trim()
+          : codeText;
       return `
       <div class="api-console" style="margin-bottom:1.25rem;">
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;">
@@ -1947,7 +1956,7 @@ export function buildStaticSite(options = {}) {
               <code style="font-size:0.78rem;color:var(--text-muted);">${escapeHtml(fileLabel)}</code>
             </div>
           </div>
-          <button type="button" class="btn btn-secondary btn-sm" data-copy-shortlink="${escapeHtml(codeText)}" data-copy-message="Configuration copied to clipboard." data-copy-error="Could not copy configuration.">${renderIcon('copy', 14)} Copy</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy-shortlink="${escapeHtml(copyText)}" data-copy-message="Configuration copied to clipboard." data-copy-error="Could not copy configuration.">${renderIcon('copy', 14)} Copy</button>
         </div>
         <pre class="api-output-pre"><code>${highlightCode(codeText, lang)}</code></pre>
       </div>
