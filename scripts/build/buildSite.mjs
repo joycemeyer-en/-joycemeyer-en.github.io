@@ -2125,7 +2125,9 @@ export function buildStaticSite(options = {}) {
                 <p style="margin:0;color:var(--text-secondary);"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</p>
               </div>
 
-              ${renderMcpBlock('MCP Quickstart — Install & Local Verification', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], 'cd mcp\nnpm install\nnpm test\nnpm start', 'bash')}
+              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], 'git clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
+              ${renderMcpBlock('Client Setup · Antigravity · Claude Code · Cursor · Gemini CLI', 'mcp_config.json / .mcp.json / .cursor/mcp.json / .gemini/settings.json', ['antigravity', 'claude', 'cursor', 'gemini'], mcpStdioConfig)}
+              ${renderMcpBlock('Client Setup · VS Code & GitHub Copilot', '.vscode/mcp.json', 'vscode', mcpVsCodeConfig)}
               ${renderMcpBlock('MCP Tool Call — Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample, 'json')}
               ${renderMcpBlock('Streamable HTTP — Remote Host with Bearer Token', 'mcp/src/transports/http.mjs', 'openai', docMcpHttpExample, 'bash')}
 
