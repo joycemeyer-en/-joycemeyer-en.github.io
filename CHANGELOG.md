@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `7aa55f2` – api/docs: fix C++ tab bdi and add VS Code JSON highlighting + 14-lang explorer to /api/
 - `0633356` – docs: fix daily.json fields, code-tabs dir=ltr, and cache-bust CSS/JS
 - `9b7ea4b` – docs: add VS Code syntax highlighting and 14-language code explorer (Web/Mobile/Desktop)
 - `8ba022a` – docs: add /docs/ page for API v1 & MCP usage and examples
