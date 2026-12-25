@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `1c6b01b` – mcp: label manifest button as MCP Manifest JSON
 - `fd181dd` – icons: sharpen Antigravity arch SVG path
 - `72bb05b` – api/mcp: add MCP button on /api/ and scope search_content description to EN
 - `dabe753` – mcp: use original brand SVG icons for AI platform cards
