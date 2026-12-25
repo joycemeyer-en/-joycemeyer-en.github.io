@@ -1,5 +1,11 @@
 # Joyce Meyer English (`joycemeyer-en.github.io`)
 
+[![Platform](https://img.shields.io/badge/PLATFORM-GITHUB%20PAGES-0078D4?style=for-the-badge&logo=githubpages&logoColor=white)](https://joycemeyer-en.github.io/)
+[![Language](https://img.shields.io/badge/LANGUAGE-ENGLISH%20(EN)-0078D4?style=for-the-badge)](#)
+[![Runtime](https://img.shields.io/badge/RUNTIME-NODE.JS%2022%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](#)
+[![API & MCP](https://img.shields.io/badge/API%20%26%20MCP-OPENAPI%203.1%20%7C%20MCP-6E40C9?style=for-the-badge)](https://joycemeyer-en.github.io/mcp/)
+[![Status](https://img.shields.io/badge/STATUS-ACTIVE-2EA043?style=for-the-badge)](#)
+
 Automated, zero-dependency, English-language (`en`, LTR) static web platform for GitHub Pages (`*.github.io`).  
 All content is synchronized directly from official English Joyce Meyer Ministries sources ([joycemeyer.org](https://joycemeyer.org/) and [`@joycemeyer`](https://www.youtube.com/@joycemeyer)) into a build-time SQLite database (`node:sqlite` + FTS5) and compiled into fast static HTML pages — **with no admin dashboard and no always-on backend server**.
 
