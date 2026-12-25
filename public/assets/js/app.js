@@ -710,6 +710,11 @@
                 <h3 class="card-title" style="font-size:1.05rem;margin-bottom:0.35rem;">MCP Integration</h3>
                 <p class="card-excerpt" style="font-size:0.85rem;">Ready-to-use configs for Antigravity, Claude Code, VS Code, Cursor, Gemini CLI &amp; Codex.</p>
               </a>
+              <a href="${escapeHtml(BASE_PATH)}/docs/" class="card" style="text-decoration:none;color:inherit;">
+                <div class="card-meta"><span class="badge">cURL · JS · Python</span></div>
+                <h3 class="card-title" style="font-size:1.05rem;margin-bottom:0.35rem;">API &amp; MCP Docs</h3>
+                <p class="card-excerpt" style="font-size:0.85rem;">Usage guide and code examples for API v1 &amp; MCP.</p>
+              </a>
             </div>
           `,
           footerHtml: '',

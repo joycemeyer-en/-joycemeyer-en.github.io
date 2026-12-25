@@ -1454,6 +1454,7 @@ export function buildStaticSite(options = {}) {
                 <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
                   <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/api/v1/openapi.json')}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} OpenAPI 3.1 JSON</a>
                   <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/mcp/')}">${renderIcon('code', 14)} MCP</a>
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/docs/')}">${renderIcon('book-open', 14)} Docs</a>
                 </div>
               </div>
 
@@ -1898,6 +1899,7 @@ export function buildStaticSite(options = {}) {
                 <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
                   <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/mcp/manifest.json')}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} MCP Manifest JSON</a>
                   <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/api/')}">${renderIcon('code', 14)} API v1</a>
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/docs/')}">${renderIcon('book-open', 14)} Docs</a>
                 </div>
               </div>
 
@@ -1940,7 +1942,78 @@ export function buildStaticSite(options = {}) {
 
               <div class="notice-box notice-box-warning">
                 <strong>GitHub Pages Note:</strong>
-                <code>*.github.io</code> statically hosts <code>/api/v1/*.json</code> and <code>/mcp/manifest.json</code>; the executable <code>joycemeyer-mcp</code> server runs locally via <code>stdio</code> or on a cloud host via <code>Streamable HTTP</code> (for ChatGPT / Claude Web).
+                <code>*.github.io</code> statically hosts <code>/api/v1/*.json</code> and <code>/mcp/manifest.json</code>; the executable <code>joycemeyer-en-mcp</code> server runs locally via <code>stdio</code> or on a cloud host via <code>Streamable HTTP</code> (for ChatGPT / Claude Web).
+              </div>
+            </div>
+          </section>
+        `,
+      })
+    );
+
+    const docCurlExample = `curl -s "https://joycemeyer-en.github.io/api/v1/daily.json" | jq '{date: .dailyBibleVerses[0].date, ref: .dailyBibleVerses[0].reference}'`;
+    const docJsExample = `const res = await fetch('https://joycemeyer-en.github.io/api/v1/search-index.json');\nconst { items } = await res.json();\nconst matches = items.filter((item) =>\n  [item.title, item.description].filter(Boolean).join(' ').toLowerCase().includes('peace')\n);\nconsole.log(matches.slice(0, 5));`;
+    const docPyExample = `import urllib.request, json\n\nwith urllib.request.urlopen('https://joycemeyer-en.github.io/api/v1/bible/books.json') as r:\n    data = json.loads(r.read().decode('utf-8'))\nprint(f"Books: {len(data['books'])}")`;
+    const docMcpHttpExample = `PORT=8787 MCP_BEARER_TOKEN="your-secret-token" npm --prefix mcp run start:http\n\n# Endpoint: http://127.0.0.1:8787/mcp\n# Header:   Authorization: Bearer your-secret-token`;
+    const docMcpToolExample = JSON.stringify(
+      {
+        tool: 'search_content',
+        arguments: { query: 'hope', type: 'all', limit: 5 },
+      },
+      null,
+      2
+    );
+
+    writePage(
+      '/docs/',
+      renderLayout({
+        siteConfig,
+        title: 'API & MCP Documentation — Usage & Examples',
+        description: 'Complete documentation and code examples for the static JSON API v1 and joycemeyer-en-mcp server.',
+        canonicalPath: '/docs/',
+        bodyHtml: `
+          <section class="section">
+            <div class="container">
+              <div class="section-header">
+                <div>
+                  <span class="badge">Docs · API v1 &amp; MCP</span>
+                  <h1 class="section-title" style="margin-top:0.5rem;">API &amp; MCP Documentation</h1>
+                  <p class="section-subtitle">Usage guide, cURL / JavaScript / Python examples, and AI assistant workflows with joycemeyer-en-mcp</p>
+                </div>
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/api/')}">${renderIcon('code', 14)} API v1</a>
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/mcp/')}">${renderIcon('sliders', 14)} MCP</a>
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/api/v1/openapi.json')}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} OpenAPI 3.1 JSON</a>
+                  <a class="btn btn-secondary btn-sm" href="${withBase(basePath, '/mcp/manifest.json')}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} MCP Manifest JSON</a>
+                </div>
+              </div>
+
+              <div class="prose-card" style="margin-bottom:1.75rem;">
+                <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">1. Quick Start with REST JSON API v1</h2>
+                <p style="margin:0 0 0.75rem;color:var(--text-secondary);">All endpoints under <code>https://joycemeyer-en.github.io/api/v1/</code> are read-only, free, require no API key, and return <code>CORS: *</code>.</p>
+                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.35rem;color:var(--text-secondary);">
+                  <li><code>daily.json</code>: Verse of the Day &amp; Daily Inspiration</li>
+                  <li><code>devotionals.json</code>, <code>posts.json</code>, <code>videos.json</code>: All devotionals, articles &amp; YouTube videos</li>
+                  <li><code>search-index.json</code>: Unified index for fast client-side search</li>
+                  <li><code>resources.json</code>, <code>shortlinks.json</code>, <code>bible/books.json</code>: Books, study guides, ShortLinks &amp; 66 Bible books</li>
+                </ul>
+              </div>
+
+              ${renderMcpBlock('cURL — Fetch Verse of the Day', 'Terminal / Shell', 'code', docCurlExample)}
+              ${renderMcpBlock('JavaScript / Node.js (fetch) — Search Index', 'ESM / Browser', 'code', docJsExample)}
+              ${renderMcpBlock('Python 3 (urllib) — Load Bible Books', 'python3 example.py', 'code', docPyExample)}
+
+              <div class="prose-card" style="margin-bottom:1.75rem;">
+                <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">2. Using the MCP Server (<code>joycemeyer-en-mcp</code>)</h2>
+                <p style="margin:0 0 0.75rem;color:var(--text-secondary);">The server lives in <code>mcp/</code>. Run <code>cd mcp &amp;&amp; npm install &amp;&amp; npm test</code> once, then connect locally via <code>stdio</code> or remotely via <code>Streamable HTTP</code>.</p>
+                <p style="margin:0;color:var(--text-secondary);"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</p>
+              </div>
+
+              ${renderMcpBlock('MCP Tool Call — Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample)}
+              ${renderMcpBlock('Streamable HTTP — Remote Host with Bearer Token', 'mcp/src/transports/http.mjs', 'openai', docMcpHttpExample)}
+
+              <div class="notice-box">
+                <strong>Rights &amp; Notes:</strong>
+                This is an independent archive. No unlicensed Bible full text is served (references link to Bible.com); Joyce Meyer Ministries retains original content rights.
               </div>
             </div>
           </section>
