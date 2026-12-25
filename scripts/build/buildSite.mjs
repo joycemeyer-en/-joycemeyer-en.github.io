@@ -1543,17 +1543,40 @@ export function buildStaticSite(options = {}) {
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
-                <div class="cards-grid">
+                <div class="cards-grid" style="margin-bottom:1rem;">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">Slice &amp; Filter</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple items from one endpoint</h3>
-                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Replace <code>.items[0]</code> with <code>.items[:5]</code> or <code>.items[]</code> in <code>jq</code>, or <code>items.slice(0, 5)</code> in JS/Python.</p>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Instead of <code>[0]</code>, use <code>[:5]</code> (jq/Python/Go), <code>slice(0, 5)</code> (JS/TS/PHP), <code>take(5)</code> (Kotlin/Dart/Rust/C#), or <code>first(5)</code> (Ruby).</p>
                   </div>
                   <div class="card" style="padding:1rem;">
-                    <div class="card-meta"><span class="badge">jq -s · Promise.all</span></div>
-                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple endpoints in parallel</h3>
-                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Fetch and combine multiple URLs at once via <code>curl ... | jq -s</code> or <code>Promise.all()</code> (see Scenario 9 above).</p>
+                    <div class="card-meta"><span class="badge">Parallel Requests</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple endpoints across all 14 languages</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Fetch in parallel via <code>jq -s</code>, <code>Promise.all</code>, <code>ThreadPoolExecutor</code>, <code>async let</code>, <code>Future.wait</code>, <code>tokio::join!</code>, or <code>Task.WhenAll</code> (Scenario 9 above).</p>
                   </div>
+                </div>
+                <div style="overflow-x:auto;">
+                  <table class="api-endpoint-table">
+                    <thead>
+                      <tr>
+                        <th>Language</th>
+                        <th>Multiple Items (Slice)</th>
+                        <th>Multiple Endpoints in Parallel</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>cURL + jq</td><td><code>.items[:5]</code> / <code>.items[]</code></td><td><code>curl url1 url2 | jq -s '.'</code></td></tr>
+                      <tr><td>JavaScript / TS</td><td><code>items.slice(0, 5)</code></td><td><code>await Promise.all([fetch(u1), fetch(u2)])</code></td></tr>
+                      <tr><td>Python 3</td><td><code>data['items'][:5]</code></td><td><code>ThreadPoolExecutor().map(load, urls)</code></td></tr>
+                      <tr><td>Swift (iOS)</td><td><code>items.prefix(5)</code></td><td><code>async let a = ...; async let b = ...</code></td></tr>
+                      <tr><td>Kotlin / Java</td><td><code>items.take(5)</code> / <code>subList(0, 5)</code></td><td><code>async { ... }.await()</code> / <code>CompletableFuture.allOf(...)</code></td></tr>
+                      <tr><td>Dart (Flutter)</td><td><code>items.take(5).toList()</code></td><td><code>await Future.wait([get(u1), get(u2)])</code></td></tr>
+                      <tr><td>Rust</td><td><code>items.iter().take(5)</code></td><td><code>tokio::join!(get(u1), get(u2))</code></td></tr>
+                      <tr><td>Go</td><td><code>items[:5]</code></td><td><code>sync.WaitGroup</code> + goroutines</td></tr>
+                      <tr><td>C# (.NET)</td><td><code>items.EnumerateArray().Take(5)</code></td><td><code>await Task.WhenAll(t1, t2)</code></td></tr>
+                      <tr><td>PHP / Ruby / C++</td><td><code>array_slice($a,0,5)</code> / <code>first(5)</code> / <code>std::min</code></td><td><code>curl_multi_exec</code> / <code>Threads</code> / <code>std::async</code></td></tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
 
@@ -2046,17 +2069,40 @@ export function buildStaticSite(options = {}) {
 
               <div id="batch-parallel" class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
-                <div class="cards-grid">
+                <div class="cards-grid" style="margin-bottom:1rem;">
                   <div class="card" style="padding:1rem;">
                     <div class="card-meta"><span class="badge">Slice &amp; Filter</span></div>
                     <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple items from one endpoint</h3>
-                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Replace <code>.items[0]</code> with <code>.items[:5]</code> or <code>.items[]</code> in <code>jq</code>, or <code>items.slice(0, 5)</code> in JS/Python.</p>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Instead of <code>[0]</code>, use <code>[:5]</code> (jq/Python/Go), <code>slice(0, 5)</code> (JS/TS/PHP), <code>take(5)</code> (Kotlin/Dart/Rust/C#), or <code>first(5)</code> (Ruby).</p>
                   </div>
                   <div class="card" style="padding:1rem;">
-                    <div class="card-meta"><span class="badge">jq -s · Promise.all</span></div>
-                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple endpoints in parallel</h3>
-                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Fetch and combine multiple URLs at once via <code>curl ... | jq -s</code> or <code>Promise.all()</code> (see Scenario 9 above).</p>
+                    <div class="card-meta"><span class="badge">Parallel Requests</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple endpoints across all 14 languages</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Fetch in parallel via <code>jq -s</code>, <code>Promise.all</code>, <code>ThreadPoolExecutor</code>, <code>async let</code>, <code>Future.wait</code>, <code>tokio::join!</code>, or <code>Task.WhenAll</code> (Scenario 9 above).</p>
                   </div>
+                </div>
+                <div style="overflow-x:auto;">
+                  <table class="api-endpoint-table">
+                    <thead>
+                      <tr>
+                        <th>Language</th>
+                        <th>Multiple Items (Slice)</th>
+                        <th>Multiple Endpoints in Parallel</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>cURL + jq</td><td><code>.items[:5]</code> / <code>.items[]</code></td><td><code>curl url1 url2 | jq -s '.'</code></td></tr>
+                      <tr><td>JavaScript / TS</td><td><code>items.slice(0, 5)</code></td><td><code>await Promise.all([fetch(u1), fetch(u2)])</code></td></tr>
+                      <tr><td>Python 3</td><td><code>data['items'][:5]</code></td><td><code>ThreadPoolExecutor().map(load, urls)</code></td></tr>
+                      <tr><td>Swift (iOS)</td><td><code>items.prefix(5)</code></td><td><code>async let a = ...; async let b = ...</code></td></tr>
+                      <tr><td>Kotlin / Java</td><td><code>items.take(5)</code> / <code>subList(0, 5)</code></td><td><code>async { ... }.await()</code> / <code>CompletableFuture.allOf(...)</code></td></tr>
+                      <tr><td>Dart (Flutter)</td><td><code>items.take(5).toList()</code></td><td><code>await Future.wait([get(u1), get(u2)])</code></td></tr>
+                      <tr><td>Rust</td><td><code>items.iter().take(5)</code></td><td><code>tokio::join!(get(u1), get(u2))</code></td></tr>
+                      <tr><td>Go</td><td><code>items[:5]</code></td><td><code>sync.WaitGroup</code> + goroutines</td></tr>
+                      <tr><td>C# (.NET)</td><td><code>items.EnumerateArray().Take(5)</code></td><td><code>await Task.WhenAll(t1, t2)</code></td></tr>
+                      <tr><td>PHP / Ruby / C++</td><td><code>array_slice($a,0,5)</code> / <code>first(5)</code> / <code>std::min</code></td><td><code>curl_multi_exec</code> / <code>Threads</code> / <code>std::async</code></td></tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
 
