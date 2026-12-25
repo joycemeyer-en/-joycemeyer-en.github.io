@@ -1496,7 +1496,7 @@ export function buildStaticSite(options = {}) {
                     <span id="api-status-badge" class="badge badge-neutral">Ready</span>
                     <span id="api-response-meta" style="font-size:0.82rem;color:var(--text-muted);"></span>
                   </div>
-                  <button id="api-copy-json-inline-btn" type="button" class="btn btn-secondary btn-sm">${renderIcon('copy', 14)} Copy JSON</button>
+
                 </div>
 
                 <pre id="api-response-output" class="api-output-pre">Loading...</pre>
@@ -2067,7 +2067,7 @@ export function buildStaticSite(options = {}) {
                     <div class="card-meta"><span class="badge">Windows · PowerShell</span></div>
                     <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.45rem;">Windows (<code>PowerShell</code>)</h3>
                     <ul style="margin:0;padding-inline-start:1.15rem;display:grid;gap:0.35rem;font-size:0.85rem;color:var(--text-secondary);">
-                      <li><strong>Home folder:</strong> <code>~/</code> maps to <code>C:\Users\&lt;Name&gt;\</code> (<code>%USERPROFILE%\</code>).</li>
+                      <li><strong>Home folder:</strong> <code>~/</code> maps to <code>C:\\Users\\&lt;Name&gt;\\</code> (<code>%USERPROFILE%\\</code>).</li>
                       <li><strong>Path in <code>args</code>:</strong> Use forward slashes: <code>"C:/Users/&lt;Name&gt;/.../stdio.mjs"</code></li>
                       <li><strong>HTTP start:</strong> In PowerShell use <code>$env:PORT</code> and <code>$env:MCP_BEARER_TOKEN</code> (see block below).</li>
                     </ul>
