@@ -696,7 +696,7 @@
       if (devBtn) {
         e.preventDefault();
         openModal({
-          title: 'Developer & AI Integration (API & MCP)',
+          title: 'Developer & AI Integration (API & MCP & DOC)',
           bodyHtml: `
             <p style="margin:0 0 1rem;color:var(--text-secondary);">Choose the interface you want to open:</p>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0.85rem;">
@@ -711,9 +711,9 @@
                 <p class="card-excerpt" style="font-size:0.85rem;">Ready-to-use configs for Antigravity, Claude Code, VS Code, Cursor, Gemini CLI &amp; Codex.</p>
               </a>
               <a href="${escapeHtml(BASE_PATH)}/docs/" class="card" style="text-decoration:none;color:inherit;">
-                <div class="card-meta"><span class="badge">cURL · JS · Python</span></div>
+                <div class="card-meta"><span class="badge">14 Languages · Guide · SDKs</span></div>
                 <h3 class="card-title" style="font-size:1.05rem;margin-bottom:0.35rem;">API &amp; MCP Docs</h3>
-                <p class="card-excerpt" style="font-size:0.85rem;">Usage guide and code examples for API v1 &amp; MCP.</p>
+                <p class="card-excerpt" style="font-size:0.85rem;">Step-by-step guide and code examples across 14 programming languages (Web, Mobile &amp; Desktop) for API v1 &amp; MCP.</p>
               </a>
             </div>
           `,
