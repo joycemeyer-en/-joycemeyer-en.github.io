@@ -12,7 +12,7 @@ All content is synchronized directly from official English Joyce Meyer Ministrie
 
 | Metric | Value |
 | :--- | ---: |
-| **Static HTML Pages Generated** | **1211** |
+| **Static HTML Pages Generated** | **1212** |
 | **Daily Devotionals** | **16** |
 | **Study Articles (`/Grow-Your-Faith/`)** | **80** |
 | **YouTube Videos & Shorts (`@joycemeyer`)** | **423** (380 Videos + 43 Shorts) |
@@ -29,14 +29,14 @@ All content is synchronized directly from official English Joyce Meyer Ministrie
 
 - **100% English UI (`lang="en" dir="ltr"`):** Warm Light & Dark Mode using CSS Logical Properties, inline SVG icon library, zero Google Fonts / zero third-party analytics, KPI hero strip, reading progress bar, back-to-top button, English date formatting, responsive mobile/tablet drawer with live search, and footer language switcher (`EN` · `DE` · `FA`).
 - **Automated Content Pipeline:** Synchronizes official English daily devotionals directly from `joycemeyer.org/dailydevo` (and linked `/DailyDevo/...` pages) as well as YouTube videos & Shorts from `@joycemeyer`, with SHA-256 deduplication, XSS sanitization, YouTube boilerplate cleanup, compact source buttons, automatic 9-category classification, and English Bible reference extraction.
-- **Daily Inspiration & Verse of the Day:** Rolling 7-day Daily Inspiration with anti-repeat protection plus daily sync of the official **Bible.com Verse of the Day** (`syncBibleComVerseOfTheDay()`) and client-side `America/Chicago` midnight switching.
+- **Daily Inspiration & Verse of the Day:** Rolling 7-day Daily Inspiration with anti-repeat protection plus daily sync of the official **Bible.com Verse of the Day** (`syncBibleComVerseOfTheDay()` with `r.jina.ai` fallback, persisted in `data/archive/votd_history.json`) and client-side `America/Chicago` midnight switching.
 - **Global English Search (`/search/` + Live Dropdown):** Instant autocomplete dropdown under desktop, mobile/tablet drawer, and search inputs plus full `/search/` page with normalized English matching, type/category filters, and sorting.
 - **Bible.com Integration & License Gate (`/bible/`):** Translation Selector (`NIV`, `AMPC`, `ESV`, `NLT`), all 66 Old and New Testament Bible books with live book filter and chapter links, Bible Modal, and strict copyright gating (no unlicensed full Bible text is ever stored or rendered).
-- **Official English Resources (`/resources/`):** Dedicated pages for the **Study Library** (`/study-library/`), **Podcasts & Audio** (`/podcasts/`), **Books & Study Guides** (`/ebooks/`), and **TV & Broadcasts** (`/tv-schedule/`).
+- **Official English Resources (`/resources/`):** Dedicated pages for **Study Guides** (`/study-library/` from `joycemeyer.org/study`), **Podcasts & Audio** (`/podcasts/`), **TV & Broadcasts** (`/tv-schedule/`), and all 9 `joycemeyer.org/Shop` categories (`/ebooks/`, `/audiobooks/`, `/digital-resources/`, `/teachings/`, `/shop-bibles/`, `/featured-resources/`, `/catalog/`, `/gifts/`, `/sale/`).
 - **Privacy & Cookies:** GDPR-oriented Cookie Consent Manager plus a **Two-Click YouTube privacy wall** (`youtube-nocookie.com` loaded only after user consent).
-- **Public Read-Only JSON API (`/api/v1/` & `/api/`):** Versioned static JSON endpoints (`meta`, `daily`, `devotionals`, `posts`, `videos`, `categories`, `resources`, `bible/translations`, `bible/books`, `search-index`, `openapi.json`) with a built-in interactive Live API Tester at `/api/`.
+- **Public Read-Only JSON API & MCP (`/api/v1/`, `/api/`, `/mcp/`):** Versioned static JSON endpoints (`meta`, `daily`, `devotionals`, `posts`, `videos`, `categories`, `resources`, `shortlinks`, `bible/translations`, `bible/books`, `search-index`, `openapi.json`) with a Live API Tester at `/api/` plus a static MCP Setup Hub (`/mcp/` & `/mcp/manifest.json`) for `joycemeyer-mcp`.
 - **Accessible Modal System:** Video, Devotional, Article, and Bible modals with `dvh` mobile-safe scrollbars, `Escape` closing, focus trapping, and instant YouTube stop on close.
-- **ShortLinks (`/s/<code>/`) & Social Sharing:** Deterministic 5-character Base62 ShortLinks generated for all devotionals, articles, videos, categories, and resources with full Open Graph / Twitter Card previews, open-redirect protection, archived-content fallbacks, and native + one-click icon-only sharing (Facebook, LinkedIn, X, WhatsApp, Telegram, Email, Copy Link).
+- **ShortLinks (`/s/<code>/`), QR Codes & Social Sharing:** Deterministic 5-character Base62 ShortLinks generated for all devotionals, articles, videos, categories, and resources with full Open Graph / Twitter Card previews, open-redirect protection, archived-content fallbacks, offline SVG/Canvas QR Code modal + PNG export, and native + one-click icon-only sharing (Facebook, LinkedIn, X, WhatsApp, Telegram, Email, QR Code, Copy Link).
 
 ---
 
