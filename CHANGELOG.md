@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `12f5474` – fix(ui,mobile): polish .cookie-toast spacing and font-size on mobile
 - `199bb79` – fix(ui,cookie): isolate cookie-banner scroll inside .cookie-banner-inner
 - `0366862` – docs(agent): update TASKS, PUBLIC_API, and TESTING for Phase 15 (/docs/, 9 MCP tools, mobile polish)
 - `53c69fb` – fix(api,mobile): icon-only quick-test button on mobile
