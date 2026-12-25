@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `9224ec8` – test(docs): validate all 14 languages across all 8 API scenarios
 - `184bc6c` – fix(api): prevent layout shift and scroll jump in API live tester
 - `7a09a7e` – docs: keep Developer Notes exclusively on /docs/
 - `2faa1c9` – docs/test: add Share scenario, fix QR cURL, and add docsExamples unit tests
