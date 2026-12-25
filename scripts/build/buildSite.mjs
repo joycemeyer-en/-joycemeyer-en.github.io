@@ -1908,6 +1908,9 @@ export function buildStaticSite(options = {}) {
         { name: 'get_resources', description: 'List official books, audiobooks, study guides, and Shop categories' },
         { name: 'lookup_shortlink', description: 'Resolve /s/<code>/ ShortLink metadata' },
         { name: 'list_bible_books', description: 'List all 66 Bible books with Bible.com links' },
+        { name: 'get_archive_stats', description: 'Get archive statistics (devotionals, posts, videos, categories)' },
+        { name: 'list_categories_and_filter', description: 'List all categories with counts and filter content by category' },
+        { name: 'get_share_and_qr_links', description: 'Generate social share links (Telegram/WhatsApp/X/...) and QR PNG URL' },
       ],
     };
     writeJson('/mcp/manifest.json', mcpManifest);
@@ -2237,6 +2240,9 @@ export function buildStaticSite(options = {}) {
                     <tr><td><code>get_resources</code></td><td>Lists books, audiobooks, study guides &amp; TV schedules</td></tr>
                     <tr><td><code>lookup_shortlink</code></td><td>Resolves a <code>/s/&lt;code&gt;/</code> ShortLink target</td></tr>
                     <tr><td><code>list_bible_books</code></td><td>Lists all 66 Bible books with official Bible.com links</td></tr>
+                    <tr><td><code>get_archive_stats</code></td><td>Returns total counts for devotionals, articles, videos &amp; categories</td></tr>
+                    <tr><td><code>list_categories_and_filter</code></td><td>Lists all categories and filters content by category</td></tr>
+                    <tr><td><code>get_share_and_qr_links</code></td><td>Generates all social share links &amp; QR PNG URL</td></tr>
                   </tbody>
                 </table>
               </div>
