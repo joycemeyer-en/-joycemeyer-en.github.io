@@ -107,8 +107,10 @@ body {
   overflow-x: clip;
 }
 
+html:has(body.modal-open),
 body.modal-open {
   overflow: hidden;
+  overscroll-behavior: none;
 }
 
 /* Custom subtle scrollbar (inspired by amirargani.github.io) */
@@ -119,7 +121,7 @@ body.modal-open {
 
 ::-webkit-scrollbar-track {
   background: transparent;
-  margin-block: 8px;
+  margin-block: 14px;
   border-radius: 999px;
 }
 
@@ -1580,6 +1582,9 @@ main {
   align-items: center;
   justify-content: center;
   padding: 1rem;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: none;
 }
 
 .modal-backdrop[hidden] {
@@ -1588,8 +1593,7 @@ main {
 
 .modal-dialog {
   width: min(760px, 100%);
-  max-height: 90vh;
-  max-height: min(88dvh, 88vh);
+  max-height: 100%;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
@@ -1631,6 +1635,10 @@ main {
   gap: 1rem;
 }
 
+.modal-body > * {
+  flex-shrink: 0;
+}
+
 .modal-footer {
   flex-shrink: 0;
   padding: 0.95rem 1.35rem;
@@ -1652,8 +1660,8 @@ main {
   inset-inline: 1rem;
   z-index: 1100;
   max-width: 680px;
-  max-height: 86vh;
-  max-height: min(84dvh, 84vh);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100svh - 2rem);
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
@@ -1995,6 +2003,7 @@ main {
   .cookie-banner {
     inset-inline: 0.65rem;
     inset-block-end: 0.65rem;
+    max-height: calc(100svh - 1.3rem);
     padding: 1rem;
   }
 
@@ -2019,12 +2028,16 @@ main {
   }
 
   .modal-dialog {
-    max-height: min(86dvh, 86vh);
+    max-height: 100%;
   }
 
   .modal-header,
   .modal-body,
-  .modal-footer {
+  .modal-body > * {
+  flex-shrink: 0;
+}
+
+.modal-footer {
     padding: 0.95rem;
   }
 
