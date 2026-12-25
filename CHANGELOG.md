@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `276790f` – fix(ui,mobile): hide modal-footer caption text on mobile
 - `14bdf5b` – fix(ui,modal): restore mobile modal-body touch scrolling and polish modal-footer layout
 - `875e0d7` – fix(ui): contain modal and cookie-banner scroll within viewport across desktop/tablet/mobile
 - `b2c40bd` – feat(i18n): include weekday name in English shortDate everywhere
