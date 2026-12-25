@@ -1526,6 +1526,15 @@ export function buildStaticSite(options = {}) {
                 </ul>
               </div>
 
+              ${renderMultiLangExplorer({
+                title: 'Code Examples in 14 Top Languages (Web, Mobile iOS/Android & Desktop)',
+                subtitle: 'Select a language to view VS Code-style highlighted code and copy with one click',
+                copyLabel: 'Copy Code',
+                copyMsg: 'Code example copied to clipboard.',
+                copyErr: 'Could not copy code.',
+                examples: buildMultiLangExamples('https://joycemeyer-en.github.io'),
+              })}
+
               <div class="notice-box notice-box-warning">
                 <strong>API Terms of Use &amp; Copyright:</strong>
                 This read-only API is free for non-commercial projects with attribution to the original sources (<bdi dir="ltr">Joyce Meyer Ministries</bdi> and Bible publishers). No unlicensed full scripture text is served, and videos include only official YouTube metadata.
