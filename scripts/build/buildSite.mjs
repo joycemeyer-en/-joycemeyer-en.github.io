@@ -2019,6 +2019,22 @@ export function buildStaticSite(options = {}) {
                 <strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”
               </div>
 
+              <div class="prose-card" style="margin-bottom:1.25rem;">
+                <h2 style="margin:0 0 0.75rem;font-size:1.1rem;">macOS, Linux &amp; Windows Notes</h2>
+                <div class="cards-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));">
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">macOS &amp; Linux</span></div>
+                    <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;"><code>~/</code> Paths &amp; <code>bash/zsh</code></h3>
+                    <p class="card-excerpt" style="font-size:0.85rem;margin:0;">All <code>~/</code> paths and <code>PORT=8787 MCP_BEARER_TOKEN="..." npm --prefix mcp run start:http</code> work out of the box.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">Windows · PowerShell</span></div>
+                    <h3 class="card-title" style="font-size:0.98rem;margin-bottom:0.3rem;">Windows Paths &amp; PowerShell</h3>
+                    <p class="card-excerpt" style="font-size:0.85rem;margin:0;"><code>~/</code> maps to <code>%USERPROFILE%\</code>. Use <code>C:/Users/.../stdio.mjs</code> (or <code>\\</code>) in <code>args</code>, and in PowerShell run <code>$env:PORT="8787"; $env:MCP_BEARER_TOKEN="..."; npm --prefix mcp run start:http</code>.</p>
+                  </div>
+                </div>
+              </div>
+
               <div class="notice-box notice-box-warning">
                 <strong>GitHub Pages Note:</strong>
                 <code>*.github.io</code> statically hosts <code>/api/v1/*.json</code> and <code>/mcp/manifest.json</code>; the executable <code>joycemeyer-en-mcp</code> server runs locally via <code>stdio</code> or on a cloud host via <code>Streamable HTTP</code> (for ChatGPT / Claude Web).
