@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `79d0359` – feat(mcp,docs): add OpenCode and T3 Code icons and MCP configurations
 - `44fd7db` – fix(ui): unify .btn/.btn-sm heights and keep hero buttons aligned
 - `12f3412` – fix(ui): restore original .cards-grid sizing on content/home/listing pages
 - `7de4f47` – docs: format REST JSON API quickstart with URL bar and endpoint cards
