@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-25
 
+- `4f5bf12` – feat(docs): include all share channels in share code examples
 - `2cf5ef0` – fix(css): scope fixed 460px height to #api-response-output only
 - `9224ec8` – test(docs): validate all 14 languages across all 8 API scenarios
 - `184bc6c` – fix(api): prevent layout shift and scroll jump in API live tester
