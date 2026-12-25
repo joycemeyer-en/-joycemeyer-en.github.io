@@ -1542,12 +1542,22 @@ export function buildStaticSite(options = {}) {
               ${renderMcpBlock('cURL — Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
-                <h2 style="margin:0 0 0.65rem;font-size:1.1rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
-                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
-                  <li><strong>Multiple items from one endpoint:</strong> Replace <code>.items[0]</code> with a slice such as <code>.items[:5]</code>, <code>.[:10]</code> (or <code>.items[]</code> for all) in <code>jq</code>, or <code>slice(0, 5)</code> in JavaScript/Python.</li>
-                  <li><strong>Multiple endpoints at once:</strong> Pass multiple URLs in <code>cURL</code> into <code>jq -s</code>, use <code>Promise.all(...)</code> in JavaScript/TypeScript, or <code>ThreadPoolExecutor</code> in Python (see Scenario 9 above).</li>
-                </ul>
+                <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
+                <div class="cards-grid">
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">Slice &amp; Filter</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple items from one endpoint</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Replace <code>.items[0]</code> with <code>.items[:5]</code> or <code>.items[]</code> in <code>jq</code>, or <code>items.slice(0, 5)</code> in JS/Python.</p>
+                  </div>
+                  <div class="card" style="padding:1rem;">
+                    <div class="card-meta"><span class="badge">jq -s · Promise.all</span></div>
+                    <h3 class="card-title" style="font-size:1rem;margin-bottom:0.35rem;">Multiple endpoints in parallel</h3>
+                    <p class="card-excerpt" style="font-size:0.86rem;margin:0;">Fetch and combine multiple URLs at once via <code>curl ... | jq -s</code> or <code>Promise.all()</code> (see Scenario 9 above).</p>
+                  </div>
+                </div>
               </div>
+
+              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', 'curl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
 
               <div class="notice-box notice-box-warning">
                 <strong>API Terms of Use &amp; Copyright:</strong>
