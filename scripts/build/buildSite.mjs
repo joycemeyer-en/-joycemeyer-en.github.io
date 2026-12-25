@@ -1541,6 +1541,14 @@ export function buildStaticSite(options = {}) {
 
               ${renderMcpBlock('cURL — Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
 
+              <div class="prose-card" style="margin-bottom:1.5rem;">
+                <h2 style="margin:0 0 0.65rem;font-size:1.1rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
+                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
+                  <li><strong>Multiple items from one endpoint:</strong> Replace <code>.items[0]</code> with a slice such as <code>.items[:5]</code>, <code>.[:10]</code> (or <code>.items[]</code> for all) in <code>jq</code>, or <code>slice(0, 5)</code> in JavaScript/Python.</li>
+                  <li><strong>Multiple endpoints at once:</strong> Pass multiple URLs in <code>cURL</code> into <code>jq -s</code>, use <code>Promise.all(...)</code> in JavaScript/TypeScript, or <code>ThreadPoolExecutor</code> in Python (see Scenario 9 above).</li>
+                </ul>
+              </div>
+
               <div class="notice-box notice-box-warning">
                 <strong>API Terms of Use &amp; Copyright:</strong>
                 This read-only API is free for non-commercial projects with attribution to the original sources (<bdi dir="ltr">Joyce Meyer Ministries</bdi> and Bible publishers). No unlicensed full scripture text is served, and videos include only official YouTube metadata.
@@ -2013,6 +2021,14 @@ export function buildStaticSite(options = {}) {
               })}
 
               ${renderMcpBlock('cURL — Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
+
+              <div class="prose-card" style="margin-bottom:1.5rem;">
+                <h2 style="margin:0 0 0.65rem;font-size:1.1rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
+                <ul style="margin:0;padding-inline-start:1.25rem;display:grid;gap:0.45rem;color:var(--text-secondary);">
+                  <li><strong>Multiple items from one endpoint:</strong> Replace <code>.items[0]</code> with a slice such as <code>.items[:5]</code>, <code>.[:10]</code> (or <code>.items[]</code> for all) in <code>jq</code>, or <code>slice(0, 5)</code> in JavaScript/Python.</li>
+                  <li><strong>Multiple endpoints at once:</strong> Pass multiple URLs in <code>cURL</code> into <code>jq -s</code>, use <code>Promise.all(...)</code> in JavaScript/TypeScript, or <code>ThreadPoolExecutor</code> in Python (see Scenario 9 above).</li>
+                </ul>
+              </div>
 
               <div class="prose-card" style="margin-bottom:1.75rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">2. Using the MCP Server (<code>joycemeyer-en-mcp</code>)</h2>
