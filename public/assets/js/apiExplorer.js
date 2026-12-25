@@ -10,6 +10,7 @@
     const copyUrlBtn = document.getElementById('api-copy-url-btn');
     const copyCurlBtn = document.getElementById('api-copy-curl-btn');
     const copyJsonBtn = document.getElementById('api-copy-json-btn');
+    const copyJsonInlineBtn = document.getElementById('api-copy-json-inline-btn');
     const urlPreview = document.getElementById('api-url-preview');
     const statusBadge = document.getElementById('api-status-badge');
     const metaEl = document.getElementById('api-response-meta');
@@ -78,17 +79,17 @@
       }
     }
 
-    async function copyText(text, btn, doneLabel) {
+    async function copyText(text, toastMsg, errMsg) {
       if (!text) return;
-      const prev = btn.textContent;
       try {
         await navigator.clipboard.writeText(text);
-        btn.textContent = doneLabel;
-        window.setTimeout(() => {
-          btn.textContent = prev;
-        }, 1800);
+        if (typeof window.showSiteToast === 'function') {
+          window.showSiteToast(toastMsg, 'success', 'copy');
+        }
       } catch {
-        // Fallback silently
+        if (typeof window.showSiteToast === 'function') {
+          window.showSiteToast(errMsg, 'reject', 'error');
+        }
       }
     }
 
@@ -109,13 +110,16 @@
     });
 
     copyUrlBtn?.addEventListener('click', () =>
-      copyText(buildFullUrl(endpointSelect.value), copyUrlBtn, 'Copied ✓')
+      copyText(buildFullUrl(endpointSelect.value), 'Endpoint URL copied to clipboard.', 'Could not copy URL.')
     );
     copyCurlBtn?.addEventListener('click', () =>
-      copyText(`curl -s "${buildFullUrl(endpointSelect.value)}"`, copyCurlBtn, 'Copied ✓')
+      copyText(`curl -s "${buildFullUrl(endpointSelect.value)}"`, 'cURL command copied to clipboard.', 'Could not copy cURL command.')
     );
     copyJsonBtn?.addEventListener('click', () =>
-      copyText(lastRawJson, copyJsonBtn, 'Copied ✓')
+      copyText(lastRawJson, 'JSON output copied to clipboard.', 'Could not copy JSON.')
+    );
+    copyJsonInlineBtn?.addEventListener('click', () =>
+      copyText(lastRawJson, 'JSON output copied to clipboard.', 'Could not copy JSON.')
     );
 
     updatePreview();
