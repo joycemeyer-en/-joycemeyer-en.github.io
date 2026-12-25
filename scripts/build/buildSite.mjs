@@ -1845,7 +1845,7 @@ export function buildStaticSite(options = {}) {
               <code style="font-size:0.78rem;color:var(--text-muted);">${escapeHtml(fileLabel)}</code>
             </div>
           </div>
-          <button type="button" class="btn btn-secondary btn-sm" data-copy-shortlink="${escapeHtml(codeText)}">${renderIcon('copy', 14)} Copy Config</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-copy-shortlink="${escapeHtml(codeText)}" data-copy-message="Configuration copied to clipboard." data-copy-error="Could not copy configuration.">${renderIcon('copy', 14)} Copy Config</button>
         </div>
         <pre class="api-output-pre"><code>${escapeHtml(codeText)}</code></pre>
       </div>
