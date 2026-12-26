@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `29c2a72` – style(ui): stack tablet card/verse buttons, place yellow series tag below categories, tighten dropdown font
 - `5f7748f` – style(cards): place category badge-neutral consistently on second row in card-meta
 - `40d100a` – fix: replace em-dash (—) with hyphen (-) in UI and English auto-correction
 - `a070bbe` – fix(api): sync custom select on quick endpoint click
