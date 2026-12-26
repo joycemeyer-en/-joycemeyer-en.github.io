@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `9efe159` – style(mobile): prevent badge/date wrapping inside live-search dropdown
 - `3f104c9` – ci: add 7-day automatic workflow run cleanup and update retention/docs
 - `3ec50d3` – fix(sync): normalize glued em-dashes, &hellip; entities, and double periods in EN
 - `9e5a87e` – style(mobile): stack .card-actions and .verse-actions full-width with equal height
