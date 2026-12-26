@@ -208,6 +208,10 @@ test('English auto-correction normalizes punctuation, spacing, and common typos'
     autoCorrectEnglishText('Joyce Meyer:\u00A0Faith\u200B & Trust'),
     'Joyce Meyer: Faith & Trust'
   );
+  assert.equal(
+    autoCorrectEnglishText('frustrated—and original&hellip;and on my own..'),
+    'frustrated — and original… and on my own.'
+  );
 });
 
 test('ShortLink security and deterministic Base62 generation', () => {
