@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `f4bd0c0` – style(mobile,tablet): keep share icons single-row, full-width source buttons, normalize em-dash
 - `ce41c42` – style(tablet): stack hero action buttons vertically like mobile
 - `5807365` – style(mobile): keep shortlink URL on one line and reduce tag font size globally
 - `1e0b1aa` – feat(search): make category tags clickable links to /categories/&lt;slug&gt;/
