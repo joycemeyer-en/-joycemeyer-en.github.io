@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `11d3309` – fix(mcp): use stateless StreamableHTTP in httpHandler and test initialize flow
 - `ff809c5` – docs(mcp): add cloud platform table with official URLs to mcp/README
 - `ae227ac` – feat(mcp): add Cloudflare Workers WebStandard adapter, wrangler.toml, and docs
 - `d0c65e0` – docs: add Vercel and Cloud PaaS badges to README and mcp/README
