@@ -15,5 +15,5 @@
 - `/bible/` with Translation Selector (`NIV`, `AMPC`, `ESV`, `NLT`) and all 66 English Bible books.
 - `/resources/` hub with `/study-library/` (from `joycemeyer.org/study`), `/podcasts/`, `/tv-schedule/`, and all 9 `joycemeyer.org/Shop` categories (`/ebooks/`, `/audiobooks/`, `/digital-resources/`, `/teachings/`, `/shop-bibles/`, `/featured-resources/`, `/catalog/`, `/gifts/`, `/sale/`).
 - `/search/` with normalized English matching and live header autocomplete dropdown.
-- `/api/` Live API Explorer + `/api/v1/*.json` + OpenAPI 3.1 specification.
-- `/mcp/` static MCP Setup Hub + `/mcp/manifest.json` (see [MCP_INTEGRATION.md](./specs/MCP_INTEGRATION.md)) paired with standalone `mcp/` (`joycemeyer-en-mcp`, `stdio` + `Streamable HTTP`).
+- `/api/` Live API Explorer + `/api/v1/*.json` + OpenAPI 3.1 specification + `/docs/` 14-language Developer Docs.
+- `/mcp/` static MCP Setup Hub + `/mcp/manifest.json` (see [MCP_INTEGRATION.md](./specs/MCP_INTEGRATION.md)) paired with standalone `mcp/` (`joycemeyer-en-mcp`, `stdio`, Vercel, Cloudflare Workers, and Node.js/Container PaaS).
