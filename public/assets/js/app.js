@@ -15,7 +15,7 @@
   const THEME_KEY = 'jmen_theme_v1';
   const BIBLE_PREF_KEY = 'jmen_bible_translation_v1';
   const BASE_PATH = document.documentElement.dataset.basePath || '';
-  const SITE_TIMEZONE = document.documentElement.dataset.timezone || 'America/Chicago';
+  const SITE_TIMEZONE = document.documentElement.dataset.timezone || 'Europe/Berlin';
 
   const DEFAULT_CONSENT = {
     necessary: true,

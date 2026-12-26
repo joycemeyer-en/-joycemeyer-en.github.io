@@ -33,7 +33,7 @@ export function collectSnapshotMetrics() {
   const bibleBooks = JSON.parse(
     fs.readFileSync(path.join(ROOT_DIR, 'config', 'bible-books.json'), 'utf8')
   );
-  const todayIso = formatDateInTimezone(new Date(), siteConfig.timezone || 'America/Chicago');
+  const todayIso = formatDateInTimezone(new Date(), siteConfig.timezone || 'Europe/Berlin');
   const htmlCount = countHtmlFiles(DIST_DIR);
 
   const db = openDatabase();

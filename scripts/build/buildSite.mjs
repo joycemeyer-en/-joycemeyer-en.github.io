@@ -1364,7 +1364,7 @@ export function buildStaticSite(options = {}) {
       apiPrefix: '/api/v1',
       baseUrl: `${apiSiteBase}/api/v1`,
       generatedAt: new Date().toISOString(),
-      timezone: siteConfig.timezone || 'America/Chicago',
+      timezone: siteConfig.timezone || 'Europe/Berlin',
       readOnly: true,
       cors: '*',
       counts: {

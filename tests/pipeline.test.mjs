@@ -148,8 +148,8 @@ test('SQLite sync, FTS5, license gate, daily engine, and static build work end-t
       .get();
     assert.equal(storedTexts.cnt, 0);
 
-    const hDates = updateDailyHighlights(db, 'America/Chicago');
-    const vDates = updateDailyBibleVerses(db, 'America/Chicago');
+    const hDates = updateDailyHighlights(db, 'Europe/Berlin');
+    const vDates = updateDailyBibleVerses(db, 'Europe/Berlin');
     assert.equal(hDates.length, 7);
     assert.equal(vDates.length, 7);
 

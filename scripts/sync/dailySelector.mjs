@@ -63,7 +63,7 @@ function writeVotdHistoryEntry(dateIso, usfmPath) {
   }
 }
 
-export function formatDateInTimezone(date, timezone = 'America/Chicago') {
+export function formatDateInTimezone(date, timezone = 'Europe/Berlin') {
   return new Intl.DateTimeFormat('en-CA', {
     timeZone: timezone,
     year: 'numeric',
@@ -77,7 +77,7 @@ export function deterministicIndex(dateIso, salt, poolLength) {
   return hash.readUInt32BE(0) % poolLength;
 }
 
-export function updateDailyHighlights(db, timezone = 'America/Chicago', referenceDate = new Date()) {
+export function updateDailyHighlights(db, timezone = 'Europe/Berlin', referenceDate = new Date()) {
   const eligible = db
     .prepare(`
       SELECT c.id
@@ -125,7 +125,7 @@ export function updateDailyHighlights(db, timezone = 'America/Chicago', referenc
   return selectedDates;
 }
 
-export function updateDailyBibleVerses(db, timezone = 'America/Chicago', referenceDate = new Date()) {
+export function updateDailyBibleVerses(db, timezone = 'Europe/Berlin', referenceDate = new Date()) {
   for (const [histDate, histUsfm] of Object.entries(readVotdHistory())) {
     upsertVotdEntry(db, histDate, histUsfm, timezone);
   }
@@ -224,7 +224,7 @@ async function fetchBibleComUsfm() {
 
 export async function syncBibleComVerseOfTheDay(
   db,
-  timezone = 'America/Chicago',
+  timezone = 'Europe/Berlin',
   referenceDate = new Date()
 ) {
   const todayIso = formatDateInTimezone(referenceDate, timezone);
