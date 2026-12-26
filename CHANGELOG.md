@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `0581b48` – style(search): move live-search scrollbar into inner wrapper like modals
 - `6979241` – style(mobile): widen mobile drawer to 352px and tighten live-search meta
 - `9ff3e94` – docs: sync Directory Structure in ARCHITECTURE.md with actual files
 - `9efe159` – style(mobile): prevent badge/date wrapping inside live-search dropdown
