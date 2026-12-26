@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `3ec50d3` – fix(sync): normalize glued em-dashes, &hellip; entities, and double periods in EN
 - `9e5a87e` – style(mobile): stack .card-actions and .verse-actions full-width with equal height
 - `83a174b` – docs: polish PLAN.md, ARCHITECTURE.md, and PUBLIC_API.md formatting and MCP/docs refs
 - `cb22989` – docs: remove duplicate bullet point below README documentation table
