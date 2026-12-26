@@ -241,15 +241,15 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
 
     // Fetch all 9 official Shop categories from joycemeyer.org/Shop (1 request per category, p=250)
     const shopMappings = [
-      ['ebooks', 'Books', 'Official book by Joyce Meyer on joycemeyer.org/Shop'],
-      ['audiobooks', 'Audiobooks', 'Official audiobook by Joyce Meyer on joycemeyer.org/Shop'],
-      ['digitalResources', 'Digital Resources', 'Official digital teaching & resource on joycemeyer.org/Shop'],
-      ['teachings', 'Teachings', 'Official teaching series by Joyce Meyer on joycemeyer.org/Shop'],
-      ['shopBibles', 'Bibles', 'Official Bible edition on joycemeyer.org/Shop'],
-      ['featuredResources', 'Featured Resources', 'Featured resource on joycemeyer.org/Shop'],
-      ['catalog', 'Catalog', 'Official resource catalog on joycemeyer.org/Shop'],
-      ['gifts', 'Gifts', 'Official gift resource on joycemeyer.org/Shop'],
-      ['sale', 'Sale', 'Special offer on joycemeyer.org/Shop'],
+      ['ebooks', 'Books', ''],
+      ['audiobooks', 'Audiobooks', ''],
+      ['digitalResources', 'Digital Resources', ''],
+      ['teachings', 'Teachings', ''],
+      ['shopBibles', 'Bibles', ''],
+      ['featuredResources', 'Featured Resources', ''],
+      ['catalog', 'Catalog', ''],
+      ['gifts', 'Gifts', ''],
+      ['sale', 'Sale', ''],
     ];
 
     for (const [key, catName, subtitle] of shopMappings) {
@@ -295,7 +295,7 @@ export async function syncEnResources(cachePath = CACHE_PATH) {
           resolvedShows.push({
             title: pageTitle || toTitle(url) || 'Enjoying Everyday Life Broadcast',
             url,
-            subtitle: 'Official Enjoying Everyday Life audio & video teaching on joycemeyer.org',
+            subtitle: '',
           });
         }
         if (resolvedShows.length > 0) {

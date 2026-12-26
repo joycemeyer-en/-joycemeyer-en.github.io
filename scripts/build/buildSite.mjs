@@ -985,7 +985,7 @@ export function buildStaticSite(options = {}) {
                           <span class="badge">Official Resource</span>
                         </div>
                         <h2 class="card-title">${escapeHtml(r.title)}</h2>
-                        <p class="card-excerpt">${escapeHtml(r.subtitle || 'Available on the official Joyce Meyer Ministries website')}</p>
+                        ${r.subtitle ? `<p class="card-excerpt">${escapeHtml(r.subtitle)}</p>` : ''}
                         <div class="card-actions">
                           <a class="btn btn-primary btn-sm" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} Open Official Resource</a>
                         </div>
