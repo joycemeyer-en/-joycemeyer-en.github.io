@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `bb22a54` – style(share): place social icons beside action buttons on desktop
 - `bdbd19f` – style(ui): shrink shortlink URL font-size and keep card action buttons single-line
 - `cedf342` – style(share): use stacked Share & ShortLink card layout across all viewports
 - `2926973` – style(share): split ShortLink and Share into two separate cards
