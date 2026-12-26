@@ -82,7 +82,7 @@
         };
         const preview =
           formatted.length > 28000
-            ? `${formatted.slice(0, 28000)}\n\n... [Preview truncated — use "Copy JSON" or the direct URL for the full payload]`
+            ? `${formatted.slice(0, 28000)}\n\n... [Preview truncated - use "Copy JSON" or the direct URL for the full payload]`
             : formatted;
         outputEl.innerHTML = highlightJson(preview);
         outputEl.scrollTop = 0;

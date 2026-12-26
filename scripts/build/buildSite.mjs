@@ -539,7 +539,7 @@ export function buildStaticSite(options = {}) {
                   <div class="section-header">
                     <div>
                       <h1 class="section-title">${escapeHtml(title)}</h1>
-                      <p class="section-subtitle">${escapeHtml(subtitle)} — ${items.length} items total (Page ${page} of ${totalPages})</p>
+                      <p class="section-subtitle">${escapeHtml(subtitle)} - ${items.length} items total (Page ${page} of ${totalPages})</p>
                     </div>
                   </div>
                   ${
@@ -1477,7 +1477,7 @@ export function buildStaticSite(options = {}) {
                 <div class="filter-bar" style="margin:0;padding:0.75rem;">
                   <label class="sr-only" for="api-endpoint-select">Select endpoint</label>
                   <select id="api-endpoint-select" style="flex:1;min-width:240px;">
-                    ${apiEndpoints.map((e) => `<option value="${escapeHtml(e.path)}">${escapeHtml(e.path)} — ${escapeHtml(e.label)}</option>`).join('')}
+                    ${apiEndpoints.map((e) => `<option value="${escapeHtml(e.path)}">${escapeHtml(e.path)} - ${escapeHtml(e.label)}</option>`).join('')}
                   </select>
                   <button id="api-run-btn" type="button" class="btn btn-primary btn-sm">${renderIcon('send', 14)} Run Request</button>
                   <button id="api-copy-url-btn" type="button" class="btn btn-secondary btn-sm">${renderIcon('copy', 14)} Copy URL</button>
@@ -1538,7 +1538,7 @@ export function buildStaticSite(options = {}) {
                 examples: buildMultiLangExamples('https://joycemeyer-en.github.io'),
               })}
 
-              ${renderMcpBlock('cURL — Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
+              ${renderMcpBlock('cURL - Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
@@ -1585,7 +1585,7 @@ export function buildStaticSite(options = {}) {
                 </div>
               </div>
 
-              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', '# Fetch multiple endpoints and slice items in parallel\ncurl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
+              ${renderMcpBlock('Batch & Parallel - Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', '# Fetch multiple endpoints and slice items in parallel\ncurl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Client Best Practices (Search, Daily Verse &amp; Caching)</h2>
@@ -1663,7 +1663,7 @@ export function buildStaticSite(options = {}) {
             <div class="pillar-card">
               <h3>${renderIcon('devotional', 18)} Books &amp; Daily Devotionals</h3>
               <p style="margin:0;font-size:0.88rem;color:var(--text-secondary);">
-                <span data-live-stat="en-books">${(resourcesData.ebooks || []).length}</span> books in the official <bdi dir="ltr">joycemeyer.org/Shop</bdi> catalog — including the bestseller <em>Battlefield of the Mind</em> — translated into dozens of languages worldwide.
+                <span data-live-stat="en-books">${(resourcesData.ebooks || []).length}</span> books in the official <bdi dir="ltr">joycemeyer.org/Shop</bdi> catalog - including the bestseller <em>Battlefield of the Mind</em> - translated into dozens of languages worldwide.
               </p>
             </div>
           </div>
@@ -1765,14 +1765,14 @@ export function buildStaticSite(options = {}) {
         title: 'Privacy Policy',
         body: `
           <h1>Privacy Policy</h1>
-          <p>This website is built with Privacy by Design — with no admin panel, user accounts, or advertising trackers:</p>
+          <p>This website is built with Privacy by Design - with no admin panel, user accounts, or advertising trackers:</p>
           <ul>
             <li><strong>Static Hosting (GitHub Pages):</strong> All pages are served statically with no server-side user database.</li>
             <li>
               <strong>Two-Click YouTube Privacy Wall:</strong>
               To prevent unwanted IP address transmission or third-party cookies by YouTube/Google, no video player loads automatically on page open. The privacy-enhanced player (<bdi dir="ltr">youtube-nocookie.com</bdi>) loads only when you click <strong>"Consent &amp; Load Video"</strong> or enable External Media in Cookie Settings.
             </li>
-            <li><strong>Self-Hosted Local Font (<bdi dir="ltr">Inter-Variable.woff2</bdi>):</strong> Fonts are hosted locally on this domain — zero requests are sent to Google Fonts.</li>
+            <li><strong>Self-Hosted Local Font (<bdi dir="ltr">Inter-Variable.woff2</bdi>):</strong> Fonts are hosted locally on this domain - zero requests are sent to Google Fonts.</li>
             <li><strong>Browser Storage (<bdi dir="ltr">localStorage</bdi>):</strong> Your cookie consent state (necessary) and optional theme/Bible translation preferences are stored solely in your own browser.</li>
             <li><strong>Bible.com Links:</strong> Scripture links point directly to <bdi dir="ltr">Bible.com</bdi>; no data is transmitted before you click.</li>
           </ul>
@@ -1892,7 +1892,7 @@ export function buildStaticSite(options = {}) {
           <section class="section">
             <div class="container prose-container">
               <div class="empty-state">
-                <h1 style="margin:0 0 0.6rem;font-size:2rem;">404 — Page Not Found</h1>
+                <h1 style="margin:0 0 0.6rem;font-size:2rem;">404 - Page Not Found</h1>
                 <p style="margin:0 0 1.25rem;">The requested address may have moved or no longer exists.</p>
                 <div style="display:flex;justify-content:center;gap:0.75rem;flex-wrap:wrap;">
                   <a class="btn btn-primary" href="${withBase(basePath, '/')}">Back to Home</a>
@@ -2044,8 +2044,8 @@ export function buildStaticSite(options = {}) {
               ${renderMcpBlock('VS Code & GitHub Copilot', '.vscode/mcp.json', 'vscode', mcpVsCodeConfig)}
               ${renderMcpBlock('OpenCode (opencode.ai)', 'opencode.json / ~/.config/opencode/opencode.json', 'opencode', mcpOpenCodeConfig)}
               ${renderMcpBlock('OpenAI Codex CLI', '.codex/config.toml', 'openai', mcpCodexConfig, 'toml')}
-              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], '# Clone repository, install MCP dependencies, run tests, and start server\ngit clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
-              ${renderMcpBlock('Streamable HTTP — Remote Host for ChatGPT / Claude Web', 'mcp/src/transports/http.mjs', 'openai', 'PORT=8787 MCP_BEARER_TOKEN="your-secret-token" npm --prefix mcp run start:http\n\n# Endpoint: http://127.0.0.1:8787/mcp\n# Header:   Authorization: Bearer your-secret-token', 'bash')}
+              ${renderMcpBlock('MCP Quickstart - Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], '# Clone repository, install MCP dependencies, run tests, and start server\ngit clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
+              ${renderMcpBlock('Streamable HTTP - Remote Host for ChatGPT / Claude Web', 'mcp/src/transports/http.mjs', 'openai', 'PORT=8787 MCP_BEARER_TOKEN="your-secret-token" npm --prefix mcp run start:http\n\n# Endpoint: http://127.0.0.1:8787/mcp\n# Header:   Authorization: Bearer your-secret-token', 'bash')}
 
               <div class="notice-box" style="margin-bottom:1.25rem;">
                 <strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”
@@ -2101,7 +2101,7 @@ export function buildStaticSite(options = {}) {
       '/docs/',
       renderLayout({
         siteConfig,
-        title: 'API & MCP Documentation — Usage & Examples',
+        title: 'API & MCP Documentation - Usage & Examples',
         description: 'Complete documentation and code examples for the static JSON API v1 and joycemeyer-en-mcp server.',
         canonicalPath: '/docs/',
         bodyHtml: `
@@ -2175,7 +2175,7 @@ export function buildStaticSite(options = {}) {
               })}
               </div>
 
-              ${renderMcpBlock('cURL — Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
+              ${renderMcpBlock('cURL - Examples for All API Endpoints', 'meta · daily · devotionals · posts · videos · search · resources · shortlinks · bible', 'code', buildMultiEndpointCurlExamples('https://joycemeyer-en.github.io'), 'bash')}
 
               <div id="batch-parallel" class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Fetching Multiple Items or Multiple Endpoints in Parallel</h2>
@@ -2222,7 +2222,7 @@ export function buildStaticSite(options = {}) {
                 </div>
               </div>
 
-              ${renderMcpBlock('Batch & Parallel — Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', '# Fetch multiple endpoints and slice items in parallel\ncurl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
+              ${renderMcpBlock('Batch & Parallel - Multiple Endpoints & Slices in cURL', 'meta + daily + shortlinks[:5]', 'code', '# Fetch multiple endpoints and slice items in parallel\ncurl -s \\\n  "https://joycemeyer-en.github.io/api/v1/meta.json" \\\n  "https://joycemeyer-en.github.io/api/v1/daily.json" \\\n  "https://joycemeyer-en.github.io/api/v1/shortlinks.json" \\\n| jq -s \'{counts: .[0].counts, today: .[1].verses._fallback.displayLocal, links: .[2].items[:5]}\'', 'bash')}
 
               <div class="prose-card" style="margin-bottom:1.5rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Client Best Practices (Search, Daily Verse &amp; Caching)</h2>
@@ -2269,12 +2269,12 @@ export function buildStaticSite(options = {}) {
                 <div class="notice-box" style="margin:0;"><strong>Sample AI Prompt:</strong> “Use <code>get_daily_verse_and_inspiration</code> to get today’s English Verse of the Day and call <code>search_content</code> to find three teachings about peace.”</div>
               </div>
 
-              ${renderMcpBlock('MCP Quickstart — Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], '# Clone repository, install MCP dependencies, run tests, and start server\ngit clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
+              ${renderMcpBlock('MCP Quickstart - Clone, Install & Local Test', 'cd mcp && npm install && npm test', ['antigravity', 'claude', 'cursor', 'gemini'], '# Clone repository, install MCP dependencies, run tests, and start server\ngit clone https://github.com/joycemeyer-en/joycemeyer-en.github.io.git\ncd joycemeyer-en.github.io/mcp\nnpm install\nnpm test\nnpm start', 'bash')}
               ${renderMcpBlock('Client Setup · Antigravity · Claude Code · Cursor · Gemini CLI · T3 Code', 'mcp_config.json / .mcp.json / .cursor/mcp.json / settings.json', ['antigravity', 'claude', 'cursor', 'gemini', 't3code'], mcpStdioConfig)}
               ${renderMcpBlock('Client Setup · OpenCode (opencode.ai)', 'opencode.json', 'opencode', mcpOpenCodeConfig)}
               ${renderMcpBlock('Client Setup · VS Code & GitHub Copilot', '.vscode/mcp.json', 'vscode', mcpVsCodeConfig)}
-              ${renderMcpBlock('MCP Tool Call — Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample, 'json')}
-              ${renderMcpBlock('Streamable HTTP — Remote Host with Bearer Token', 'mcp/src/transports/http.mjs', 'openai', docMcpHttpExample, 'bash')}
+              ${renderMcpBlock('MCP Tool Call - Example Payload', 'search_content', ['antigravity', 'claude', 'cursor', 'gemini'], docMcpToolExample, 'json')}
+              ${renderMcpBlock('Streamable HTTP - Remote Host with Bearer Token', 'mcp/src/transports/http.mjs', 'openai', docMcpHttpExample, 'bash')}
 
               <div id="schemas-caching" class="prose-card" style="margin-bottom:1.5rem;overflow-x:auto;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">3. Data Schemas, Caching &amp; Error Handling</h2>
@@ -2301,7 +2301,7 @@ export function buildStaticSite(options = {}) {
                 </div>
               </div>
 
-              ${renderMcpBlock('Response Schema — Sample daily.json Payload', '/api/v1/daily.json', 'code', '{\n  "verses": {\n    "_fallback": {\n      "refKey": "JHN.3.16",\n      "displayLocal": "John 3:16",\n      "bibleUrl": "https://www.bible.com/bible/..."\n    }\n  }\n}', 'json')}
+              ${renderMcpBlock('Response Schema - Sample daily.json Payload', '/api/v1/daily.json', 'code', '{\n  "verses": {\n    "_fallback": {\n      "refKey": "JHN.3.16",\n      "displayLocal": "John 3:16",\n      "bibleUrl": "https://www.bible.com/bible/..."\n    }\n  }\n}', 'json')}
 
               <div id="mcp-tools-tests" class="prose-card" style="margin-bottom:1.5rem;overflow-x:auto;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">4. MCP Tools &amp; Automated Tests</h2>
@@ -2326,7 +2326,7 @@ export function buildStaticSite(options = {}) {
                 </table>
               </div>
 
-              ${renderMcpBlock('Tests & Build — Verify 14-Language Examples & MCP Server', 'npm test', 'code', '# Full suite including 126 code examples (14 languages × 9 scenarios)\nnpm test\n\n# Run only the docs examples test\nnode --test tests/docsExamples.test.mjs\n\n# Test MCP server & rebuild static site\ncd mcp && npm test && cd .. && npm run build', 'bash')}
+              ${renderMcpBlock('Tests & Build - Verify 14-Language Examples & MCP Server', 'npm test', 'code', '# Full suite including 126 code examples (14 languages × 9 scenarios)\nnpm test\n\n# Run only the docs examples test\nnode --test tests/docsExamples.test.mjs\n\n# Test MCP server & rebuild static site\ncd mcp && npm test && cd .. && npm run build', 'bash')}
 
               <div id="dev-notes" class="prose-card" style="margin-bottom:1.25rem;">
                 <h2 style="margin:0 0 0.75rem;font-size:1.15rem;">Developer Notes</h2>

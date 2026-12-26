@@ -210,7 +210,7 @@ test('English auto-correction normalizes punctuation, spacing, and common typos'
   );
   assert.equal(
     autoCorrectEnglishText('frustrated—and original&hellip;and on my own..'),
-    'frustrated — and original… and on my own.'
+    'frustrated - and original… and on my own.'
   );
 });
 

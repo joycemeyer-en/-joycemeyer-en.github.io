@@ -360,7 +360,7 @@
           required_copyright_text:
             'Scripture quotations taken from The Holy Bible, New International Version® NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™',
           copyright_text_local:
-            'New International Version (NIV) — full text is accessed via official Bible.com links.',
+            'New International Version (NIV) - full text is accessed via official Bible.com links.',
         },
       ];
     }
@@ -748,7 +748,7 @@
             </div>
             <div>${paragraphs}</div>
             <div class="notice-box">
-              Original source: Joyce Meyer Ministries (joycemeyer.org) — this website is an independent archive.
+              Original source: Joyce Meyer Ministries (joycemeyer.org) - this website is an independent archive.
             </div>
           `,
           footerHtml: `
