@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `40d100a` – fix: replace em-dash (—) with hyphen (-) in UI and English auto-correction
 - `a070bbe` – fix(api): sync custom select on quick endpoint click
 - `753fb6e` – style(search): move category tag to card-meta and make View button full-width
 - `e307caa` – feat(ui): style all select dropdowns with themed custom select and inner scroll
