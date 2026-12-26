@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `ca3bdf3` – style(share): restore 2.35rem/0.5rem icon sizing and only compact below 420px
 - `f4bd0c0` – style(mobile,tablet): keep share icons single-row, full-width source buttons, normalize em-dash
 - `ce41c42` – style(tablet): stack hero action buttons vertically like mobile
 - `5807365` – style(mobile): keep shortlink URL on one line and reduce tag font size globally
