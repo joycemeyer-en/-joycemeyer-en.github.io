@@ -5,6 +5,10 @@ All notable changes to `joycemeyer-en.github.io` are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 <!-- AUTO-CHANGELOG-ABOVE -->
+## [Commits] - 2026-12-26
+
+- `2ef2473` – fix(i18n,sync): unify EN timezone to Europe/Berlin for consistent daily VOTD
+
 ## [Commits] - 2026-12-25
 
 - `12f5474` – fix(ui,mobile): polish .cookie-toast spacing and font-size on mobile
