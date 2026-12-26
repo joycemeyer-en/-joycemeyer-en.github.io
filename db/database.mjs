@@ -174,7 +174,7 @@ export function seedReferenceData(db) {
     'Joyce Meyer Ministries',
     'Official English devotionals and study articles with source attribution',
     'approved',
-    'Original source: Joyce Meyer Ministries (joycemeyer.org) — archived with attribution and source link.',
+    'Original source: Joyce Meyer Ministries (joycemeyer.org) - archived with attribution and source link.',
     'https://joycemeyer.org/dailydevo',
     now,
     now

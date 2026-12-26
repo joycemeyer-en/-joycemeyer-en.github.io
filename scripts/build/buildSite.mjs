@@ -690,7 +690,7 @@ export function buildStaticSite(options = {}) {
                     <p style="margin:0.35rem 0 0.65rem;">
                       ${escapeHtml(item.copyright_notice_local || 'Original source: Joyce Meyer Ministries')}
                     </p>
-                    <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+                    <div class="source-actions">
                       ${item.devotional_url ? `<a class="btn btn-secondary btn-sm" href="${escapeHtml(item.devotional_url)}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} Read on joycemeyer.org</a>` : ''}
                       ${item.external_url ? `<a class="btn btn-secondary btn-sm" href="${escapeHtml(item.external_url)}" target="_blank" rel="noopener noreferrer">${renderIcon('external', 14)} ${isVideo ? 'Watch on YouTube' : 'Open Original Source'}</a>` : ''}
                     </div>

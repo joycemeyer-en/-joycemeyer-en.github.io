@@ -152,7 +152,7 @@ export function loadCachedResources(cachePath = CACHE_PATH) {
           details: 'Stream full episodes and teaching series directly on joycemeyer.org',
         },
         {
-          name: 'YouTube — Joyce Meyer Ministries',
+          name: 'YouTube - Joyce Meyer Ministries',
           schedule: 'Daily devotionals, full sermons & Shorts',
           details: 'Official English channel at @joycemeyer',
         },
