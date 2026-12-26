@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `15fdfb1` – feat(seo): add noindex, nofollow to 404.html and document in SEO spec
 - `038a53b` – feat(seo): shorten EN meta description for Google snippets and label hero badge as independent archive
 - `2ef2473` – fix(i18n,sync): unify EN timezone to Europe/Berlin for consistent daily VOTD
 
