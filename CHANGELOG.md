@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 <!-- AUTO-CHANGELOG-ABOVE -->
 ## [Commits] - 2026-12-26
 
+- `a1deba2` – docs: polish README and mcp/README layout, tables, and quick navigation
 - `2426e99` – docs: update TESTING.md, DEPLOYMENT.md, and TASKS.md for Phase 16 and 4/4 MCP tests
 - `c9c09ac` – docs: link mcp/README.md and MCP_INTEGRATION.md in README
 - `11d3309` – fix(mcp): use stateless StreamableHTTP in httpHandler and test initialize flow
